@@ -19,6 +19,16 @@ A question is ready when all four are true:
 The four subjects are Life & Death, Self & Free Will, Right & Wrong, and AI &
 Being Human. If a question fits none of them, it is probably not for this site.
 
+## The title
+
+A reader who sees only the title must be able to tell what the essay is about, and
+should feel something as they do. Poetic is welcome, puzzling is not. A line that
+makes sense only after the essay has been read is the wrong title, however good it
+is in the text. ("The Leaves Would Move Without You" was turned down for this;
+"The World That Never Learned Your Name" replaced it.) Test it on someone who has
+never seen the site. The first words of the excerpt, which sit right under the
+title, should name the question outright.
+
 ## Writing the essay
 
 - **Open on a scene, a person or a hard fact.** Never on a definition.

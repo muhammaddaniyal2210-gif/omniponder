@@ -68,7 +68,29 @@ function Cat() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, Cat]
+/** Nobody. A chair, and the wind bringing leaves in past the curtain. */
+function EmptyRoom() {
+  return (
+    <>
+      <path className="fill-moon" d="M0 16.600h13q1 15 6 28 5 14 12 23-8 6-16 3-8-3-15 1z" />
+      <path
+        className={PERSON}
+        d="M4.200 16.600h1q.6 27 4 53.400l-1.200-.3Q4.600 43 4.200 16.600zM8.800 16.600h1q2 28 9.700 54l-1.400-.1Q10.500 44 8.800 16.600z"
+        opacity=".3"
+      />
+      <path
+        className={PERSON}
+        d="M37.500 38.500q7-2.600 14 0v3.200q-7-2.400-14 0zM38 46.500h13v1.800H38zM36.800 38.300h1.700L39 58h-1.800zM50.500 38.300h1.700L51.800 58H50zM35.800 57.500h17.400l1.300 4.700h-20zM35.500 62h2l-.6 18h-1.800zM51.500 62h2l.4 18h-1.800z"
+      />
+      <path
+        className={PERSON}
+        d="M27 31q2.500-4 7-3.600-2 4.200-7 3.600zM41 25.500q1.200-3.600 5-4.200-.8 4-5 4.200zM27.500 52q3.600-2 6.500.4-3.600 2.200-6.500-.4zM22 78.500q3-3 7-1.600-2.800 3.200-7 1.600z"
+      />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]

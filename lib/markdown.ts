@@ -188,6 +188,11 @@ function byDateDesc(a: ArticleMeta, b: ArticleMeta) {
   return bt - at
 }
 
+/** Photographs are tinted to sit on the paper. Paintings keep their own colours. */
+export function imageClass(src: string) {
+  return src.startsWith('/images/art/') ? 'artwork' : 'plate'
+}
+
 // Must match widths Next is willing to generate (its default deviceSizes).
 const PHOTO_WIDTHS = [640, 828, 1200]
 
@@ -247,7 +252,7 @@ async function prepareImages(html: string, slug: string) {
 
     const srcset = PHOTO_WIDTHS.map((w) => `${optimizedUrl(src, w)} ${w}w`).join(', ')
     parts.push(
-      `<img class="plate" src="${optimizedUrl(src, 1200)}" srcset="${srcset}" ` +
+      `<img class="${imageClass(src)}" src="${optimizedUrl(src, 1200)}" srcset="${srcset}" ` +
         `sizes="(min-width: 68rem) 61rem, 100vw" alt="${alt}" ${size}>`
     )
   }

@@ -4,6 +4,7 @@ import NightHero from '@/components/NightHero'
 import {
   formatDate,
   getAllArticles,
+  imageClass,
   pickHomeFeature,
   windowScene,
   type ArticleMeta,
@@ -34,7 +35,7 @@ function LeadEssay({ essay }: { essay: ArticleMeta }) {
             width={essay.imageWidth}
             height={essay.imageHeight}
             sizes={tall ? '(min-width: 768px) 27rem, 100vw' : '(min-width: 1024px) 38rem, 100vw'}
-            className="plate h-auto w-full"
+            className={`${imageClass(essay.image)} h-auto w-full`}
           />
         </Link>
       )}
