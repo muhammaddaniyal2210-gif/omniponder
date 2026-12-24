@@ -1,15 +1,7 @@
-import CopyAddress from '@/components/CopyAddress'
-import { contact } from '@/lib/site'
-
 const linkStyle =
   'text-lamp decoration-lamp-low hover:decoration-lamp font-serif font-medium tracking-[-0.02em] underline decoration-1 underline-offset-[0.25em]'
 
-/**
- * How readers reach the author. It lives in the footer, so every page has it and
- * every "Contact" link can point at #contact on the page it is already on. The
- * address is written out, because a mail link does nothing on a computer with
- * no mail program.
- */
+/** How readers reach the author. Every "Contact" link points here. */
 export default function Contact() {
   return (
     <section
@@ -30,25 +22,16 @@ export default function Contact() {
         </p>
       </div>
 
-      <div>
-        <p className="text-moon-muted text-[0.9375rem]">Write to me at</p>
-        <p className="mt-2 text-[1.15rem] leading-snug [overflow-wrap:anywhere] sm:text-[1.6rem]">
-          <a
-            href={`mailto:${contact.email}?subject=${encodeURIComponent('From a reader of OmniPonder')}`}
-            className={linkStyle}
-          >
-            {contact.email}
-          </a>
-        </p>
-        <CopyAddress address={contact.email} />
-        {contact.whatsapp && (
-          <p className="mt-6 text-[1.15rem] sm:text-[1.35rem]">
-            <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className={linkStyle}>
-              Join the readers on WhatsApp
-            </a>
-          </p>
-        )}
-      </div>
+      <p className="text-[1.15rem] sm:text-[1.6rem]">
+        <a
+          href="https://www.linkedin.com/in/muhammad-daniyal-3139a23b2/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={linkStyle}
+        >
+          Write to me on LinkedIn
+        </a>
+      </p>
     </section>
   )
 }
