@@ -3,7 +3,7 @@ import Link from 'next/link'
 const navItems = [
   { label: 'Essays', href: '/archive' },
   { label: 'About', href: '/about' },
-  { label: 'Subscribe', href: '#subscribe' },
+  { label: 'Contact', href: '#contact' },
 ]
 
 /**

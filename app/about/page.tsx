@@ -71,7 +71,7 @@ export default function AboutPage() {
           </p>
           <p>
             Thinkers and studies are named in the text so that you can look them up yourself. If you
-            find a mistake, please send a message through one of the accounts below.
+            find a mistake, please <a href="#contact">write and say so</a>.
           </p>
 
           <h2>What it covers</h2>

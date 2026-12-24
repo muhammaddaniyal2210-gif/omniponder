@@ -27,6 +27,15 @@ export const siteConfig = {
   url: siteUrl,
 } as const
 
+/**
+ * How readers reach the author, shown at the foot of every page. Fill in
+ * `whatsapp` with the invite link (https://…) and its link appears by itself.
+ */
+export const contact: { email: string; whatsapp: string } = {
+  email: 'muhammaddaniyal2210@gmail.com',
+  whatsapp: '',
+}
+
 /** Build an absolute URL from a site-relative path. */
 export function absoluteUrl(path: string) {
   return new URL(path, `${siteUrl}/`).toString()

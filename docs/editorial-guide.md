@@ -98,5 +98,5 @@ objection the writer could not fully answer.
 Run `npm run check:essays` before publishing. It finds the mechanical slips. It
 cannot tell whether an essay is any good.
 
-Newsletter and social posts use the same voice: what the essay argues and why it
+Social posts use the same voice: what the essay argues and why it
 is worth the time. No hype and no false urgency.
