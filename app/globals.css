@@ -40,8 +40,9 @@
   --font-serif: var(--font-literata), Georgia, Cambria, serif;
   --font-sans: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
 
-  /* Sharp edges are a brand rule. Neutralise Tailwind's rounding scale so a
-     stray `rounded-lg` cannot reintroduce softness. */
+  /* Pictures have soft corners; everything else keeps sharp ones. Neutralise
+     Tailwind's rounding scale so a stray `rounded-lg` cannot soften the rest. */
+  --radius-picture: clamp(0.875rem, 0.6rem + 1vw, 1.25rem);
   --radius-xs: 0px;
   --radius-sm: 0px;
   --radius-md: 0px;
@@ -632,6 +633,10 @@ body {
   color: var(--color-ink);
 }
 
+:is(.artwork, .plate) {
+  border-radius: var(--radius-picture);
+}
+
 /* Photographs take a little of the paper's warmth, like a printed plate. */
 .plate {
   mix-blend-mode: multiply;
@@ -830,23 +835,24 @@ time,
   margin-block: 0;
 }
 
-/* A tall photograph at full measure would push the text off a laptop screen. */
-.prose-omniponder :where(p img[data-portrait]) {
-  max-width: 28rem;
+/* One frame for every painting and photograph: the width of the text, and never
+   taller than the screen, so that a reader can see all of it at once. */
+.prose-omniponder :where(p img:is(.artwork, .plate)) {
+  max-width: min(100%, calc(var(--shape) * 80svh));
 }
 
-/* A nearly square one is held to the height of the others, and of the screen. */
-.prose-omniponder :where(p img:not([data-portrait])) {
-  max-width: min(100%, calc(var(--shape, 2) * min(43.75rem, 88svh)));
+/* A tall one is narrower, or it would push the text off a laptop screen. */
+.prose-omniponder :where(p img[data-portrait]) {
+  max-width: min(100%, 28rem, calc(var(--shape) * 80svh));
 }
 
 .prose-omniponder :where(p:has(img)) {
   margin-block: 2.8em;
 }
 
-/* Diagrams and wide photographs use the full width beside the text column. */
+/* Diagrams have words in them, so they use the full width beside the text column. */
 @media (min-width: 68rem) {
-  .prose-omniponder :where(p:has(img:not([data-portrait]))) {
+  .prose-omniponder :where(p:has(img[src$='.svg'])) {
     width: 61rem;
   }
 

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, type CSSProperties } from 'react'
 
-/** How far from a picture or a pull-out a leaf begins to fade, in pixels. */
+/** How far from a diagram or a pull-out a leaf begins to fade, in pixels. */
 const FADE = 90
 
 const clamp = (value: number, low: number, high: number) => Math.min(high, Math.max(low, value))
@@ -70,7 +70,7 @@ function LeafSide({ shape, className }: { shape: Leaf['shape']; className: strin
  * and shows its pale side.
  *
  * The space stays with the reader, so they are there at every line. Scrolling
- * stirs them like a draught. They fade before they reach a picture or a pull-out,
+ * stirs them like a draught. They fade before they reach a diagram or a pull-out,
  * so nothing ever crosses words. With reduced motion they lie still.
  */
 export default function FallingLeaves({ besideId }: { besideId: string }) {
@@ -83,7 +83,7 @@ export default function FallingLeaves({ besideId }: { besideId: string }) {
 
     const hasRoom = window.matchMedia('(min-width: 64rem)')
     const still = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const neighbours = essay.querySelectorAll('.pull-out, p:has(img)')
+    const neighbours = essay.querySelectorAll('.pull-out, p:has(img[src$=".svg"])')
     let frame = 0
     let lastY = window.scrollY
     let lastTime = 0

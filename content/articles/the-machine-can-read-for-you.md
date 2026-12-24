@@ -27,6 +27,8 @@ sources:
     url: "https://doi.org/10.1016/j.edurev.2018.09.003"
   - text: "Maryanne Wolf, Reader, Come Home (2018), on deep reading"
     url: "https://www.maryannewolf.com/reader-come-home-1"
+  - text: "Livius.org, on Livy's history, its lost books and the ancient summaries of them"
+    url: "https://www.livius.org/sources/content/livy/"
   - text: "UNESCO, International Literacy Day"
     url: "https://www.unesco.org/en/days/literacy"
 ---
@@ -35,7 +37,7 @@ In Milan, in the 380s, a young teacher of rhetoric used to call on the bishop an
 
 It is one of the oldest portraits we have of a person alone with a book. The bishop was Ambrose. I keep returning to that silent room, because we are now being offered a way to skip what was going on in it.
 
-On 8 September 2026, UNESCO marked sixty years of International Literacy Day with a ceremony in Chiapas, Mexico. When the day was founded the trouble was plain. Well over a third of the world's adults could not read. That work isn't finished, and UNESCO still counts at least 739 million young people and adults without basic literacy. But most of the world has now been taught its letters, and a stranger question has come up behind the old one. Give a machine the report, the contract or the long essay, and it will hand back a tidy summary in seconds. If it will read for you, and do it well, why would you?
+For most of the time since, the trouble has been that so few people could get into that room at all. Sixty years ago, when International Literacy Day was founded, well over a third of the world's adults could not read. That work isn't finished, and UNESCO still counts at least 739 million young people and adults without basic literacy. But most of the world has now been taught its letters, and a stranger question has come up behind the old one. Give a machine the report, the contract or the long essay, and it will hand back a tidy summary in seconds. If it will read for you, and do it well, why would you?
 
 ![A diagram of two ways through the same text. When you read it, you pass through attention, sequence and doubt to a judgment you can defend. When a machine reads it for you, every step in between is skipped and you end with a borrowed verdict you cannot check](/images/reading-two-paths.svg) *Both of these end with a conclusion. Only one of them ends with a reader who can say why.*
 
@@ -57,13 +59,15 @@ So anyone who says that this time is different owes you a reason. Here is mine.
 
 ## What Is Different This Time?
 
-Every earlier change moved the words to a new place. They went from clay to papyrus, from the scroll to the bound page, from paper to glass. Some of those moves cost us something. When researchers give people the same text on paper and on a screen, they often find that slightly less of it is understood on the screen, above all when the text is long and the reader is in a hurry. But the person with the screen was still reading. The eyes went along the line and the mind went after them.
+Most of the earlier changes moved the words to a new place. They went from clay to papyrus, from the scroll to the bound page, from paper to glass. Some of those moves cost us something. When researchers give people the same text on paper and on a screen, they often find that slightly less of it is understood on the screen, above all when the text is long and the reader is in a hurry. But the person with the screen was still reading. The eyes went along the line and the mind went after them.
+
+There have always been summaries too, and one of them ought to worry us. Livy wrote the history of Rome in 142 books, and somebody in antiquity boiled them down for readers in a hurry. We have thirty-five of the books. For nearly all the rest we have [only the summary](https://www.livius.org/sources/content/livy/), often a paragraph or so to a book. Nobody can say that the one caused the other. Still, a digest like that was made once, by a person, for a famous book, and you knew when you were holding one. Now the offer is made for everything, for nothing, at the moment you were about to begin.
 
 A summary takes away the walk and gives you the destination. With a railway timetable that is a kindness. With an argument, the walk is the only place where you can find out whether the thing is any good. The premise you would have doubted, the step that did not follow, the paragraph where the author was hoping you had stopped looking: all of these are on the road, and none of them is in the summary. ==Take the verdict without the trial and you are left holding a conclusion you have no way to question.==
 
 [pull] A summary takes away the walk and gives you the destination.
 
-There is a hint of the cost from the laboratory, though it should be handled with care. In 2025 [a group at MIT's Media Lab](https://arxiv.org/abs/2506.08872) recorded the brain activity of fifty-four people while they wrote essays, some with an AI model, some with a search engine and some with nothing. Those using the model showed the weakest connections across the brain, and they had trouble quoting from the essays they had just handed in. The study was small, and it was about writing. The authors called what they saw "cognitive debt," and the phrase is a good one whatever becomes of the data.
+There is a hint of the cost from the laboratory, though it should be handled with care. In 2025 [a group at MIT's Media Lab](https://arxiv.org/abs/2506.08872) recorded the brain activity of fifty-four people while they wrote essays, some with an AI model, some with a search engine and some with nothing. Those using the model showed the weakest connections across the brain, and they had trouble quoting from the essays they had just handed in. The study was small, and it was about writing. The authors called what they saw "cognitive debt." That is a heavy phrase to rest on fifty-four people, and I would wait for more of them before leaning on it.
 
 ## What Was He Doing in There?
 
@@ -73,15 +77,15 @@ He was staying with something difficult. That is most of it. A hard page resists
 
 ![The Main Reading Room of the Library of Congress in Washington, D.C., a vast domed circular hall lined with tiers of books, with readers seated at wooden desks radiating from the center beneath ornate arches and columns](/images/reading-library-of-congress.jpg) *The Main Reading Room of the Library of Congress, Washington, D.C. Photograph by Carol M. Highsmith; Library of Congress, dedicated to the public domain.*
 
-I would guess that he was also arguing. A good reader talks back. He objects in the margin, loses, and has to think again. It is one of the few ways we have of being changed by somebody who has been dead for centuries.
+I would guess that he was also arguing. A good reader talks back. He objects in the margin, loses, and has to think again. It is one of the few ways we have of being changed by [somebody who has been dead for centuries](/article/does-the-past-still-exist).
 
-Someone who can't sit with a hard page will find it hard to sit with a hard decision, because it is the same patience. It is the same attention, too, that decides [how long your years will seem](/article/why-the-years-keep-getting-shorter) when you look back on them. That is where a private habit becomes a public matter. A people fed on good summaries won't sound ignorant. They may sound better informed than any people before them. What they will lack is a way of checking, and ==if you cannot test what you are told, you will end up believing whoever told you last.==
+Someone who can't sit with a hard page will find it hard to sit with a hard decision, because it is the same patience. That is where a private habit becomes a public matter. A people fed on good summaries won't sound ignorant. They may sound better informed than any people before them. What they will lack is a way of checking, and ==if you cannot test what you are told, you will end up believing whoever told you last.==
 
 ## In Fairness to the Machine
 
-A great deal of reading deserves to be skipped. Nobody's soul was ever enlarged by the terms and conditions. A summary can also open a door for someone who reads slowly, or in a third language, or at the end of a twelve-hour shift, and it would be ugly to sneer at that.
+A great deal of reading deserves to be skipped. Nobody's soul was ever enlarged by the terms and conditions. A summary can also open a door for someone who reads slowly, or in a third language, or at the end of a twelve-hour shift, and it would be cheap to sneer at that. I am in no position to, in any case. This essay has told you what Plato said, and what Augustine saw, and so far you have taken my word for it. The books are listed at the foot of the page. I hope you will go and quarrel with them.
 
-So the question is only which reading is which. A rule that seems sound to me is this. If you need the fact, let the machine fetch it. If you are going to hold the belief, do the reading. A summary can tell you what a book says. It can't tell you whether you agree, because you have not met the argument yet, and until you do there is nobody there to agree.
+So the question is only which reading is which. A rule that seems sound to me is this. If you need the fact, let the machine fetch it, and check it if it matters, because a wrong fact arrives in the same even voice as a right one. If you are going to hold the belief, do the reading. A summary can tell you what a book says. It can't tell you whether you agree, because you have not met the argument yet, and until you do there is nobody there to agree.
 
 ## Who Is Doing the Thinking?
 

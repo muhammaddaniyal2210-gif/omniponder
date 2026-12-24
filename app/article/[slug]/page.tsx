@@ -175,31 +175,8 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
           </div>
 
           <div className="max-w-[42rem]">
-            {article.faq.length > 0 && (
-              <section aria-labelledby="faq-heading" className="border-rule mt-20 border-t pt-12">
-                <h2
-                  id="faq-heading"
-                  className="text-ink font-serif font-medium tracking-[-0.03em] text-[2rem] leading-tight"
-                >
-                  Common questions
-                </h2>
-                <div className="mt-8 grid gap-8">
-                  {article.faq.map((entry) => (
-                    <div key={entry.question}>
-                      <h3 className="text-ink font-serif font-medium tracking-[-0.025em] text-xl leading-snug">
-                        {entry.question}
-                      </h3>
-                      <p className="text-ink-soft mt-2 font-serif text-lg leading-[1.6] text-pretty">
-                        {entry.answer}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </section>
-            )}
-
             {article.sources.length > 0 && (
-              <section aria-labelledby="sources-heading" className="border-rule mt-16 border-t pt-10">
+              <section aria-labelledby="sources-heading" className="border-rule mt-20 border-t pt-10">
                 <h2
                   id="sources-heading"
                   className="text-ink font-serif font-medium tracking-[-0.02em] text-2xl leading-tight"
@@ -222,6 +199,37 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                     </li>
                   ))}
                 </ul>
+              </section>
+            )}
+
+            {/* Closed until asked, so that nothing talks over the essay's last line. */}
+            {article.faq.length > 0 && (
+              <section aria-labelledby="faq-heading" className="border-rule mt-14 border-t pt-10">
+                <h2
+                  id="faq-heading"
+                  className="text-ink font-serif font-medium tracking-[-0.02em] text-2xl leading-tight"
+                >
+                  Common questions
+                </h2>
+                <div className="mt-4">
+                  {article.faq.map((entry) => (
+                    <details key={entry.question} className="group border-rule border-b last:border-b-0">
+                      <summary className="flex cursor-pointer list-none items-baseline gap-4 py-4 [&::-webkit-details-marker]:hidden">
+                        {/* A window that lights up when its answer is open. */}
+                        <span
+                          aria-hidden="true"
+                          className="bg-night group-open:bg-lamp h-3.5 w-2.5 shrink-0 translate-y-px transition-colors duration-500"
+                        />
+                        <h3 className="text-ink decoration-rust font-serif font-medium tracking-[-0.02em] text-xl leading-snug underline-offset-4 group-hover:underline">
+                          {entry.question}
+                        </h3>
+                      </summary>
+                      <p className="text-ink-soft pb-6 pl-6.5 font-serif text-lg leading-[1.6] text-pretty">
+                        {entry.answer}
+                      </p>
+                    </details>
+                  ))}
+                </div>
               </section>
             )}
 

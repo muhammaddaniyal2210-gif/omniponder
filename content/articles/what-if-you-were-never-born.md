@@ -14,7 +14,7 @@ faq:
   - question: "Did we have a choice to be born?"
     answer: "No. To choose, there would already have to be somebody there doing the choosing, and before you were born there was nobody. That is also why nobody could have been robbed if you had never come. The question only opens once you are here to ask it."
   - question: "Is it better never to have been born?"
-    answer: "It is a very old thought. The chorus says so in Sophocles' Oedipus at Colonus, and the philosopher David Benatar has defended a version of it in our own time. The trouble with weighing a life against never having lived is that there is nobody on the other side of the scales."
+    answer: "It is a very old thought. The chorus says so in Sophocles' Oedipus at Colonus, and the philosopher David Benatar has defended a version of it in our own time. He argues that the absence of pain is good even if nobody is there to enjoy it, while missing a pleasure is only bad for somebody who exists to miss it. But if an absence can be good with nobody there to enjoy it, an evening can be lost with nobody there to lose it."
 sources:
   - text: "Lucretius, On the Nature of Things, Book III, translated by William Ellery Leonard"
     url: "https://www.gutenberg.org/ebooks/785"
@@ -29,6 +29,7 @@ sources:
   - text: "Aristotle, Nicomachean Ethics, Book VI, translated by W. D. Ross, quoting Agathon"
     url: "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html"
   - text: "Vladimir Nabokov, Speak, Memory, chapter 1"
+  - text: "David Benatar, Better Never to Have Been (2006)"
   - text: "Vladimir Jankélévitch, L'Irréversible et la nostalgie (1974). The plaque is at 1 Quai aux Fleurs, Paris"
     url: "https://www.hmdb.org/m.asp?m=258808"
 ---
@@ -65,7 +66,9 @@ When a man isn't around, the angel tells him, "he leaves an awful hole."
 
 It is a lovely film, and I think its comfort is dangerous. It works by arithmetic. Add up everyone you helped, and look, you are in credit. George is, heavily. But most of us never pulled a brother out of the ice, and anyone who does the sum honestly has to fill in the other column too: the people they hurt, the place that might have gone to someone better. A person who is low, at three in the morning, is the worst accountant in the world. I wouldn't hand them that sheet of paper.
 
-There is a deeper trouble. The town without George has a hole in it the shape of George. It has to, or there is no film. The real world without you would have no such hole. Another child would have had your desk at school. Another name would be on the lease. The people who love you would have loved, and been tired, and had good summers, inside lives that felt complete to them. Somebody who does not exist might be sitting where you are sitting. I don't see any way round this.
+There is a deeper trouble. The town without George has a hole in it the shape of George. It has to, or there is no film. The real world without you would have no such hole. Another child would have had your desk at school. Another name would be on the lease. The people who love you would have loved, and been tired, and had good summers, inside lives that felt complete to them. Somebody who does not exist might be sitting where you are sitting.
+
+But be careful which world this is. It is the one you never came to. A world that has had you in it and then lost you is another place altogether. That one has the empty chair, and everyone in the kitchen knows whose it is.
 
 The good you have done is real, and I don't want to take a grain of it from you. But it tells us what you have been worth to other people, and that is another question. The answer to this one has to be somewhere else. I think it is back at the tree.
 
@@ -79,7 +82,7 @@ Freud caught people doing this with their own deaths. We cannot imagine them, he
 
 ![A painting of an almost bare room in sunlight. Wind lifts a long white curtain at an open balcony door. Two chairs are turned away from each other, and a tall mirror reflects a striped sofa and a picture frame but no person](/images/art/menzel-balcony-room-1845.jpg) *Adolph Menzel, The Balcony Room, 1845. Alte Nationalgalerie, Berlin. Public domain.*
 
-Or look at this room, in the flat in Berlin where Adolph Menzel lived with his mother and his brother and sister. The wind has got hold of the curtain. The sun has come in and lies on the floor. The two chairs are turned away from each other like people who have finished talking. The tall mirror gives back a striped sofa and the corner of a picture, and no face. I know of no better painting of a room with nobody in it. And somebody was standing there, or we would not have it.
+Or look at this room, in the flat in Berlin where Adolph Menzel lived with his mother and his brother and sister. The wind has got hold of the curtain. The sun has come in and lies on the floor. The two chairs are turned away from each other like people who have finished talking. The tall mirror gives back a striped sofa and the corner of a picture, and no face. There is nobody in it. But somebody was standing there, or we would not have it.
 
 [pull] You removed the person and kept the view.
 
@@ -89,7 +92,7 @@ So the exercise fails, and it is worth seeing how. The leaves would move without
 
 ## But Who Would Lose It?
 
-The objection comes at once, and it is a strong one. Lost to whom? If you had never been born, nobody would have been robbed of that evening, least of all you. There is no waiting room where the unborn sit with their coats on, listening for their names. The philosopher Derek Parfit pointed out how narrow the door was. If your parents had conceived a child even a month or two earlier or later, he argued, [it would have been somebody else](/article/no-gene-for-who-you-are). That other child is not grieving because you came instead. It would be silly to feel sorry for them, and so it must be just as silly to feel sorry for you, in the world where you are the one who didn't come.
+Lost to whom, though? If you had never been born, nobody would have been robbed of that evening, least of all you. There is no waiting room where the unborn sit with their coats on, listening for their names. The philosopher Derek Parfit pointed out how narrow the door was. If your parents had conceived a child even a month or two earlier or later, he argued, [it would have been somebody else](/article/no-gene-for-who-you-are). That other child is not grieving because you came instead. It would be silly to feel sorry for them, and so it must be just as silly to feel sorry for you, in the world where you are the one who didn't come.
 
 I think this is right, as far as it goes. No one is worse off. Now try it the other way round. Think of the person you love most, and take *them* out. In that world you are not grieving. You don't know. You are in the kitchen, laughing at somebody's story, and the table is laid for the right number. "No one is worse off" is true of everyone in that room. And if you could get in there for one minute you would want to take them all by the shoulders, yourself first.
 

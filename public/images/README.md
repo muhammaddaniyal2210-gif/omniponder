@@ -9,8 +9,10 @@ file's licence). Make sure the picture shows what the text says it shows. Save a
 `.jpg`, 1700 to 2000px wide where the source allows, so that it is sharp on every screen.
 Next.js makes the smaller sizes.
 
-**On the page** a wide picture is up to 976px across and never taller than 700px or the
-reader's screen. A tall one is 448px across. The styles do this; do not crop a painting for it.
+**On the page** every wide picture is 672px across, the width of the text, and every tall one
+is 448px. None is taller than the reader's screen, and all have the same soft corners. The
+styles do this; do not crop a painting for it. Only diagrams run wider, because they have words
+in them. Never save a picture with blank bars at its sides: the frame would go round the bars.
 
 Paintings go in `art/`. Photographs are tinted slightly to sit on the paper; paintings
 in that folder keep their own colours.
@@ -32,7 +34,7 @@ reserved frame. Fix it before publishing.
 | `swimmers-clothes-lake-providence-1940.jpg` | Marion Post Wolcott, Farm Security Administration, 1940; Library of Congress, LCCN 2017877470, public domain. Cropped to remove the slide mount. |
 | `daguerre-boulevard-du-temple-1838.jpg` | Louis Daguerre, *Boulevard du Temple*, about 1838; Wikimedia Commons, public domain. A detail, so that the two men can be found on a phone. |
 | `art/backer-by-lamplight-1890.jpg` | Harriet Backer, *By Lamplight* (*Ved lampelys*), 1890, National Museum, Oslo; Google Art Project through Wikimedia Commons, public domain |
-| `reading-the-genome.jpg` | National Cancer Institute (John Crawford), public domain |
+| `reading-dna-by-eye-1989.jpg` (`reading-the-genome.jpg` is the old copy with blank bars, kept for links already shared) | National Cancer Institute (John Crawford), public domain |
 | `reading-library-of-congress.jpg` | Carol M. Highsmith; Library of Congress, dedicated to the public domain |
 | `art/menzel-balcony-room-1845.jpg` | Adolph Menzel, *The Balcony Room*, 1845, Alte Nationalgalerie, Berlin; Wikimedia Commons, public domain |
 | `art/hammershoi-young-oaks-1907.jpg` | Vilhelm Hammershøi, *Young Oaks* (*Unge ege*), 1907, KMS9202; SMK Open, public domain. Edges trimmed. |

@@ -253,8 +253,8 @@ async function prepareImages(html: string, slug: string) {
 
     const { width, height } = dimensions
     // The stylesheet uses the shape to keep every picture within one screen.
-    const shape =
-      height > width ? ' data-portrait' : ` style="--shape:${(width / height).toFixed(3)}"`
+    const tall = height > width ? ' data-portrait' : ''
+    const shape = `${tall} style="--shape:${(width / height).toFixed(3)}"`
     const size = `width="${width}" height="${height}" loading="lazy" decoding="async"${shape}`
 
     if (/\.svg$/i.test(src)) {
@@ -275,7 +275,7 @@ async function prepareImages(html: string, slug: string) {
     const srcset = PHOTO_WIDTHS.map((w) => `${optimizedUrl(src, w)} ${w}w`).join(', ')
     parts.push(
       `<img class="${imageClass(src)}" src="${optimizedUrl(src, 1200)}" srcset="${srcset}" ` +
-        `sizes="(min-width: 68rem) 61rem, 100vw" alt="${alt}" ${size}>`
+        `sizes="(min-width: 45rem) 42rem, 100vw" alt="${alt}" ${size}>`
     )
   }
 

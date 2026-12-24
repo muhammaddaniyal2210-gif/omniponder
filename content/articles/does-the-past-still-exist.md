@@ -1,7 +1,7 @@
 ---
 title: "The Light Is Still On in Yesterday"
 seoTitle: "Does the Past Still Exist, or Is Yesterday Gone?"
-excerpt: "Somebody once called you in to eat, and the kitchen light was on. Does that evening still exist? A grieving poet and a dying physicist believed that it does."
+excerpt: "Somebody once called you in to eat, and the kitchen light was on. Does that evening still exist? A grieving poet came to believe that it does. Was he right?"
 date: "2026-12-24"
 image: "/images/art/backer-by-lamplight-1890.jpg"
 imageAlt: "A woman bent over her sewing in warm lamplight."
@@ -10,7 +10,7 @@ topic: "Metaphysics"
 tags: ["Does the Past Exist", "Philosophy of Time", "Block Universe", "Presentism and Eternalism", "Albert Einstein", "Thomas Hardy", "C. D. Broad", "Grief"]
 faq:
   - question: "Does the past still exist?"
-    answer: "Philosophers are divided. Presentists say that only the present is real, so the past has gone completely. Eternalists say that past, present and future are equally real, and that 'now' is only the place you happen to be. A third view holds that the past and the present are real and the future is not yet. This essay argues that the past is real, although nobody can go back to it."
+    answer: "Philosophers are divided. Presentists say that only the present is real, so the past has gone completely. Eternalists say that past, present and future are equally real, and that 'now' is only the place you happen to be. A third view holds that the past and the present are real and the future is not yet. This essay argues that the past is real, although nobody can go back to it, and admits that the same argument may make the future real too."
   - question: "Are the past, present and future happening at the same time?"
     answer: "No. Even if all three are equally real, they do not happen at one moment. An evening in your childhood happens then, once, and lasts as long as it lasted. What relativity takes away is the idea of a single present moment shared by the whole universe."
   - question: "What did Einstein say about the past, present and future?"
@@ -18,6 +18,8 @@ faq:
 sources:
   - text: "Thomas Hardy, 'The Voice' (December 1912), in Satires of Circumstance (1914)"
     url: "https://www.gutenberg.org/ebooks/2863"
+  - text: "A. Banerjee on 'The Voice,' The Victorian Web, with the later wording and Hardy's changes"
+    url: "https://victorianweb.org/authors/hardy/poems/voice.html"
   - text: "Thomas Hardy, 'The Self-Unseeing,' in Poems of the Past and the Present (1901)"
     url: "https://www.gutenberg.org/ebooks/3168"
   - text: "Thomas Hardy, 'The Absolute Explains' (New Year's Eve, 1922), in Human Shows, Far Phantasies, Songs, and Trifles (1925)"
@@ -62,9 +64,9 @@ Emma Hardy had died at the end of November. She and Thomas Hardy had once been b
 
 In one of them he hears her. "Woman much missed, how you call to me, call to me." He begs to see her as she was when she used to wait for him, in a blue gown whose shade he can still name. Then the doubt comes, the one that always comes. It may only be the breeze going over the wet field. She may be "ever consigned to existlessness, / Heard no more again far or near."
 
-Existlessness. It is an ugly word, and as far as I know he had to make it himself. *Dead* did not go far enough for what he was afraid of. He needed a word for somebody of whom there is nothing left over, anywhere, in the whole of what there is.
+Existlessness. It is a clumsy word, and as far as I know he had to make it himself. *Dead* did not go far enough for what he was afraid of. He needed a word for somebody of whom there is nothing left over, anywhere, in the whole of what there is. Later he took it out, and in the version most people know she is "ever dissolved to wan wistlessness." That is the better line. I trust the first one more.
 
-Ten years later he had changed his mind. I want to know whether he was entitled to.
+Ten years later he had changed his mind about where she was. I want to know whether he was entitled to.
 
 ## What Is a True Sentence Standing On?
 
@@ -94,7 +96,7 @@ Hardy was in his eighties when he got hold of Einstein's own short book on relat
 
 You can have the heart of that chapter from two people passing on a pavement. One of them is walking towards the Andromeda galaxy and the other away from it, though neither has noticed. Ask each of them what is going on out there at this moment. If the theory is right, and it has passed every test that anyone has thought of, their two answers lie more than five days apart. Neither has made a mistake. There is no great clock they could look up at to settle it.
 
-Now turn it round. Put somebody out there, moving away from us about as fast as a space station circles the earth, and let them ask what is happening here. By the same rule, worked out just as honestly, their *now* reaches us some sixty years back. It is a wet evening in November, say. A window has steamed over, and a child is being called and isn't coming. They can't see it, and nothing they do will ever touch it. But when they say *now*, that is the earth they mean.
+Now change places. Put somebody in Andromeda, moving away from us about as fast as a space station circles the earth, and let them ask what is happening here. By the same rule, their *now* reaches us some sixty years back. It is a wet evening in November, say. A window has steamed over, and a child is being called and isn't coming. They can't see it, and nothing they do will ever touch it. But when they say *now*, that is the earth they mean.
 
 If only the present exists, somebody has to tell us which present, and physics has looked for the mark and not found any. There may be one true now that no instrument can pick out, and some philosophers think so. The plainer reading is the one that took hold of Hardy. The whole road is there, and *now* is the name of wherever you happen to be standing on it.
 
@@ -108,13 +110,15 @@ On New Year's Eve, 1922, Hardy wrote out his answer to the wet field. It is a po
 
 The following June he put it in his notebook in prose, and in brackets, like a man noting a change of address. Emma, Mother and Father "are living still in the past."
 
-I would like to stop there. But an objection has been waiting all this time, and it is a hard one. If she is on that road, so is everything else. The cold years are on it, and the room under the roof, and the diaries. You cannot light one room of the past and leave the others dark. The hospital corridor is back there too. So is the thing you said on the telephone, and so is the worst hour of the person you loved most. The philosopher Arthur Prior put it plainly in 1959. When a pain stops we say thank goodness that's over, and nobody is thanking goodness for a date on the calendar. We are glad that it has *gone*. If nothing ever goes, what are we so glad about?
+I would like to stop there. But if she is on that road, so is everything else. The cold years are on it, and the room under the roof, and the diaries. You cannot light one room of the past and leave the others dark. The hospital corridor is back there too. So is the thing you said on the telephone, and so is the worst hour of the person you loved most. The philosopher Arthur Prior put it plainly in 1959. When a pain stops we say thank goodness that's over, and nobody is thanking goodness for a date on the calendar. We are glad that it has *gone*. If nothing ever goes, what are we so glad about?
 
 [pull] You cannot light one room of the past and leave the others dark.
 
-I have no answer that would silence him, but I have this much. The title of this essay cheats, and the word that cheats is *still*. It makes it sound as though the evening were running on at this minute in some back room, the same film over and over with the sound turned down. That would be a horror, in the end even for the good evenings. But the evening is not happening now. It happens then, once, and it takes as long as it takes. The pain in it lasts as long as it lasted, and being real doesn't buy it one minute more. When we thank goodness, I think we are thanking goodness that we have come out on the far side. A town where you were unhappy doesn't have to burn down before you can say that you have left it.
+Some of that trouble is my own doing. The title of this essay cheats, and the word that cheats is *still*. It makes it sound as though the evening were running on at this minute in some back room, the same film over and over with the sound turned down. That would be a horror, in the end even for the good evenings. But the evening is not happening now. It happens then, once, and it takes as long as it takes. The pain in it lasts as long as it lasted, and being real doesn't buy it one minute more. When we thank goodness, I think we are thanking goodness that we have come out on the far side. A town where you were unhappy doesn't have to burn down before you can say that you have left it.
 
-About the road ahead, the voice in the poem won't be drawn. It advises him to "let the future be," and I take the hint. In 1923, the same year as Hardy's note, the English philosopher C. D. Broad argued that the past and the present are real and that the future is, so far, nothing at all. What becomes past doesn't drop out of the world, he thought. The world has "fresh slices of existence" added to it, that's all. He may have been wrong about tomorrow. Tonight I just need him to be right about yesterday.
+About the road ahead, the voice in the poem won't be drawn. It advises him to "let the future be," and I would have been glad to take the hint. In 1923, the same year as Hardy's note, the English philosopher C. D. Broad argued that the past and the present are real and that the future is, so far, nothing at all. What becomes past doesn't drop out of the world, he thought. The world has "fresh slices of existence" added to it, that's all. Yesterday would be safe, and tomorrow would still be open.
+
+I wanted that very much, and I don't think I can have it. Broad needs one edge where the new slices go on, the same edge for everybody, and that is just what the two walkers took away. It gets worse. Let the somebody in Andromeda turn and come towards us, and their *now* falls some sixty years ahead of ours, among people who haven't been born. The argument that keeps her evening seems to keep all of that as well. If that is the price I will pay it, sooner than give her up. What it does to [our choosing](/article/no-gene-for-who-you-are) is a question for another night.
 
 ## What Cannot Get In
 

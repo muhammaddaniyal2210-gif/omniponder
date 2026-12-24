@@ -79,7 +79,9 @@ that "Comment" in the menu still leads to a way of writing to him.
 
 **Layout.** Everything hangs from one left edge, the same as the masthead. The
 text column is `42rem`; diagrams and pull-outs may use the space to its right.
-Sharp corners, no shadows.
+Paintings and photographs all share one frame: the width of the text column (tall ones
+`28rem`), never taller than the screen, with soft corners (`--radius-picture`). The owner
+asked for this. Everything else keeps sharp corners. No shadows.
 
 **The sky.** Every night ground has stars (`components/Stars.tsx`), placed by hand
 so that none sits behind a word; move them if the words move. The moon over the
@@ -95,7 +97,7 @@ reader reaches the foot of a page. One star falls, once, a few seconds after the
 homepage opens. A few stars waver, slowly and faintly.
 On wide screens a few leaves fall beside every essay without end
 (`components/FallingLeaves.tsx`): the owner found that space empty, and chose leaves
-over a tall candle. They keep out of the text column and fade before a picture or a
+over a tall candle. They keep out of the text column and fade before a diagram or a
 pull-out. Nothing else may loop. `components/LightsComeOn.tsx` lights each picture
 slowly when the reader comes to it and raises the button and the pull-out from below,
 once each; the reading text itself never moves.
