@@ -39,8 +39,11 @@ title, should name the question outright.
 - **Return to the opening** near the end, so the reader feels the distance travelled.
 - **Say what nobody knows.**
 
-Length follows the question. Most essays land between 7 and 12 minutes; going
-past 13 needs a reason. The reading time on the page is worked out from the text.
+Keep it short. The owner asked for this on 25 December 2026: people do not finish long
+essays. Aim for 6 to 8 minutes, about 1,300 to 1,700 words, and never go past 9. Depth
+comes from one idea followed to the end: one story, one or two thinkers, one objection.
+If a second story is good, save it for another essay. The reading time on the page is
+worked out from the text.
 
 ## Being found
 
