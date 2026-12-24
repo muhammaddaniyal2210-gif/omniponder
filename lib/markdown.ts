@@ -48,6 +48,8 @@ export type ArticleMeta = {
   image: string
   /** Alt text for `image`. Falls back to the title when empty. */
   imageAlt: string
+  /** Where the wide share crop sits on `image`: 0 is the top, 100 the bottom. */
+  imageFocus: number
   /** Pixel size of `image`, read from the file. 0 when there is no image. */
   imageWidth: number
   imageHeight: number
@@ -73,6 +75,7 @@ type Frontmatter = Partial<
     | 'sources'
     | 'image'
     | 'imageAlt'
+    | 'imageFocus'
     | 'featured',
     unknown
   >
@@ -188,6 +191,7 @@ async function toMeta(slug: string, data: Frontmatter, body: string): Promise<Ar
     readingTime: estimateReadingTime(wordCount),
     image: dimensions ? image : '',
     imageAlt: asString(data.imageAlt),
+    imageFocus: typeof data.imageFocus === 'number' ? data.imageFocus : 50,
     imageWidth: dimensions?.width ?? 0,
     imageHeight: dimensions?.height ?? 0,
     featured: data.featured === true,

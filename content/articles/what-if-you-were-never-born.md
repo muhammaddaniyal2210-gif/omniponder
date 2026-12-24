@@ -5,6 +5,7 @@ excerpt: "If you had never been born, the wind would still come and the people y
 date: "2026-12-24"
 image: "/images/art/menzel-balcony-room-1845.jpg"
 imageAlt: "An empty, sunlit room with the wind in the curtain."
+imageFocus: 100
 question: "What if you were never born?"
 topic: "Philosophy of Life"
 tags: ["Never Being Born", "Non-Existence", "Meaning of Life", "Lucretius", "Book of Job", "Virginia Woolf", "Derek Parfit", "Vladimir Jankélévitch"]

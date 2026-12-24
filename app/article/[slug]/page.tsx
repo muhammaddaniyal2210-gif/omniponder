@@ -19,7 +19,8 @@ import {
   topicSlug,
   windowScene,
 } from '@/lib/markdown'
-import { absoluteUrl, siteConfig } from '@/lib/site'
+import { sharePicture } from '@/lib/share-picture'
+import { absoluteUrl, pageAlternates, siteConfig } from '@/lib/site'
 
 const ARTICLE_BODY_ID = 'article-body'
 
@@ -41,6 +42,7 @@ export async function generateMetadata(props: PageProps<'/article/[slug]'>): Pro
   }
 
   const url = absoluteUrl(`/article/${article.slug}`)
+  const images = article.image ? [sharePicture(article)] : undefined
 
   return {
     // SERP title prefers the keyword-first seoTitle; social keeps the display title.
@@ -48,7 +50,7 @@ export async function generateMetadata(props: PageProps<'/article/[slug]'>): Pro
     description: article.excerpt,
     authors: [{ name: siteConfig.author }],
     keywords: article.tags,
-    alternates: { canonical: url },
+    alternates: pageAlternates(url),
     openGraph: {
       title: article.title,
       description: article.excerpt,
@@ -61,11 +63,13 @@ export async function generateMetadata(props: PageProps<'/article/[slug]'>): Pro
       section: article.topic,
       tags: article.tags,
       authors: [siteConfig.author],
+      images,
     },
     twitter: {
       card: 'summary_large_image',
       title: article.title,
       description: article.excerpt,
+      images,
     },
   }
 }

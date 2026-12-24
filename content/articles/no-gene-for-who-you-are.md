@@ -6,6 +6,7 @@ date: "2026-09-10"
 updated: "2026-12-24"
 image: "/images/reading-dna-by-eye-1989.jpg"
 imageAlt: "A scientist reading DNA sequencing film, 1989."
+imageFocus: 14
 question: "How much of who you are did you choose?"
 topic: "Self & Free Will"
 tags: ["Free Will", "Personal Identity", "Determinism", "Nature vs Nurture", "Aristotle", "Genetics of Personality", "Twin Studies", "Heritability"]

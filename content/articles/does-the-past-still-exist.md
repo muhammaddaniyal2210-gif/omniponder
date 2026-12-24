@@ -5,6 +5,7 @@ excerpt: "Somebody once called you in to eat, and the kitchen light was on. Does
 date: "2026-12-24"
 image: "/images/art/backer-by-lamplight-1890.jpg"
 imageAlt: "A woman bent over her sewing in warm lamplight."
+imageFocus: 12
 question: "Does the past still exist?"
 topic: "Metaphysics"
 tags: ["Does the Past Exist", "Philosophy of Time", "Block Universe", "Presentism and Eternalism", "Albert Einstein", "Thomas Hardy", "C. D. Broad", "Grief"]

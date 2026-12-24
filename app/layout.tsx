@@ -5,7 +5,7 @@ import Header from '@/components/header'
 import Footer from '@/components/footer'
 import JsonLd from '@/components/JsonLd'
 import { organizationSchema, websiteSchema } from '@/lib/structured-data'
-import { siteConfig, siteUrl } from '@/lib/site'
+import { pageAlternates, siteConfig, siteUrl } from '@/lib/site'
 import './globals.css'
 
 // One serif for everything that is read. Literata was drawn for Google's book
@@ -35,12 +35,7 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   authors: [{ name: siteConfig.author }],
-  alternates: {
-    canonical: siteUrl,
-    types: {
-      'application/rss+xml': [{ url: '/feed.xml', title: `${siteConfig.name} essays` }],
-    },
-  },
+  alternates: pageAlternates(siteUrl),
   openGraph: {
     title: siteConfig.title,
     description: siteConfig.description,

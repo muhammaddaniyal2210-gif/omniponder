@@ -52,3 +52,19 @@ export const contact: {
 export function absoluteUrl(path: string) {
   return new URL(path, `${siteUrl}/`).toString()
 }
+
+/**
+ * A page's own address, and the feed. Reading apps and Google's Follow button
+ * look for the feed on whatever page the reader is on. A page that sets
+ * `alternates` replaces the layout's, so each one has to name both.
+ */
+export function pageAlternates(url: string) {
+  return {
+    canonical: url,
+    types: {
+      'application/rss+xml': [
+        { url: absoluteUrl('/feed.xml'), title: `${siteConfig.name} essays` },
+      ],
+    },
+  }
+}

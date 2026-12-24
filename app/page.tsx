@@ -3,6 +3,7 @@ import Image from 'next/image'
 import LightsComeOn from '@/components/LightsComeOn'
 import LitLink from '@/components/LitLink'
 import NightHero from '@/components/NightHero'
+import Stars from '@/components/Stars'
 import {
   formatDate,
   getAllArticles,
@@ -137,37 +138,46 @@ export default async function HomePage() {
             )}
           </section>
         )}
-
-        <section aria-labelledby="subjects-heading" className="border-rule border-t py-16 sm:py-20">
-          <h2
-            id="subjects-heading"
-            className="text-ink font-serif font-medium tracking-[-0.03em] text-[2rem] leading-tight sm:text-[2.5rem]"
-          >
-            Five things we keep coming back to
-          </h2>
-          <dl className="mt-10 grid gap-x-16 gap-y-10 sm:grid-cols-2">
-            {CATEGORIES.map((category) => (
-              <div key={category.slug}>
-                <dt className="text-ink font-serif text-2xl font-medium tracking-[-0.02em]">
-                  {subjectsWithEssays.has(category.name) ? (
-                    <Link
-                      href={`/archive#${category.slug}`}
-                      className="decoration-rule-strong hover:decoration-rust underline decoration-1 underline-offset-[0.2em]"
-                    >
-                      {category.name}
-                    </Link>
-                  ) : (
-                    category.name
-                  )}
-                </dt>
-                <dd className="text-ink-muted mt-2 max-w-md font-serif text-lg leading-[1.5] text-pretty">
-                  {category.description}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </section>
       </div>
+
+      {/* On night, because lamp yellow cannot be read on the paper. It runs into the footer. */}
+      <section
+        aria-labelledby="subjects-heading"
+        className="on-night bg-night text-moon relative -mb-px"
+      >
+        <Stars sky="subjects" />
+        <div className="relative mx-auto max-w-6xl px-6 sm:px-10">
+          <div className="border-night-line border-b py-16 sm:py-24">
+            <h2
+              id="subjects-heading"
+              className="font-serif font-medium tracking-[-0.03em] text-[2rem] leading-tight text-balance sm:text-[2.5rem]"
+            >
+              Five things we keep coming back to
+            </h2>
+            <dl className="mt-10 grid gap-x-16 gap-y-10 sm:grid-cols-2">
+              {CATEGORIES.map((category) => (
+                <div key={category.slug}>
+                  <dt className="text-lamp font-serif text-[1.6rem] font-medium tracking-[-0.02em]">
+                    {subjectsWithEssays.has(category.name) ? (
+                      <Link
+                        href={`/archive#${category.slug}`}
+                        className="decoration-lamp-low hover:decoration-lamp underline decoration-1 underline-offset-[0.2em]"
+                      >
+                        {category.name}
+                      </Link>
+                    ) : (
+                      category.name
+                    )}
+                  </dt>
+                  <dd className="text-moon-muted mt-2 max-w-md font-serif text-lg leading-[1.5] text-pretty">
+                    {category.description}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </div>
+      </section>
     </>
   )
 }

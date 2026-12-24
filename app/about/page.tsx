@@ -6,7 +6,7 @@ import LitLink from '@/components/LitLink'
 import SocialLinks from '@/components/SocialLinks'
 import { CATEGORIES } from '@/lib/categories'
 import { aboutSchema } from '@/lib/structured-data'
-import { absoluteUrl, siteConfig } from '@/lib/site'
+import { absoluteUrl, pageAlternates, siteConfig } from '@/lib/site'
 
 const title = 'About OmniPonder, a Philosophy Journal'
 const description =
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   // Already carries the site name, so it opts out of the "| OmniPonder" suffix.
   title: { absolute: title },
   description,
-  alternates: { canonical: absoluteUrl('/about') },
+  alternates: pageAlternates(absoluteUrl('/about')),
   openGraph: {
     title,
     description,
@@ -80,7 +80,10 @@ export default function AboutPage() {
           <ul>
             {CATEGORIES.map((category) => (
               <li key={category.slug}>
-                <strong>{category.name}.</strong> {category.description}
+                <mark>
+                  <strong>{category.name}.</strong>
+                </mark>{' '}
+                {category.description}
               </li>
             ))}
           </ul>

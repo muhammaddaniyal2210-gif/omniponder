@@ -18,7 +18,7 @@ export default function Footer() {
       <div className="relative mx-auto max-w-6xl px-6 sm:px-10">
         <div className="border-night-line flex flex-col gap-8 border-t py-10 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <Link href="/" className="font-serif text-2xl font-medium tracking-[-0.02em]">
+            <Link href="/" className="text-lamp font-serif text-2xl font-medium tracking-[-0.02em]">
               OmniPonder
             </Link>
             <p className="text-moon-muted mt-2 text-[0.9375rem]">

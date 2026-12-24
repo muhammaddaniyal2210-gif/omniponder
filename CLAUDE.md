@@ -41,8 +41,10 @@ the site. Everything around it stays quiet.
 - **Paper** carries the reading: a plain warm tan. It takes its colour from old
   books and stops there. Do not add textures, page edges, drop capitals, ornaments
   or antique typefaces; the owner saw that version and rejected it.
-- **Lamp** yellow means a light that is on. On night it marks lit windows and
-  links; on paper it appears only as the marker-pen highlight.
+- **Lamp** yellow means a light that is on. On night it marks lit windows, links, the
+  OmniPonder name and the five subject names; the owner asked for the last two. It cannot
+  be read on paper, so there it appears only as the marker-pen highlight, or as a subject's
+  name on a piece of night (the signs in the essay list, the strip on the homepage).
 - **Rust** is the accent on paper: pull-outs, quotation bars, link hovers.
 
 Use the tokens in `app/globals.css`, never raw Tailwind colours.
@@ -122,6 +124,7 @@ topic:    "Philosophy of Life" # exactly one of the five subjects
 tags:     ["Epicurus", "..."] # 5–8 names and phrases people search for
 image:    "/images/….jpg"     # lead photograph, also used on the homepage
 imageAlt: "What the picture shows"
+imageFocus: 12               # where the wide share crop sits: 0 top, 100 bottom, 50 if left out
 faq:      # the three main questions, never more; shown on the page and sent to Google
   - question: "…"
     answer: "…"
@@ -147,11 +150,16 @@ Two marks keep a long read from going grey. Use them sparingly or they stop work
 - Every route sets its own title, description, canonical, OG and Twitter card.
   Absolute URLs come from `lib/site.ts`; never hardcode an origin.
 - JSON-LD lives in `lib/structured-data.ts` and must match what the page says.
-- Sitemap, robots, feed, share cards and `generateStaticParams` are generated from
+- Sitemap, robots, feed, share pictures and `generateStaticParams` are generated from
   the essay files.
+- Link previews, Google Discover and reading apps show `/article/<slug>/share.jpg`: a
+  1200 by 675 crop of the essay's own picture, with no words on it, as Google advises
+  (`lib/share-picture.ts`). Look at it before publishing and set `imageFocus` by eye.
+- Every page's `alternates` comes from `pageAlternates()`, which names the feed as well.
+  Without it, reading apps cannot follow the site from that page.
 - Each essay links to at least one other essay inside its text, and lists its sources.
 - After a new essay is live, run `npm run notify:search` (Bing and IndexNow). Google
-  needs "Request indexing" in Search Console.
+  needs "Request indexing" in Search Console. Bing Webmaster Tools has the site too.
 - One `<h1>` per page, no skipped heading levels, real alt text on every image.
 
 ## Code

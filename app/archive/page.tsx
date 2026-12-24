@@ -6,7 +6,7 @@ import Stars from '@/components/Stars'
 import { formatDate, getAllArticles, groupByTopic } from '@/lib/markdown'
 import { categoryDescription } from '@/lib/categories'
 import { essayIndexSchema } from '@/lib/structured-data'
-import { absoluteUrl, siteConfig } from '@/lib/site'
+import { absoluteUrl, pageAlternates, siteConfig } from '@/lib/site'
 
 const title = 'Philosophy Essays: Every Question So Far'
 const description =
@@ -15,7 +15,7 @@ const description =
 export const metadata: Metadata = {
   title,
   description,
-  alternates: { canonical: absoluteUrl('/archive') },
+  alternates: pageAlternates(absoluteUrl('/archive')),
   openGraph: {
     title: `${title} | ${siteConfig.name}`,
     description,
@@ -61,14 +61,15 @@ export default async function EssaysPage() {
             aria-labelledby={`${group.slug}-heading`}
             className="border-rule grid scroll-mt-8 gap-x-16 gap-y-8 border-b py-14 last:border-b-0 sm:py-20 lg:grid-cols-[17rem_minmax(0,1fr)]"
           >
-            <div>
+            {/* A lit sign: lamp yellow needs night behind it. */}
+            <div className="on-night bg-night self-start px-6 py-6 sm:px-7 sm:py-7">
               <h2
                 id={`${group.slug}-heading`}
-                className="text-ink font-serif text-2xl font-medium tracking-[-0.02em]"
+                className="text-lamp font-serif text-2xl font-medium tracking-[-0.02em]"
               >
                 {group.topic}
               </h2>
-              <p className="text-ink-muted mt-2 max-w-md font-serif text-lg leading-[1.5] text-pretty">
+              <p className="text-moon-muted mt-2 max-w-md font-serif text-lg leading-[1.5] text-pretty">
                 {categoryDescription(group.topic)}
               </p>
             </div>

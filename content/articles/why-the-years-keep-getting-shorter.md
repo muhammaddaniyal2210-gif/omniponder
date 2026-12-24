@@ -6,6 +6,7 @@ date: "2026-09-14"
 updated: "2026-12-24"
 image: "/images/swimmers-clothes-lake-providence-1940.jpg"
 imageAlt: "Swimmers' clothes on a pole by a lake, 1940."
+imageFocus: 4
 question: "Why does time go faster as you get older?"
 topic: "Philosophy of Life"
 tags: ["Philosophy of Time", "Why Time Speeds Up", "Augustine", "Seneca", "William James", "Memory", "Reminiscence Bump", "Time Perception"]

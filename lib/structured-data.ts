@@ -1,4 +1,5 @@
 import type { Article, ArticleMeta } from '@/lib/markdown'
+import { sharePicture } from '@/lib/share-picture'
 import { absoluteUrl, contact, siteConfig, siteUrl } from '@/lib/site'
 
 /**
@@ -71,11 +72,8 @@ export function articleSchema(article: Article) {
     description: article.excerpt,
     url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    // The essay's own picture first, then the share card Next generates for it.
-    image: [
-      ...(article.image ? [absoluteUrl(article.image)] : []),
-      absoluteUrl(`/article/${article.slug}/opengraph-image`),
-    ],
+    // The wide crop Google asks for first, then the whole picture.
+    ...(article.image && { image: [sharePicture(article).url, absoluteUrl(article.image)] }),
     datePublished: article.date,
     dateModified: article.updated,
     author,
