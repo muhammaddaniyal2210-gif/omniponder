@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
+import LitLink from '@/components/LitLink'
 
 export const metadata: Metadata = {
   title: 'Page not found',
@@ -20,12 +20,9 @@ export default function NotFound() {
         philosophy, so those older essays have been taken down. If you followed a link to one of
         them, that is why you are here.
       </p>
-      <Link
-        href="/archive"
-        className="bg-night text-moon hover:bg-ink mt-9 inline-block px-6 py-3.5 text-[0.9375rem] font-medium transition-colors"
-      >
-        See the essays
-      </Link>
+      <LitLink href="/archive" destination="all the essays" className="mt-9">
+        Come in, the lights are on
+      </LitLink>
     </div>
   )
 }

@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import LitLink from '@/components/LitLink'
 import NightHero from '@/components/NightHero'
 import {
   formatDate,
@@ -58,12 +59,9 @@ function LeadEssay({ essay }: { essay: ArticleMeta }) {
         <p className="text-ink-soft mt-6 max-w-xl font-serif text-xl leading-[1.55] text-pretty">
           {essay.excerpt}
         </p>
-        <Link
-          href={href}
-          className="bg-night text-moon hover:bg-ink mt-8 inline-block px-6 py-3.5 text-[0.9375rem] font-medium transition-colors"
-        >
-          Read the essay
-        </Link>
+        <LitLink href={href} destination={essay.title} className="mt-8">
+          Come in, the light is on
+        </LitLink>
       </div>
     </section>
   )
@@ -132,7 +130,7 @@ export default async function HomePage() {
                 href="/archive"
                 className="text-ink decoration-rule-strong hover:decoration-ink mt-8 inline-block text-[0.9375rem] font-medium underline underline-offset-4"
               >
-                See all essays
+                All the night questions
               </Link>
             )}
           </section>

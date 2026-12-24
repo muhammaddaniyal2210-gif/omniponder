@@ -3,7 +3,7 @@ import Contact from '@/components/Contact'
 import SocialLinks from '@/components/SocialLinks'
 
 const links = [
-  { label: 'Essays', href: '/archive' },
+  { label: 'Night questions', href: '/archive' },
   { label: 'About', href: '/about' },
 ]
 

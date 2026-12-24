@@ -63,8 +63,13 @@ adding one.
 
 **Type.** Literata (`font-serif`) for everything that is read; its optical-size
 axis must stay in `app/layout.tsx`. Inter Tight (`font-sans`) for navigation,
-dates, captions and buttons. Sentence case everywhere: no all-caps labels, no
+dates, captions and form buttons. Sentence case everywhere: no all-caps labels, no
 wide tracking, no labels stacked above headings.
+
+**Links that invite.** The way into an essay is `components/LitLink.tsx`: a piece
+of night wall with one window lit, saying "Come in, the light is on". The list of
+essays is called "Night questions" in the menu and footer. The owner found "Read
+the essay", "Essays" and "More questions" too casual, so do not bring them back.
 
 **Layout.** Everything hangs from one left edge, the same as the masthead. The
 text column is `42rem`; diagrams and pull-outs may use the space to its right.

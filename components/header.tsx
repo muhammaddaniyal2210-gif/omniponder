@@ -1,14 +1,15 @@
 import Link from 'next/link'
 
 const navItems = [
-  { label: 'Essays', href: '/archive' },
-  { label: 'About', href: '/about' },
-  { label: 'Comment', href: '#contact' },
+  { label: 'Night questions', href: '/archive', fit: '' },
+  { label: 'About', href: '/about', fit: 'max-[22rem]:hidden' },
+  { label: 'Comment', href: '#contact', fit: 'max-[28rem]:hidden' },
 ]
 
 /**
- * Three links fit on a phone, so there is no menu to open. On the very smallest
- * screens About steps aside; the footer still has it.
+ * No menu to open on a phone. Comment steps aside there, because the comment
+ * box closes every page, and on the very smallest screens About does too; the
+ * footer still has it.
  */
 export default function Header() {
   return (
@@ -27,9 +28,7 @@ export default function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className={`text-moon-muted hover:text-moon px-1.5 py-3 text-[0.9375rem] transition-colors sm:px-2 ${
-                item.href === '/about' ? 'max-[22rem]:hidden' : ''
-              }`}
+              className={`text-moon-muted hover:text-moon px-1.5 py-3 text-[0.9375rem] whitespace-nowrap transition-colors sm:px-2 ${item.fit}`}
             >
               {item.label}
             </Link>

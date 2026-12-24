@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import Link from 'next/link'
 import JsonLd from '@/components/JsonLd'
+import LitLink from '@/components/LitLink'
 import SocialLinks from '@/components/SocialLinks'
 import { CATEGORIES } from '@/lib/categories'
 import { aboutSchema } from '@/lib/structured-data'
@@ -115,12 +115,9 @@ export default function AboutPage() {
         </section>
 
         <p className="border-rule border-t pt-10 pb-20">
-          <Link
-            href="/archive"
-            className="bg-night text-moon hover:bg-ink inline-block px-6 py-3.5 text-[0.9375rem] font-medium transition-colors"
-          >
-            Read the essays
-          </Link>
+          <LitLink href="/archive" destination="all the essays">
+            Come in, the lights are on
+          </LitLink>
         </p>
       </div>
     </>
