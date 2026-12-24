@@ -6,6 +6,7 @@ import ReadingProgress from '@/components/ReadingProgress'
 import JsonLd from '@/components/JsonLd'
 import { LitWindow } from '@/components/NightWindows'
 import ShareButtons from '@/components/ShareButtons'
+import Stars from '@/components/Stars'
 import { articleSchema, breadcrumbSchema, faqSchema } from '@/lib/structured-data'
 import {
   formatDate,
@@ -90,7 +91,8 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
 
       <article>
         {/* Clipped, or the candle's glow would widen the page on a phone. */}
-        <header className="on-night bg-night text-moon overflow-hidden">
+        <header className="on-night bg-night text-moon relative overflow-hidden">
+          <Stars sky="title" />
           <div className="relative mx-auto grid max-w-6xl gap-x-14 gap-y-8 px-6 pt-8 pb-36 sm:px-10 sm:pt-16 lg:pb-20 md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
             {/* The essay's own window, from the building on the homepage. */}
             <div

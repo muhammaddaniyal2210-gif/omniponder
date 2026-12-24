@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import Stars from '@/components/Stars'
 
 const navItems = [
   { label: 'Night Thoughts', href: '/archive', fit: '' },
@@ -13,8 +14,9 @@ const navItems = [
  */
 export default function Header() {
   return (
-    <header className="on-night bg-night text-moon">
-      <div className="mx-auto flex h-[4.5rem] max-w-6xl items-center justify-between gap-4 px-6 sm:px-10">
+    <header className="on-night bg-night text-moon relative">
+      <Stars sky="masthead" />
+      <div className="relative mx-auto flex h-[4.5rem] max-w-6xl items-center justify-between gap-4 px-6 sm:px-10">
         <Link
           href="/"
           aria-label="OmniPonder home"

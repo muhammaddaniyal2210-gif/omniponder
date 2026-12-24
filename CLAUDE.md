@@ -77,13 +77,20 @@ Suggest new wording for menus, buttons and headings, and wait for his yes.
 text column is `42rem`; diagrams and pull-outs may use the space to its right.
 Sharp corners, no shadows.
 
+**The sky.** Every night ground has stars (`components/Stars.tsx`), placed by hand
+so that none sits behind a word; move them if the words move. The moon over the
+building (`components/Moon.tsx`) is in the phase it really has that night.
+
 **Motion.** One old flame per page, and each plays once. On the homepage a gas
 lamp (`components/StreetLamp.tsx`) sputters, catches, and the windows answer it,
-all in about three seconds. On an essay a candle (`components/ReadingCandle.tsx`)
-stands on the edge of the page, out until the reader first scrolls to it. The
-owner asked for both. Do not add a third, and do not let either loop. Everything
-else moves only when the reader does something. Draw things lit and let the
-animation hold them back, so `prefers-reduced-motion` simply shows them lit.
+all in about three seconds; it stands at the right-hand corner of the building,
+away from the words, because the owner disliked it in the middle. On an essay a
+candle (`components/ReadingCandle.tsx`) stands on the edge of the page, out until
+the reader first scrolls to it. The LinkedIn and Substack icons light when the
+reader reaches the foot of a page. One star falls, once, a few seconds after the
+homepage opens. A few stars waver, slowly and faintly, and nothing else may loop.
+Draw things lit and let the animation hold them back, so `prefers-reduced-motion`
+simply shows them lit.
 
 **Check at 375px and 320px.** Read `window.innerWidth` as well as `scrollWidth`:
 phones widen the page to fit an overflowing element, which hides the overflow.

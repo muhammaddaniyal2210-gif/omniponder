@@ -9,6 +9,8 @@ import {
 } from 'react'
 import Link from 'next/link'
 import { DarkWindow, LitWindow } from '@/components/NightWindows'
+import Moon from '@/components/Moon'
+import Stars from '@/components/Stars'
 import StreetLamp from '@/components/StreetLamp'
 
 export type HeroEssay = {
@@ -74,8 +76,10 @@ export default function NightHero({ essays, children }: NightHeroProps) {
   }
 
   return (
-    <section className="on-night bg-night text-moon overflow-hidden">
-      <div className="mx-auto grid max-w-6xl px-6 sm:px-10 lg:min-h-[40rem] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-16 xl:gap-28">
+    <section className="on-night bg-night text-moon relative overflow-hidden">
+      <Stars sky="street" />
+      <div aria-hidden="true" className="shooting-star" />
+      <div className="relative mx-auto grid max-w-6xl px-6 sm:px-10 lg:min-h-[40rem] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-16 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
         <div className="lamp-lit-words flex flex-col justify-center pt-10 pb-24 sm:pt-16 lg:py-20">
           {children}
 
@@ -99,7 +103,9 @@ export default function NightHero({ essays, children }: NightHeroProps) {
 
         {/* The building runs off the bottom of the hero, like any building seen from the street. */}
         <div className="relative self-end lg:h-full">
-          <div className="bg-night-deep lg:absolute lg:inset-x-0 lg:top-20 lg:bottom-0">
+          <Moon className="-top-[4.9rem] left-[40%] w-9 lg:top-11 lg:left-[-4.25rem] lg:w-12 xl:left-[-5rem] xl:w-14" />
+          {/* On a wide screen it leaves the corner of the street to the lamp. */}
+          <div className="bg-night-deep relative lg:absolute lg:top-20 lg:right-[4.75rem] lg:bottom-0 lg:left-0 xl:right-[6.5rem]">
             <div
               aria-hidden="true"
               className="bg-night-deep absolute -top-3 right-[-0.5rem] left-[-0.5rem] h-3"
@@ -147,8 +153,9 @@ export default function NightHero({ essays, children }: NightHeroProps) {
               })}
             </ul>
             {/* On a phone the post runs between the last two columns of windows and hides
-                none of them; with more room the lamp stands to the left of the building. */}
-            <StreetLamp className="absolute -top-[5.75rem] right-[calc(1.375rem+(100%-5.75rem)/6)] bottom-0 translate-x-1/2 sm:right-[calc(2.375rem+(100%-9.75rem)/6)] lg:top-[20%] lg:right-auto lg:left-[-2.25rem] lg:-translate-x-1/2 xl:top-[12%] xl:left-[-3.75rem] xl:w-[4.75rem]" />
+                none of them; with more room the lamp stands at the corner of the building,
+                on the side away from the words. */}
+            <StreetLamp className="absolute -top-[5.75rem] right-[calc(1.375rem+(100%-5.75rem)/6)] bottom-0 translate-x-1/2 sm:right-[calc(2.375rem+(100%-9.75rem)/6)] lg:top-[20%] lg:right-[-4.75rem] lg:translate-x-0 xl:top-[14%] xl:right-[-6.5rem] xl:w-[4.75rem]" />
           </div>
         </div>
       </div>

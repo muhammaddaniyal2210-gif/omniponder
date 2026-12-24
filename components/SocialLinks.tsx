@@ -27,7 +27,7 @@ const sizes = {
 
 const tones = {
   paper: 'text-ink-muted hover:text-ink',
-  night: 'text-moon-muted hover:text-moon',
+  night: 'text-lamp hover:text-moon relative',
 } as const
 
 export default function SocialLinks({

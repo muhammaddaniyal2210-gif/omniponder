@@ -10,7 +10,7 @@ export default function Contact() {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className="mx-auto grid max-w-6xl scroll-mt-8 gap-10 px-6 py-16 sm:px-10 sm:py-20 md:grid-cols-2 md:gap-16"
+      className="relative mx-auto grid max-w-6xl scroll-mt-8 gap-10 px-6 py-16 sm:px-10 sm:py-20 md:grid-cols-2 md:gap-16"
     >
       <div>
         <h2

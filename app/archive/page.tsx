@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import JsonLd from '@/components/JsonLd'
+import Stars from '@/components/Stars'
 import { formatDate, getAllArticles, groupByTopic } from '@/lib/markdown'
 import { categoryDescription } from '@/lib/categories'
 import { essayIndexSchema } from '@/lib/structured-data'
@@ -37,8 +38,9 @@ export default async function EssaysPage() {
     <>
       <JsonLd data={essayIndexSchema(essays, description)} />
 
-      <header className="on-night bg-night text-moon">
-        <div className="mx-auto max-w-6xl px-6 pt-12 pb-16 sm:px-10 sm:pt-20 sm:pb-24">
+      <header className="on-night bg-night text-moon relative">
+        <Stars sky="list" />
+        <div className="relative mx-auto max-w-6xl px-6 pt-12 pb-16 sm:px-10 sm:pt-20 sm:pb-24">
           <h1 className="max-w-3xl font-serif font-medium tracking-[-0.03em] text-[2.75rem] leading-[1.03] text-balance sm:text-[4.25rem]">
             Every question so far
           </h1>

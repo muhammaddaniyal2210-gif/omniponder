@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import Contact from '@/components/Contact'
 import SocialLinks from '@/components/SocialLinks'
+import Stars from '@/components/Stars'
+import WhenSeen from '@/components/WhenSeen'
 
 const links = [
   { label: 'Night Thoughts', href: '/archive' },
@@ -9,10 +11,11 @@ const links = [
 
 export default function Footer() {
   return (
-    <footer className="on-night bg-night text-moon">
+    <footer className="on-night bg-night text-moon relative overflow-hidden">
+      <Stars sky="footer" />
       <Contact />
 
-      <div className="mx-auto max-w-6xl px-6 sm:px-10">
+      <div className="relative mx-auto max-w-6xl px-6 sm:px-10">
         <div className="border-night-line flex flex-col gap-8 border-t py-10 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <Link href="/" className="font-serif text-2xl font-medium tracking-[-0.02em]">
@@ -35,7 +38,9 @@ export default function Footer() {
                 </Link>
               ))}
             </nav>
-            <SocialLinks label="OmniPonder social accounts" tone="night" />
+            <WhenSeen className="social-lights">
+              <SocialLinks label="OmniPonder social accounts" tone="night" />
+            </WhenSeen>
           </div>
         </div>
       </div>

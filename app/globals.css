@@ -205,6 +205,155 @@ body {
   }
 }
 
+/* ── The sky ─────────────────────────────────────────────────────────────
+   Stars come out as a page opens and a few of them waver, slowly and faintly.
+   One falls, once, over the building. The moon is tonight's. */
+.moon-glow {
+  background: radial-gradient(closest-side, rgb(232 236 247 / 0.3) 38%, rgb(232 236 247 / 0.09) 66%, transparent);
+}
+
+.shooting-star {
+  position: absolute;
+  top: 34%;
+  left: 52%;
+  width: 6rem;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, var(--color-moon));
+  opacity: 0;
+  rotate: 24deg;
+  pointer-events: none;
+}
+
+@media (min-width: 64rem) {
+  .shooting-star {
+    top: 1%;
+    left: 57%;
+    width: 8rem;
+    rotate: 11deg;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes come-out {
+    from {
+      opacity: 0.25;
+    }
+  }
+
+  @keyframes twinkle {
+    50% {
+      opacity: 0.12;
+    }
+  }
+
+  @keyframes falls {
+    0% {
+      opacity: 0;
+      transform: translateX(0) scaleX(0.2);
+    }
+    18% {
+      opacity: 0.9;
+    }
+    60% {
+      opacity: 0.7;
+    }
+    100% {
+      opacity: 0;
+      transform: translateX(15rem) scaleX(1);
+    }
+  }
+
+  .stars {
+    animation: come-out 2200ms ease-out backwards;
+  }
+
+  .star-twinkles {
+    animation: twinkle 6s ease-in-out infinite;
+  }
+
+  .moon-rises {
+    animation: come-out 2600ms ease-out 300ms backwards;
+  }
+
+  .shooting-star {
+    transform-origin: 100% 50%;
+    animation: falls 1300ms ease-out 5200ms backwards;
+  }
+}
+
+/* ── The last lights ─────────────────────────────────────────────────────
+   LinkedIn and Substack are dark until the reader reaches the foot of the page.
+   Then they catch, one after the other, and stay lit. */
+.social-lights a::before {
+  content: "";
+  position: absolute;
+  inset: -0.9rem;
+  background: radial-gradient(closest-side, rgb(246 198 103 / 0.42), rgb(246 198 103 / 0.12) 55%, transparent);
+  pointer-events: none;
+}
+
+.social-lights svg {
+  position: relative;
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .social-lights:not([data-seen]) a {
+    color: var(--color-moon-muted);
+  }
+
+  .social-lights:not([data-seen]) a::before {
+    opacity: 0;
+  }
+
+  @keyframes icon-catches {
+    0%,
+    22% {
+      color: var(--color-moon-muted);
+    }
+    12%,
+    40% {
+      color: var(--color-lamp);
+    }
+    52% {
+      color: var(--color-lamp-low);
+    }
+  }
+
+  @keyframes icon-glows {
+    0%,
+    22% {
+      opacity: 0;
+      scale: 0.5;
+    }
+    12% {
+      opacity: 0.5;
+    }
+    40% {
+      opacity: 0.8;
+    }
+    52% {
+      opacity: 0.35;
+    }
+    80% {
+      opacity: 1;
+      scale: 1.25;
+    }
+  }
+
+  .social-lights[data-seen] a {
+    animation: icon-catches 1500ms ease-out 350ms backwards;
+  }
+
+  .social-lights[data-seen] a::before {
+    animation: icon-glows 1800ms ease-out 350ms backwards;
+  }
+
+  .social-lights[data-seen] li:nth-child(2) a,
+  .social-lights[data-seen] li:nth-child(2) a::before {
+    animation-delay: 950ms;
+  }
+}
+
 /* ── The candle on the page ──────────────────────────────────────────────
    Every essay has one. It is out until the reader first scrolls, then it
    catches, lights the top of the page, and stays lit. */
