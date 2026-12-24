@@ -34,10 +34,17 @@ export const siteConfig = {
  * to be public. Never put the email address itself here: this repository is
  * public too. Until there is a key, the section shows the LinkedIn link instead.
  * `whatsapp` is an invite link; its line appears once it is filled in.
+ * `substack` is where readers subscribe by email.
  */
-export const contact: { commentsKey: string; linkedin: string; whatsapp: string } = {
+export const contact: {
+  commentsKey: string
+  linkedin: string
+  substack: string
+  whatsapp: string
+} = {
   commentsKey: '',
   linkedin: 'https://www.linkedin.com/in/muhammad-daniyal-3139a23b2/',
+  substack: 'https://omniponder.substack.com',
   whatsapp: '',
 }
 

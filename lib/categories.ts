@@ -1,9 +1,9 @@
 /**
- * The four subjects — the single source of truth for OmniPonder's structure.
+ * The five subjects: the single source of truth for OmniPonder's structure.
  * Homepage, essay index, article pages and the About page all read from here.
  *
  * `slug` is what `topicSlug()` in lib/markdown.ts produces from `name`
- * ("Life & Death" → "life-death"), so the index anchors and the subject links
+ * ("Philosophy of Life" → "philosophy-of-life"), so the index anchors and the subject links
  * on article pages line up without a second mapping.
  */
 export type Category = {
@@ -14,9 +14,9 @@ export type Category = {
 
 export const CATEGORIES: Category[] = [
   {
-    name: 'Life & Death',
-    slug: 'life-death',
-    description: 'Being born at all, running out of time, and what makes a life worth having.',
+    name: 'Philosophy of Life',
+    slug: 'philosophy-of-life',
+    description: 'Being born at all, the time you are given, and what gives a life its meaning.',
   },
   {
     name: 'Self & Free Will',
@@ -33,6 +33,11 @@ export const CATEGORIES: Category[] = [
     slug: 'ai-being-human',
     description: 'What stays ours to think, feel and decide once machines can write and talk.',
   },
+  {
+    name: 'Metaphysics',
+    slug: 'metaphysics',
+    description: 'Why there is anything at all, what time is, and how much of the world we ever see.',
+  },
 ]
 
 const orderByName = new Map(CATEGORIES.map((category, index) => [category.name, index]))
@@ -45,7 +50,7 @@ export function categoryOrder(name: string): number {
   return orderByName.get(name) ?? Number.POSITIVE_INFINITY
 }
 
-/** The description for a category name, or '' if it is not one of the four. */
+/** The description for a category name, or '' if it is not one of the five. */
 export function categoryDescription(name: string): string {
   return descriptionByName.get(name) ?? ''
 }

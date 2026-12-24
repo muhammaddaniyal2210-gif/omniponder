@@ -140,7 +140,7 @@ export default async function HomePage() {
             id="subjects-heading"
             className="text-ink font-serif font-medium tracking-[-0.03em] text-[2rem] leading-tight sm:text-[2.5rem]"
           >
-            Four things we keep coming back to
+            Five things we keep coming back to
           </h2>
           <dl className="mt-10 grid gap-x-16 gap-y-10 sm:grid-cols-2">
             {CATEGORIES.map((category) => (

@@ -1,6 +1,6 @@
 /*
  * lucide-react removed every brand mark in v1 — there is no Twitter, Linkedin,
- * or Facebook export to import. These three logos are therefore inlined as SVG
+ * or Facebook export to import. These logos are therefore inlined as SVG
  * paths and shared by ShareButtons and SocialLinks so the marks live in exactly
  * one place. lucide still supplies all non-brand UI icons.
  */
@@ -27,6 +27,14 @@ export function FacebookIcon({ className }: BrandIconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
       <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+    </svg>
+  )
+}
+
+export function SubstackIcon({ className }: BrandIconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+      <path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z" />
     </svg>
   )
 }

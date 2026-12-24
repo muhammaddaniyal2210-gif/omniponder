@@ -14,9 +14,9 @@ Definition pieces ("What is existentialism?") do not belong, and neither do
 politics, economics, history or science for their own sake. Science is welcome
 as evidence for an answer.
 
-Four subjects, defined once in `lib/categories.ts`: **Life & Death**, **Self &
-Free Will**, **Right & Wrong**, **AI & Being Human**. How to choose and write an
-essay is in `docs/editorial-guide.md`.
+Five subjects, defined once in `lib/categories.ts`: **Philosophy of Life**,
+**Self & Free Will**, **Right & Wrong**, **AI & Being Human**, **Metaphysics**.
+How to choose and write an essay is in `docs/editorial-guide.md`.
 
 Essays from the site's earlier, wider life are in `content/retired/`. They are
 not built and their addresses return a 404. Its README says how to restore one.
@@ -87,7 +87,7 @@ seoTitle: "Optional search title, under 60 characters"
 excerpt:  "Meta description and standfirst. 150–158 characters, a full sentence."
 date:     "YYYY-MM-DD"
 updated:  "YYYY-MM-DD"        # only after a real revision
-topic:    "Life & Death"      # exactly one of the four subjects
+topic:    "Philosophy of Life" # exactly one of the five subjects
 tags:     ["Epicurus", "..."] # 5–8 names and phrases people search for
 image:    "/images/….jpg"     # lead photograph, also used on the homepage
 imageAlt: "What the picture shows"

@@ -23,6 +23,13 @@ export default function Contact() {
           Say what an essay left you with, or where you think it is wrong. Or send the question that
           keeps you awake.
         </p>
+        <p className="text-moon-muted mt-6 max-w-md font-serif text-lg leading-[1.55] text-pretty">
+          To hear when a new essay is out,{' '}
+          <a href={contact.substack} target="_blank" rel="noopener noreferrer" className={linkStyle}>
+            subscribe on Substack
+          </a>
+          .
+        </p>
         {contact.whatsapp && (
           <p className="mt-6 text-xl">
             <a href={contact.whatsapp} target="_blank" rel="noopener noreferrer" className={linkStyle}>

@@ -10,7 +10,7 @@ To bring one back:
 
 1. Move the `.md` file to `content/articles/`.
 2. Move the images it uses from `content/retired/images/` to `public/images/`.
-3. Give it a `question` and set `topic` to one of the four subjects.
+3. Give it a `question` and set `topic` to one of the five subjects.
 4. Redraw its diagrams in the current colours, with a `-phone.svg` version.
 
 NASA, Library of Congress and other credits are in each essay's captions and must

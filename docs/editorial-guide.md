@@ -16,8 +16,8 @@ A question is ready when all four are true:
 3. **It can be asked in plain words**, without naming a school or an "-ism".
 4. **People search for it**, or for something close to it. Check before writing.
 
-The four subjects are Life & Death, Self & Free Will, Right & Wrong, and AI &
-Being Human. If a question fits none of them, it is probably not for this site.
+The five subjects are Philosophy of Life, Self & Free Will, Right & Wrong, AI &
+Being Human, and Metaphysics. If a question fits none of them, it is probably not for this site.
 
 ## The title
 

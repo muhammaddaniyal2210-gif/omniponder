@@ -6,7 +6,7 @@ date: "2026-12-24"
 image: "/images/art/menzel-balcony-room-1845.jpg"
 imageAlt: "An empty, sunlit room with the wind in the curtain."
 question: "What if you were never born?"
-topic: "Life & Death"
+topic: "Philosophy of Life"
 tags: ["Never Being Born", "Non-Existence", "Meaning of Life", "Lucretius", "Book of Job", "Virginia Woolf", "Derek Parfit", "Vladimir Jankélévitch"]
 faq:
   - question: "What would happen if you were never born?"

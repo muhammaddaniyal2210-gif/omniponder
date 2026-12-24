@@ -178,7 +178,7 @@ async function toMeta(slug: string, data: Frontmatter, body: string): Promise<Ar
     date,
     updated: asString(data.updated, date),
     excerpt: curl(asString(data.excerpt)),
-    // `topic` is one of the four subjects in lib/categories and drives the
+    // `topic` is one of the five subjects in lib/categories and drives the
     // grouping on the essay index.
     topic: asString(data.topic, tags[0] ?? 'General'),
     tags,
@@ -403,7 +403,7 @@ export function topicSlug(topic: string) {
 
 /**
  * Groups articles by subject (the `topic` field) for the essay index. Groups
- * follow the order in lib/categories; any topic outside the four sorts after
+ * follow the order in lib/categories; any topic outside the five sorts after
  * them by volume, then alphabetically. Each group stays newest first, and a
  * subject with no essays yet produces no group.
  */

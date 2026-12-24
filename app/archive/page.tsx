@@ -8,7 +8,7 @@ import { absoluteUrl, siteConfig } from '@/lib/site'
 
 const title = 'Philosophy Essays: Every Question So Far'
 const description =
-  'Every OmniPonder essay, listed by the question it answers. Life and death, the self and free will, right and wrong, AI and being human.'
+  'Every OmniPonder essay, listed by the question it answers: the philosophy of life, free will, right and wrong, being human beside AI, and metaphysics.'
 
 export const metadata: Metadata = {
   title,

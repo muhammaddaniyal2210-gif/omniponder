@@ -31,7 +31,7 @@ for (const file of readdirSync(dir).filter((name) => name.endsWith('.md'))) {
   }
 
   check(data.question, 'no question')
-  check(topics.includes(data.topic), `topic "${data.topic}" is not one of the four subjects`)
+  check(topics.includes(data.topic), `topic "${data.topic}" is not one of the five subjects`)
   const excerpt = data.excerpt?.length ?? 0
   check(excerpt >= 140 && excerpt <= 160, `excerpt is ${excerpt} characters (aim for 150 to 158)`)
   const searchTitle = (data.seoTitle ?? data.title ?? '').length

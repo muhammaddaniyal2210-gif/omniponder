@@ -29,7 +29,7 @@ const author = {
   description: 'Thinker, researcher and writer drawn to deep philosophy.',
   knowsAbout: ['Philosophy', 'Metaphysics', 'Ethics', 'Personal identity', 'Free will'],
   url: absoluteUrl('/about'),
-  sameAs: [contact.linkedin],
+  sameAs: [contact.linkedin, contact.substack],
 } as const
 
 export function organizationSchema() {

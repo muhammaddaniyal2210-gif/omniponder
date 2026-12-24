@@ -7,7 +7,7 @@ updated: "2026-12-24"
 image: "/images/endless-summer-1940-photo.jpg"
 imageAlt: "Swimmers' clothes on a pole by a lake, 1940."
 question: "Why does time go faster as you get older?"
-topic: "Life & Death"
+topic: "Philosophy of Life"
 tags: ["Philosophy of Time", "Why Time Speeds Up", "Augustine", "Seneca", "William James", "Memory", "Reminiscence Bump", "Time Perception"]
 faq:
   - question: "Why does time feel faster as you get older?"

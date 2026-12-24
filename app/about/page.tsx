@@ -82,14 +82,6 @@ export default function AboutPage() {
               </li>
             ))}
           </ul>
-
-          <h2>When a question gets heavy</h2>
-          <p>
-            Some of these essays are about death, regret and whether life is worth it. If one of
-            them stops being interesting and starts to hurt, put it down and talk to someone you
-            trust. <a href="https://findahelpline.com">Find A Helpline</a> lists free, confidential
-            support in many countries.
-          </p>
         </div>
 
         <section

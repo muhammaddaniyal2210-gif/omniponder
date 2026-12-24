@@ -1,4 +1,4 @@
-import { LinkedInIcon, XIcon } from '@/components/BrandIcons'
+import { LinkedInIcon, SubstackIcon, XIcon } from '@/components/BrandIcons'
 import { contact } from '@/lib/site'
 
 type SocialLinksProps = {
@@ -18,6 +18,7 @@ const accounts = [
     href: contact.linkedin,
     Icon: LinkedInIcon,
   },
+  { name: 'Substack', href: contact.substack, Icon: SubstackIcon },
 ]
 
 const sizes = {
