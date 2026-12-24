@@ -119,7 +119,38 @@ function Supper() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, Cat]
+/** Someone just in from the road, hanging the key beside a child's coat and boots. */
+function HomeFromTheRoad() {
+  return (
+    <>
+      <path className={PERSON} d="M37 27.500h19v2.200H37zM41 29.700h1.400v3H41zM51 29.700h1.400v3H51z" />
+      <path
+        className={PERSON}
+        d="M50.500 32.700h2.400q2.700.6 3.300 3.200l1.400 9-2 .4-1.300-5.600.6 10.300h-6.400l.6-10.300-1.300 5.600-2-.4 1.400-9q.6-2.600 3.300-3.200z"
+        opacity=".5"
+      />
+      <circle className={PERSON} cx="21" cy="34" r="5.900" />
+      <path className={PERSON} d="M13.800 31.500q.6-6.300 7.200-6.300 5.600 0 6.600 4.600l4.200 1.700z" />
+      <path className={PERSON} d="M17 38h6.500v6H17z" />
+      <path
+        className={PERSON}
+        d="M8 80q1.800-10 2-18-.8-7 .6-12 1.600-7 8-7.600h4.200q5.400.8 6.200 7.600.6 6-.4 12 1.200 9 2.400 18z"
+      />
+      <path className={PERSON} d="m23.500 43.500 12-5.200 4.200-5 1.900 1.500-4.300 6.400L27 50.500z" />
+      <path
+        className={PAGE}
+        d="M41.700 32.800a2.500 2.500 0 1 1 0 5 2.500 2.500 0 0 1 0-5zm0 1.500a1 1 0 1 0 0 2 1 1 0 0 0 0-2zM41 37.500h1.400v6.700h2v1.300h-2v1.200h1.500v1.300H41z"
+      />
+      <path
+        className={PERSON}
+        d="M43.500 71h3.400v5q2.800.4 3 4h-6.400zM51 71h3.400v5q2.800.4 3 4H51z"
+        opacity=".5"
+      />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]

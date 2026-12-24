@@ -38,5 +38,7 @@ reserved frame. Fix it before publishing.
 | `reading-library-of-congress.jpg` | Carol M. Highsmith; Library of Congress, dedicated to the public domain |
 | `art/menzel-balcony-room-1845.jpg` | Adolph Menzel, *The Balcony Room*, 1845, Alte Nationalgalerie, Berlin; Wikimedia Commons, public domain |
 | `art/hammershoi-young-oaks-1907.jpg` | Vilhelm Hammershøi, *Young Oaks* (*Unge ege*), 1907, KMS9202; SMK Open, public domain. Edges trimmed. |
+| `art/munch-galloping-horse-1912.jpg` | Edvard Munch, *Galloping Horse* (*Galopperende hest*), 1910 to 1912, MM.M.00541, Munch Museum, Oslo; Google Art Project through Wikimedia Commons, public domain |
+| `art/levitan-vladimirka-1892.jpg` | Isaac Levitan, *The Vladimirka Road* (*Владимирка*), 1892, Tretyakov Gallery, Moscow; Wikimedia Commons, public domain |
 | `author-profile.jpg` | The editor's portrait, used on the About page |
 | `time-memory-density`, `personality-polygenic`, `reading-two-paths` | Drawn for OmniPonder |

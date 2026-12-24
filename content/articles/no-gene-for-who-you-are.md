@@ -88,7 +88,7 @@ I would concede this much. Nobody makes themselves from nothing. There was never
 
 But it is an odd thing to want. When we say that a woman has become patient, we don't mean that she conjured patience out of the void. We mean that she noticed her temper, disliked what it did to people, and worked on it for years, and that there is now a small space between the insult and the answer where there used to be none. She had reasons for doing it, and the reasons had causes. The work was still done, and she was the one who did it.
 
-Strawson has his reply ready. The woman next door has the same temper and never noticed hers, and neither of them chose which of the two she would be. I grant it. It is a good reason to go easy on the neighbour. I can't see that it is a reason to think less of what the other one did.
+Strawson has his reply ready. The woman next door has the same temper and never noticed hers, and neither of them chose which of the two she would be. I grant it. It is a good reason to [go easy on the neighbour](/article/are-you-a-good-person-or-lucky). I can't see that it is a reason to think less of what the other one did.
 
 ## The Old Temptation
 
