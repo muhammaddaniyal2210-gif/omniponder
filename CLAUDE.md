@@ -75,8 +75,13 @@ the essay", "Essays" and "More questions" too casual, so do not bring them back.
 text column is `42rem`; diagrams and pull-outs may use the space to its right.
 Sharp corners, no shadows.
 
-**Motion.** The windows light up once when the homepage opens. Everything else
-moves only when the reader does something, and `prefers-reduced-motion` is honoured.
+**Motion.** One old flame per page, and each plays once. On the homepage a gas
+lamp (`components/StreetLamp.tsx`) sputters, catches, and the windows answer it,
+all in about three seconds. On an essay a candle (`components/ReadingCandle.tsx`)
+stands on the edge of the page, out until the reader first scrolls to it. The
+owner asked for both. Do not add a third, and do not let either loop. Everything
+else moves only when the reader does something. Draw things lit and let the
+animation hold them back, so `prefers-reduced-motion` simply shows them lit.
 
 **Check at 375px and 320px.** Read `window.innerWidth` as well as `scrollWidth`:
 phones widen the page to fit an overflowing element, which hides the overflow.

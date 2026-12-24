@@ -9,6 +9,7 @@ import {
 } from 'react'
 import Link from 'next/link'
 import { DarkWindow, LitWindow } from '@/components/NightWindows'
+import StreetLamp from '@/components/StreetLamp'
 
 export type HeroEssay = {
   slug: string
@@ -74,8 +75,8 @@ export default function NightHero({ essays, children }: NightHeroProps) {
 
   return (
     <section className="on-night bg-night text-moon overflow-hidden">
-      <div className="mx-auto grid max-w-6xl px-6 sm:px-10 lg:min-h-[40rem] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-16">
-        <div className="flex flex-col justify-center pt-10 pb-16 sm:pt-16 lg:py-20">
+      <div className="mx-auto grid max-w-6xl px-6 sm:px-10 lg:min-h-[40rem] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-16 xl:gap-28">
+        <div className="lamp-lit-words flex flex-col justify-center pt-10 pb-24 sm:pt-16 lg:py-20">
           {children}
 
           {active && (
@@ -105,7 +106,7 @@ export default function NightHero({ essays, children }: NightHeroProps) {
             />
             <div
               aria-hidden="true"
-              className="bg-night-deep absolute -top-11 right-[14%] h-8 w-14 sm:w-16"
+              className="bg-night-deep absolute -top-11 left-[14%] h-8 w-14 sm:w-16 lg:right-[14%] lg:left-auto"
             />
             <div
               aria-hidden="true"
@@ -145,6 +146,9 @@ export default function NightHero({ essays, children }: NightHeroProps) {
                 )
               })}
             </ul>
+            {/* On a phone the post runs between the last two columns of windows and hides
+                none of them; with more room the lamp stands to the left of the building. */}
+            <StreetLamp className="absolute -top-[5.75rem] right-[calc(1.375rem+(100%-5.75rem)/6)] bottom-0 translate-x-1/2 sm:right-[calc(2.375rem+(100%-9.75rem)/6)] lg:top-[20%] lg:right-auto lg:left-[-2.25rem] lg:-translate-x-1/2 xl:top-[12%] xl:left-[-3.75rem] xl:w-[4.75rem]" />
           </div>
         </div>
       </div>

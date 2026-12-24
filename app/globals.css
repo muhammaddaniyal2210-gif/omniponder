@@ -91,18 +91,210 @@ body {
   outline-color: var(--color-lamp);
 }
 
-/* The essay windows light one after another when the homepage opens. This is
-   the only motion on the site that a reader does not cause. */
-@keyframes lights-on {
-  from {
-    /* Never fully dark: if a browser holds the animation, the windows still show. */
-    opacity: 0.35;
+/* ── The lamp in the street ──────────────────────────────────────────────
+   When the homepage opens, the gas lamp sputters and catches, the words come
+   up in its light, and the essay windows answer one after another. It runs
+   once, in about three seconds, and is the only motion on the site that a
+   reader does not cause. Everything is drawn lit; the animations only hold it
+   back, so nothing is lost where they do not run. */
+.lamp-glow,
+.candle-glow {
+  background: radial-gradient(
+    closest-side,
+    rgb(246 198 103 / 0.4),
+    rgb(246 198 103 / 0.17) 34%,
+    rgb(246 198 103 / 0.05) 66%,
+    transparent
+  );
+}
+
+.lamp-flame,
+.candle-flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Never fully dark: if a browser holds these, the words and windows still show. */
+  @keyframes lights-on {
+    from {
+      opacity: 0.35;
+    }
+  }
+
+  @keyframes words-come-up {
+    from {
+      opacity: 0.55;
+    }
+  }
+
+  @keyframes gas-catches {
+    0% {
+      opacity: 0;
+      transform: scale(0.3, 0.2);
+    }
+    10% {
+      opacity: 0.9;
+      transform: scale(0.6, 0.45);
+    }
+    20% {
+      opacity: 0.12;
+      transform: scale(0.45, 0.3);
+    }
+    36% {
+      opacity: 0.85;
+      transform: scale(0.8, 0.75);
+    }
+    46% {
+      opacity: 0.35;
+      transform: scale(0.7, 0.6);
+    }
+    66% {
+      opacity: 1;
+      transform: scale(1.08, 1.18);
+    }
+    82% {
+      transform: scale(0.97, 0.95);
+    }
+  }
+
+  @keyframes glass-warms {
+    0% {
+      opacity: 0;
+    }
+    10% {
+      opacity: 0.4;
+    }
+    20% {
+      opacity: 0.05;
+    }
+    36% {
+      opacity: 0.45;
+    }
+    46% {
+      opacity: 0.2;
+    }
+  }
+
+  @keyframes light-spreads {
+    from {
+      opacity: 0;
+      scale: 0.55;
+    }
+  }
+
+  .lamp-flame {
+    animation: gas-catches 1700ms ease-out 350ms backwards;
+  }
+
+  .lamp-glass {
+    animation: glass-warms 1700ms ease-out 350ms backwards;
+  }
+
+  .lamp-glow {
+    animation: light-spreads 1500ms ease-out 1100ms backwards;
+  }
+
+  .lamp-lit-words {
+    animation: words-come-up 1300ms ease-out 900ms backwards;
+  }
+
+  .window-light {
+    animation: lights-on 600ms ease-out backwards;
+    animation-delay: calc(1700ms + min(var(--order, 0) * 260ms, 2600ms));
   }
 }
 
-.window-light {
-  animation: lights-on 500ms ease-out backwards;
-  animation-delay: calc(400ms + var(--order, 0) * 260ms);
+/* ── The candle on the page ──────────────────────────────────────────────
+   Every essay has one. It is out until the reader first scrolls, then it
+   catches, lights the top of the page, and stays lit. */
+.candle-light {
+  background: radial-gradient(closest-side, rgb(255 246 222 / 0.85), transparent);
+}
+
+.candle-smoke {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  .candle:not([data-lit]) :is(.candle-flame, .candle-warmth),
+  .candle:not([data-lit]) .candle-glow,
+  article:has(.candle:not([data-lit])) .candle-light {
+    opacity: 0;
+  }
+
+  @keyframes candle-catches {
+    0% {
+      opacity: 0;
+      transform: scale(0.25, 0.1);
+    }
+    12% {
+      opacity: 1;
+      transform: scale(0.45, 0.25);
+    }
+    30% {
+      transform: scale(0.6, 0.4) rotate(-3deg);
+    }
+    48% {
+      transform: scale(1.06, 1.22) rotate(4deg);
+    }
+    62% {
+      transform: scale(0.95, 0.92) rotate(-3deg);
+    }
+    76% {
+      transform: scale(1.02, 1.07) rotate(2deg);
+    }
+    89% {
+      transform: scale(0.99, 0.98) rotate(-1deg);
+    }
+  }
+
+  @keyframes smoke-rises {
+    0% {
+      opacity: 0;
+      stroke-dasharray: 0 1;
+      stroke-dashoffset: 0;
+    }
+    25% {
+      opacity: 0.55;
+    }
+    60% {
+      opacity: 0.35;
+      stroke-dasharray: 0.55 1;
+      stroke-dashoffset: -0.2;
+    }
+    100% {
+      opacity: 0;
+      stroke-dasharray: 0.4 1;
+      stroke-dashoffset: -0.6;
+    }
+  }
+
+  .candle[data-lit] .candle-flame {
+    animation: candle-catches 3200ms ease-in-out backwards;
+  }
+
+  .candle[data-lit] .candle-smoke {
+    animation: smoke-rises 3400ms ease-out 250ms backwards;
+  }
+
+  .candle[data-lit] .candle-warmth {
+    animation: light-spreads-still 1800ms ease-out 700ms backwards;
+  }
+
+  .candle[data-lit] .candle-glow {
+    animation: light-spreads 2200ms ease-out 700ms backwards;
+  }
+
+  article:has(.candle[data-lit]) .candle-light {
+    animation: light-spreads 2600ms ease-out 1000ms backwards;
+  }
+
+  @keyframes light-spreads-still {
+    from {
+      opacity: 0;
+    }
+  }
 }
 
 ::selection {
@@ -348,6 +540,7 @@ time,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;

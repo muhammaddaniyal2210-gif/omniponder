@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import ReadingCandle from '@/components/ReadingCandle'
 import ReadingProgress from '@/components/ReadingProgress'
 import JsonLd from '@/components/JsonLd'
 import { LitWindow } from '@/components/NightWindows'
@@ -88,8 +89,9 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
       <ReadingProgress targetId={ARTICLE_BODY_ID} />
 
       <article>
-        <header className="on-night bg-night text-moon">
-          <div className="mx-auto grid max-w-6xl gap-x-14 gap-y-8 px-6 pt-8 pb-14 sm:px-10 sm:pt-16 sm:pb-20 md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
+        {/* Clipped, or the candle's glow would widen the page on a phone. */}
+        <header className="on-night bg-night text-moon overflow-hidden">
+          <div className="relative mx-auto grid max-w-6xl gap-x-14 gap-y-8 px-6 pt-8 pb-36 sm:px-10 sm:pt-16 lg:pb-20 md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
             {/* The essay's own window, from the building on the homepage. */}
             <div
               aria-hidden="true"
@@ -125,7 +127,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                 </p>
               )}
 
-              <p className="text-moon-muted mt-9 text-[0.9375rem]">
+              <p className="text-moon-muted mt-9 text-[0.9375rem] lg:max-w-[29rem]">
                 By{' '}
                 <Link
                   href="/about"
@@ -144,10 +146,20 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                 . <span className="whitespace-nowrap">{article.readingTime}-minute read.</span>
               </p>
             </div>
+
+            {/* It stands on the paper, just past the end of the byline. */}
+            <ReadingCandle className="absolute right-6 bottom-0 w-[5.25rem] sm:right-10 lg:right-[24rem] lg:w-[7.25rem]" />
           </div>
         </header>
 
-        <div className="mx-auto max-w-6xl px-6 pt-12 pb-20 sm:px-10 sm:pt-16 sm:pb-28">
+        <div className="relative isolate mx-auto max-w-6xl px-6 pt-12 pb-20 sm:px-10 sm:pt-16 sm:pb-28">
+          {/* Candlelight on the top of the page, cut off by the edge it stands on. */}
+          <div
+            aria-hidden="true"
+            className="absolute inset-x-0 top-0 -z-10 h-64 overflow-hidden"
+          >
+            <div className="candle-light absolute -top-44 right-[-8.6rem] h-88 w-[28rem] sm:right-[-8.25rem] lg:right-[13.625rem]" />
+          </div>
           <div>
             <div
               id={ARTICLE_BODY_ID}
