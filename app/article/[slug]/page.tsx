@@ -208,7 +208,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
             )}
 
             <div className="border-rule mt-16 border-t pt-10">
-              <ShareButtons url={url} title={article.title} />
+              <ShareButtons url={url} />
             </div>
 
             {related.length > 0 && (

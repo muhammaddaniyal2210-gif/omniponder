@@ -137,4 +137,6 @@ Two marks keep a long read from going grey. Use them sparingly or they stop work
 - Server Components by default; `'use client'` only for real interactivity.
 - Content reads go through `lib/markdown.ts`.
 - lucide-react v1 has no brand icons. They live in `components/BrandIcons.tsx`.
+- No X (Twitter) icon, link or share button. The owner had them removed. The hidden
+  Twitter card tags stay: other apps read them for link previews.
 - Pushing to `main` publishes the live site through Vercel.

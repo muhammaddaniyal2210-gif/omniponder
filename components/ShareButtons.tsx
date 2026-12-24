@@ -2,18 +2,17 @@
 
 import { useEffect, useState } from 'react'
 import { Check, Link2, TriangleAlert } from 'lucide-react'
-import { FacebookIcon, LinkedInIcon, XIcon } from '@/components/BrandIcons'
+import { FacebookIcon, LinkedInIcon } from '@/components/BrandIcons'
 
 type ShareButtonsProps = {
   /** Absolute URL — share intents reject relative paths. */
   url: string
-  title: string
 }
 
 const buttonClass =
   'inline-flex h-11 w-11 items-center justify-center border border-rule text-ink-muted transition-colors hover:border-ink hover:bg-ink hover:text-paper'
 
-export default function ShareButtons({ url, title }: ShareButtonsProps) {
+export default function ShareButtons({ url }: ShareButtonsProps) {
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'error'>('idle')
 
   useEffect(() => {
@@ -23,14 +22,8 @@ export default function ShareButtons({ url, title }: ShareButtonsProps) {
   }, [copyState])
 
   const encodedUrl = encodeURIComponent(url)
-  const encodedTitle = encodeURIComponent(title)
 
   const targets = [
-    {
-      name: 'X',
-      href: `https://x.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`,
-      Icon: XIcon,
-    },
     {
       name: 'LinkedIn',
       href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`,
