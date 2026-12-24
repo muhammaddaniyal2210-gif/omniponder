@@ -1,4 +1,5 @@
 import { LinkedInIcon, XIcon } from '@/components/BrandIcons'
+import { contact } from '@/lib/site'
 
 type SocialLinksProps = {
   /** `sm` (18px) for the footer rail, `md` (20px) for the author block. */
@@ -14,7 +15,7 @@ const accounts = [
   { name: 'X', href: 'https://x.com/RedactLocal', Icon: XIcon },
   {
     name: 'LinkedIn',
-    href: 'https://www.linkedin.com/in/muhammad-daniyal-3139a23b2/',
+    href: contact.linkedin,
     Icon: LinkedInIcon,
   },
 ]

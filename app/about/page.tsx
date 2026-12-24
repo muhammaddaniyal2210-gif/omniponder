@@ -112,9 +112,11 @@ export default function AboutPage() {
               Muhammad Daniyal
             </h2>
             <p className="text-ink-soft mt-4 font-serif text-lg leading-[1.65] text-pretty">
-              Muhammad Daniyal is the founder and editor of OmniPonder. An International Relations
-              graduate, researcher and writer, he started it to bridge the gap between academic
-              analysis and everyday curiosity.
+              Muhammad Daniyal is a thinker, researcher and writer, and the founder and editor of
+              OmniPonder. An International Relations graduate, he is drawn above all to deep
+              philosophy: why we exist, what makes a self, and how to tell right from wrong. He
+              started OmniPonder to bridge the gap between academic analysis and everyday
+              curiosity.
             </p>
             <SocialLinks size="md" label="Muhammad Daniyal social accounts" className="mt-5" />
           </div>

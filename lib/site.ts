@@ -27,6 +27,20 @@ export const siteConfig = {
   url: siteUrl,
 } as const
 
+/**
+ * How readers reach the author, at the foot of every page.
+ *
+ * `commentsKey` is a Web3Forms access key. It stands in for the inbox and is made
+ * to be public. Never put the email address itself here: this repository is
+ * public too. Until there is a key, the section shows the LinkedIn link instead.
+ * `whatsapp` is an invite link; its line appears once it is filled in.
+ */
+export const contact: { commentsKey: string; linkedin: string; whatsapp: string } = {
+  commentsKey: '',
+  linkedin: 'https://www.linkedin.com/in/muhammad-daniyal-3139a23b2/',
+  whatsapp: '',
+}
+
 /** Build an absolute URL from a site-relative path. */
 export function absoluteUrl(path: string) {
   return new URL(path, `${siteUrl}/`).toString()
