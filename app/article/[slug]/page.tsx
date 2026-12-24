@@ -216,8 +216,11 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                 aria-labelledby="related-heading"
                 className="border-rule mt-12 border-t pt-12"
               >
-                <h2 id="related-heading" className="text-ink-muted text-[0.9375rem]">
-                  More questions
+                <h2
+                  id="related-heading"
+                  className="text-rust font-serif text-2xl font-medium tracking-[-0.02em]"
+                >
+                  If you are still awake
                 </h2>
                 <ul className="mt-5 grid gap-6">
                   {related.map((item) => (

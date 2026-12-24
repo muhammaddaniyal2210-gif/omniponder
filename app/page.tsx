@@ -100,8 +100,11 @@ export default async function HomePage() {
 
         {more.length > 0 && (
           <section aria-labelledby="more-heading" className="border-rule border-t py-16 sm:py-20">
-            <h2 id="more-heading" className="text-ink-muted text-[0.9375rem]">
-              More questions
+            <h2
+              id="more-heading"
+              className="text-rust font-serif text-2xl font-medium tracking-[-0.02em]"
+            >
+              If you are still awake
             </h2>
             <ul className="mt-6">
               {more.map((essay) => (
