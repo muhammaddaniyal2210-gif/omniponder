@@ -5,9 +5,12 @@ import matter from 'gray-matter'
 import { remark } from 'remark'
 import remarkGfm from 'remark-gfm'
 import remarkHtml from 'remark-html'
+import remarkSmartypants from 'remark-smartypants'
+import sharp from 'sharp'
 import { categoryOrder } from '@/lib/categories'
 
 const articlesDirectory = path.join(process.cwd(), 'content', 'articles')
+const publicDir = path.join(process.cwd(), 'public')
 
 /** Frontmatter plus everything we can derive without parsing the body. */
 export type FaqEntry = {
@@ -19,7 +22,15 @@ export type ArticleMeta = {
   slug: string
   title: string
   seoTitle: string
+  /**
+   * The question the essay answers, in the reader's words. This is how essays
+   * are listed across the site. Falls back to the title, so an essay whose
+   * title already is the question needs nothing extra.
+   */
+  question: string
   date: string
+  /** Last substantive revision. Falls back to `date`. */
+  updated: string
   excerpt: string
   topic: string
   tags: string[]
@@ -30,6 +41,9 @@ export type ArticleMeta = {
   image: string
   /** Alt text for `image`. Falls back to the title when empty. */
   imageAlt: string
+  /** Pixel size of `image`, read from the file. 0 when there is no image. */
+  imageWidth: number
+  imageHeight: number
   /** Manual homepage-feature opt-in. At most one article is used as the lead. */
   featured: boolean
 }
@@ -42,7 +56,9 @@ type Frontmatter = Partial<
   Record<
     | 'title'
     | 'seoTitle'
+    | 'question'
     | 'date'
+    | 'updated'
     | 'excerpt'
     | 'topic'
     | 'tags'
@@ -56,12 +72,26 @@ type Frontmatter = Partial<
 
 const WORDS_PER_MINUTE = 220
 
+/** Pull-out lines repeat the text, so they do not count toward its length. */
 function countWords(body: string) {
-  return body.trim().split(/\s+/).filter(Boolean).length
+  return body
+    .replace(/^\[pull\].*$/gm, '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length
 }
 
 function estimateReadingTime(words: number) {
   return Math.max(1, Math.round(words / WORDS_PER_MINUTE))
+}
+
+/** Curly quotes and apostrophes for frontmatter text, matching the essay body. */
+function curl(text: string) {
+  return text
+    .replace(/(^|[\s(\[\u2014])"/g, '$1\u201c')
+    .replace(/"/g, '\u201d')
+    .replace(/(^|[\s(\[\u2014\u201c])'/g, '$1\u2018')
+    .replace(/'/g, '\u2019')
 }
 
 function asString(value: unknown, fallback = '') {
@@ -88,31 +118,58 @@ function asFaq(value: unknown): FaqEntry[] {
     const { question, answer } = entry as Record<string, unknown>
     if (typeof question !== 'string' || typeof answer !== 'string') return []
     if (question.trim() === '' || answer.trim() === '') return []
-    return [{ question: question.trim(), answer: answer.trim() }]
+    return [{ question: curl(question.trim()), answer: curl(answer.trim()) }]
   })
 }
 
-function toMeta(slug: string, data: Frontmatter, body: string): ArticleMeta {
+type Dimensions = { width: number; height: number }
+
+const dimensionCache = new Map<string, Promise<Dimensions | null>>()
+
+/** Pixel size of a file in public/, or null when it is missing or unreadable. */
+function imageDimensions(src: string): Promise<Dimensions | null> {
+  const cached = dimensionCache.get(src)
+  if (cached) return cached
+
+  const reading = (async () => {
+    const file = path.join(publicDir, decodeURIComponent(src))
+    if (!src.startsWith('/') || !existsSync(file)) return null
+    const { width, height } = await sharp(file).metadata()
+    return width && height ? { width, height } : null
+  })().catch(() => null)
+
+  dimensionCache.set(src, reading)
+  return reading
+}
+
+async function toMeta(slug: string, data: Frontmatter, body: string): Promise<ArticleMeta> {
   const tags = asTags(data.tags)
   const wordCount = countWords(body)
+  const title = curl(asString(data.title, slug))
+  const date = asString(data.date)
+  const image = asString(data.image)
+  const dimensions = image ? await imageDimensions(image) : null
 
   return {
     slug,
-    title: asString(data.title, slug),
+    title,
     // Optional: a shorter, keyword-first <title>/SERP headline. Empty = use title.
-    seoTitle: asString(data.seoTitle),
-    date: asString(data.date),
-    excerpt: asString(data.excerpt),
-    // `topic` drives the homepage rail and the archive grouping. Posts may
-    // declare it explicitly; otherwise the first tag serves as the subject so
-    // a tags-only frontmatter never falls through to "General".
+    seoTitle: curl(asString(data.seoTitle)),
+    question: curl(asString(data.question, title)),
+    date,
+    updated: asString(data.updated, date),
+    excerpt: curl(asString(data.excerpt)),
+    // `topic` is one of the four subjects in lib/categories and drives the
+    // grouping on the essay index.
     topic: asString(data.topic, tags[0] ?? 'General'),
     tags,
     faq: asFaq(data.faq),
     wordCount,
     readingTime: estimateReadingTime(wordCount),
-    image: asString(data.image),
+    image: dimensions ? image : '',
     imageAlt: asString(data.imageAlt),
+    imageWidth: dimensions?.width ?? 0,
+    imageHeight: dimensions?.height ?? 0,
     featured: data.featured === true,
   }
 }
@@ -125,54 +182,112 @@ function byDateDesc(a: ArticleMeta, b: ArticleMeta) {
   if (Number.isNaN(at)) return 1
   if (Number.isNaN(bt)) return -1
   // Two pieces sharing a date would otherwise fall back to directory order,
-  // making "Today's Read" depend on the filesystem. Break the tie on slug so
-  // the hero is deterministic across machines and builds.
+  // making the lead essay depend on the filesystem. Break the tie on slug so
+  // the homepage is deterministic across machines and builds.
   if (at === bt) return a.slug.localeCompare(b.slug)
   return bt - at
 }
 
-const publicDir = path.join(process.cwd(), 'public')
+// Must match widths Next is willing to generate (its default deviceSizes).
+const PHOTO_WIDTHS = [640, 828, 1200]
+
+function optimizedUrl(src: string, width: number) {
+  return `/_next/image?url=${encodeURIComponent(src)}&w=${width}&q=75`
+}
 
 /**
- * Markdown images get no build-time existence check, so a placeholder that has
- * not been sourced yet would ship as a broken image. The Dual-Image Protocol
- * makes that the normal state of a fresh article, so instead of trusting the
- * file to be there, swap any missing local image for a reserved frame at the
- * same 16:9 aspect — no broken icon, and no layout shift when the real file
- * lands. Missing paths are reported once per build.
+ * Markdown images arrive as a bare <img>: no size, no lazy loading, and the
+ * full original file on every phone. This gives each one its real dimensions
+ * (so the text never jumps as pictures load) and hands photographs to Next's
+ * optimizer. Diagrams are SVG and need no resizing.
+ *
+ * Markdown images also get no build-time existence check, so a missing file is
+ * replaced by a reserved frame rather than a broken icon, and reported once.
  */
-function reserveMissingImages(html: string, slug: string) {
+async function prepareImages(html: string, slug: string) {
+  const pattern = /<img src="(\/[^"]+)"(?: alt="([^"]*)")?[^>]*>/g
   const missing: string[] = []
+  const parts: string[] = []
+  let cursor = 0
 
-  const out = html.replace(
-    /<img src="(\/[^"]+)"(?: alt="([^"]*)")?[^>]*>/g,
-    (match, src: string, alt = '') => {
-      const decoded = decodeURIComponent(src)
-      if (existsSync(path.join(publicDir, decoded))) return match
+  for (const match of html.matchAll(pattern)) {
+    const [tag, src, alt = ''] = match
+    const dimensions = await imageDimensions(src)
+    parts.push(html.slice(cursor, match.index))
+    cursor = match.index + tag.length
 
-      missing.push(decoded)
-      const label = alt || 'Image'
-      return (
-        `<span class="figure-pending" role="img" aria-label="${label} — image pending">` +
-        `<span class="figure-pending-label">Image to follow</span>` +
-        `</span>`
+    if (!dimensions) {
+      missing.push(src)
+      parts.push(
+        `<span class="figure-pending" role="img" aria-label="${alt || 'Image'} (image pending)">` +
+          `<span class="figure-pending-label">Image to follow</span>` +
+          `</span>`
       )
+      continue
     }
-  )
+
+    const { width, height } = dimensions
+    const shape = height > width ? ' data-portrait' : ''
+    const size = `width="${width}" height="${height}" loading="lazy" decoding="async"${shape}`
+
+    if (/\.svg$/i.test(src)) {
+      // Labels sized for a desktop are unreadable at phone width, so a diagram
+      // can ship a second, stacked drawing next to it: name-phone.svg.
+      const phoneSrc = src.replace(/\.svg$/i, '-phone.svg')
+      const phone = await imageDimensions(phoneSrc)
+      const img = `<img src="${src}" alt="${alt}" ${size}>`
+      parts.push(
+        phone
+          ? `<picture><source media="(max-width: 47.99rem)" srcset="${phoneSrc}" ` +
+              `width="${phone.width}" height="${phone.height}">${img}</picture>`
+          : img
+      )
+      continue
+    }
+
+    const srcset = PHOTO_WIDTHS.map((w) => `${optimizedUrl(src, w)} ${w}w`).join(', ')
+    parts.push(
+      `<img class="plate" src="${optimizedUrl(src, 1200)}" srcset="${srcset}" ` +
+        `sizes="(min-width: 68rem) 61rem, 100vw" alt="${alt}" ${size}>`
+    )
+  }
+
+  parts.push(html.slice(cursor))
 
   if (missing.length > 0) {
     console.warn(
-      `[omniponder] ${slug}: ${missing.length} image(s) not in public/ — ` +
+      `[omniponder] ${slug}: ${missing.length} image(s) not in public/, ` +
         `reserved frame rendered instead: ${missing.join(', ')}`
     )
   }
 
-  return out
+  return parts.join('')
+}
+
+/**
+ * Two marks of our own, used sparingly (see docs/editorial-guide.md):
+ *
+ *   ==a line==    a marker-pen highlight. Two or three per essay.
+ *   [pull] line   a large pull-out, on a line of its own. One per essay.
+ *
+ * A pull-out repeats a sentence already in the text, so screen readers skip it.
+ */
+function addEmphasis(html: string) {
+  return html
+    .replace(
+      /<p>\[pull\]\s*([\s\S]*?)<\/p>/g,
+      '<aside class="pull-out" aria-hidden="true">$1</aside>'
+    )
+    .replace(/==(?=\S)([^=]+?)==/g, '<mark>$1</mark>')
 }
 
 async function markdownToHtml(markdown: string, slug: string) {
-  const file = await remark().use(remarkGfm).use(remarkHtml, { sanitize: false }).process(markdown)
-  return reserveMissingImages(String(file), slug)
+  const file = await remark()
+    .use(remarkGfm)
+    .use(remarkSmartypants, { dashes: false })
+    .use(remarkHtml, { sanitize: false })
+    .process(markdown)
+  return prepareImages(addEmphasis(String(file)), slug)
 }
 
 export async function getArticleSlugs(): Promise<string[]> {
@@ -199,7 +314,7 @@ export async function getArticleBySlug(slug: string): Promise<Article | null> {
 
   const { data, content } = matter(raw)
   return {
-    ...toMeta(slug, data as Frontmatter, content),
+    ...(await toMeta(slug, data as Frontmatter, content)),
     contentHtml: await markdownToHtml(content, slug),
   }
 }
@@ -217,11 +332,6 @@ export async function getAllArticles(): Promise<ArticleMeta[]> {
   return articles.sort(byDateDesc)
 }
 
-export async function getLatestArticle(): Promise<Article | null> {
-  const [latest] = await getAllArticles()
-  return latest ? getArticleBySlug(latest.slug) : null
-}
-
 /**
  * The single homepage lead. An article may opt in with `featured: true` in its
  * frontmatter; if several do, the newest wins, so exactly one is ever returned.
@@ -229,6 +339,16 @@ export async function getLatestArticle(): Promise<Article | null> {
  */
 export function pickHomeFeature(articles: ArticleMeta[]): ArticleMeta | null {
   return articles.find((article) => article.featured) ?? articles[0] ?? null
+}
+
+/**
+ * Which window drawing belongs to an essay (see components/NightWindows). Counted
+ * from the oldest essay, so it never changes as new ones are published, and the
+ * window a reader clicks on the homepage is the one that greets them inside.
+ */
+export function windowScene(slug: string, newestFirst: ArticleMeta[]) {
+  const index = newestFirst.findIndex((article) => article.slug === slug)
+  return index === -1 ? 0 : newestFirst.length - 1 - index
 }
 
 export function formatDate(date: string) {
@@ -257,11 +377,10 @@ export function topicSlug(topic: string) {
 }
 
 /**
- * Groups articles by category (the `topic` field) for the archive index.
- * Groups follow the canonical pillar order from lib/categories; any topic
- * outside the three pillars sorts after them by volume, then alphabetically.
- * Each group keeps the newest-first ordering. Empty categories never appear —
- * a pillar with no articles simply produces no group.
+ * Groups articles by subject (the `topic` field) for the essay index. Groups
+ * follow the order in lib/categories; any topic outside the four sorts after
+ * them by volume, then alphabetically. Each group stays newest first, and a
+ * subject with no essays yet produces no group.
  */
 export function groupByTopic(articles: ArticleMeta[]): TopicGroup[] {
   const groups = new Map<string, ArticleMeta[]>()

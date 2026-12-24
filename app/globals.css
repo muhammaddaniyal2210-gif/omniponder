@@ -3,30 +3,41 @@
 
 /*
   Tailwind v4 keeps its configuration here rather than in a JS/TS config file.
-  These tokens ARE the design system — edit them, not the utilities.
+  These tokens ARE the design system. Edit them, not the utilities.
 
-  Palette: deep charcoal on ivory. Warm neutrals throughout; no blue-cast grays.
-  Every text token below clears WCAG AA (4.5:1) against --color-paper.
+  Two grounds. NIGHT frames every page (masthead, titles, footer): these are
+  questions people lie awake with. PAPER carries the reading: a warm, plain tan,
+  the colour of an old book without pretending to be one. LAMP always means a
+  light that is on and is used on night only; RUST is its counterpart on paper.
 */
 @theme {
-  /* Surfaces */
-  --color-paper: #fbfaf7; /* ivory page ground */
-  --color-paper-deep: #f3f0e9; /* recessed panels, featured wells */
+  /* Night */
+  --color-night: #18213b; /* sky: masthead, hero, article titles, footer */
+  --color-night-deep: #0f162b; /* the building, silhouettes */
+  --color-night-pane: #25304f; /* a window with the light off */
+  --color-night-line: #35426a; /* rules and frames on night */
+  --color-moon: #e8ecf7; /* headlines and text on night, 13:1 */
+  --color-moon-muted: #aab4d0; /* secondary text on night, 7.5:1 */
+  --color-lamp: #f6c667; /* the light that is on */
+  --color-lamp-low: #c08f3e; /* a light on in another room */
 
-  /* Ink — 17.3:1 / 11.2:1 / 5.8:1 / 4.5:1 against paper */
-  --color-ink: #171614; /* headlines, primary text */
-  --color-ink-soft: #3a3833; /* long-form body prose */
-  --color-ink-muted: #66625a; /* metadata, secondary copy */
-  --color-ink-faint: #77736a; /* eyebrows, labels, captions */
-  --color-paper-faint: #9a9488; /* faint text ON dark surfaces — 6.0:1 on ink */
+  /* Paper */
+  --color-paper: #eee0c7;
+  --color-paper-deep: #e4d2b1;
 
-  /* Hairlines — the newspaper column rules */
-  --color-rule: #e2ded4;
-  --color-rule-strong: #c8c2b4;
+  /* Ink. Every step clears WCAG AA (4.5:1) on paper. */
+  --color-ink: #231a12; /* headlines, primary text */
+  --color-ink-soft: #372b20; /* long-form body prose */
+  --color-ink-muted: #624f3a; /* secondary copy, metadata */
+  --color-ink-faint: #69553f; /* captions */
+  --color-rust: #8f3d1f; /* links under the pointer, quotation bars */
 
-  /* Type: Newsreader carries an optical-size axis, so display sizes pick up
-     higher-contrast forms automatically. Inter Tight is the sharp counterpoint. */
-  --font-serif: var(--font-newsreader), ui-serif, Georgia, Cambria, serif;
+  /* Hairlines */
+  --color-rule: #d8c5a2;
+  --color-rule-strong: #b0966c;
+
+  /* Type: Literata for everything that is read, Inter Tight for controls. */
+  --font-serif: var(--font-literata), Georgia, Cambria, serif;
   --font-sans: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
 
   /* Sharp edges are a brand rule. Neutralise Tailwind's rounding scale so a
@@ -51,7 +62,7 @@
 }
 
 /*
-  Light-only by design: the reading surface is paper, not a themeable chrome.
+  One theme by design: night and paper are both part of the page, not modes.
 */
 html {
   color-scheme: light;
@@ -66,11 +77,42 @@ body {
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
   font-synthesis-weight: none;
+  font-optical-sizing: auto;
+}
+
+/* One focus ring everywhere; on night it is the lamp. */
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 4px;
+}
+
+.on-night :focus-visible,
+.on-night:focus-visible {
+  outline-color: var(--color-lamp);
+}
+
+/* The essay windows light one after another when the homepage opens. This is
+   the only motion on the site that a reader does not cause. */
+@keyframes lights-on {
+  from {
+    /* Never fully dark: if a browser holds the animation, the windows still show. */
+    opacity: 0.35;
+  }
+}
+
+.window-light {
+  animation: lights-on 500ms ease-out backwards;
+  animation-delay: calc(400ms + var(--order, 0) * 260ms);
 }
 
 ::selection {
-  background-color: var(--color-ink);
-  color: var(--color-paper);
+  background-color: var(--color-lamp);
+  color: var(--color-ink);
+}
+
+/* Photographs take a little of the paper's warmth, like a printed plate. */
+.plate {
+  mix-blend-mode: multiply;
 }
 
 /* Editorial numerals: metadata columns should align. */
@@ -79,9 +121,7 @@ time,
   font-variant-numeric: tabular-nums;
 }
 
-/* ── Long-form reading surface ─────────────────────────────────────────────
-   Serif body at a generous measure and leading. Headings stay serif too, so
-   the article reads as one typographic voice; sans is reserved for chrome.  */
+/* ── Long-form reading surface ─────────────────────────────────────────── */
 .prose-omniponder {
   --tw-prose-body: var(--color-ink-soft);
   --tw-prose-headings: var(--color-ink);
@@ -92,7 +132,7 @@ time,
   --tw-prose-bullets: var(--color-rule-strong);
   --tw-prose-hr: var(--color-rule);
   --tw-prose-quotes: var(--color-ink);
-  --tw-prose-quote-borders: var(--color-ink);
+  --tw-prose-quote-borders: var(--color-rust);
   --tw-prose-captions: var(--color-ink-faint);
   --tw-prose-code: var(--color-ink);
   --tw-prose-pre-bg: var(--color-ink);
@@ -100,45 +140,91 @@ time,
   --tw-prose-td-borders: var(--color-rule);
 
   font-family: var(--font-serif);
-  font-size: 1.1875rem;
-  line-height: 1.78;
-  letter-spacing: 0.001em;
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+@media (min-width: 48rem) {
+  .prose-omniponder {
+    font-size: 1.1875rem;
+  }
 }
 
 .prose-omniponder :where(p) {
-  margin-block: 1.55em;
+  margin-block: 1.4em;
   text-wrap: pretty;
 }
 
-.prose-omniponder :where(h2) {
-  font-family: var(--font-serif);
+/* The first paragraph is the handshake: larger, darker, and on its own. */
+.opens-large > :where(p:first-child) {
+  margin-top: 0;
+  font-size: 1.28em;
+  line-height: 1.55;
+  letter-spacing: -0.006em;
+  color: var(--color-ink);
+}
+
+/* The marker pen: ==like this== in the Markdown. Drawn low on the letters, the
+   way a real one is, and swept across as the reader scrolls to the line. */
+.prose-omniponder :where(mark) {
+  color: var(--color-ink);
+  background: linear-gradient(var(--color-lamp), var(--color-lamp)) no-repeat 0 78% / 100% 62%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    @keyframes marker {
+      from {
+        background-size: 0% 62%;
+      }
+    }
+
+    .prose-omniponder :where(mark) {
+      animation: marker linear both;
+      animation-timeline: view();
+      animation-range: entry 100% cover 42%;
+    }
+  }
+}
+
+/* One large line per essay. In the text on a phone, in the margin beside it
+   where there is room, ending level with the wide diagrams. */
+.pull-out {
+  margin-block: 2.4rem;
+  font-size: 1.7rem;
   font-weight: 500;
-  font-size: 1.9em;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  color: var(--color-rust);
+}
+
+@media (min-width: 68rem) {
+  .pull-out {
+    float: right;
+    width: 16rem;
+    margin: 0.35rem -19rem 1.5rem 0;
+  }
+}
+
+.prose-omniponder :where(h2) {
+  font-weight: 500;
+  font-size: 1.75em;
   line-height: 1.2;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.022em;
   text-wrap: balance;
   margin-top: 2.6em;
   margin-bottom: 0.7em;
 }
 
 .prose-omniponder :where(h3) {
-  font-family: var(--font-serif);
   font-weight: 600;
-  font-size: 1.32em;
+  font-size: 1.25em;
   line-height: 1.3;
   letter-spacing: -0.012em;
   text-wrap: balance;
   margin-top: 2.1em;
   margin-bottom: 0.55em;
-}
-
-/* A rule above each major section, the way a print feature separates decks. */
-.prose-omniponder :where(h2)::before {
-  content: "";
-  display: block;
-  width: 3.5rem;
-  border-top: 1px solid var(--color-rule-strong);
-  margin-bottom: 1.1em;
 }
 
 .prose-omniponder :where(ul, ol) {
@@ -151,16 +237,15 @@ time,
   padding-inline-start: 0.35em;
 }
 
-/* Pull-quotes: no curly quotes, no italics — weight and space do the work. */
+/* Quotations: set larger and indented; the markup supplies the words only. */
 .prose-omniponder :where(blockquote) {
   font-style: normal;
   font-weight: 400;
   font-size: 1.24em;
   line-height: 1.5;
-  letter-spacing: -0.011em;
   color: var(--color-ink);
-  border-inline-start: 1px solid var(--color-ink);
-  padding-inline-start: 1.75rem;
+  border-inline-start: 2px solid var(--color-rust);
+  padding-inline-start: 1.6rem;
   margin-block: 2.4em;
 }
 
@@ -209,9 +294,7 @@ time,
 
 .prose-omniponder :where(.figure-pending-label) {
   font-family: var(--font-sans);
-  font-size: 0.5625rem;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
+  font-size: 0.8125rem;
   color: var(--color-ink-faint);
   user-select: none;
 }
@@ -219,19 +302,39 @@ time,
 /* Editorial figure: markdown renders `![alt](src) *caption*` as one paragraph.
    Preflight makes the image a block, so the italic that follows becomes the
    caption line beneath it — set it as chrome, not as body copy. */
-.prose-omniponder :where(p > img) {
+.prose-omniponder :where(p img) {
   width: 100%;
-  margin-bottom: 0;
+  height: auto;
+  margin-block: 0;
 }
 
-.prose-omniponder :where(p > img + em) {
+/* A tall photograph at full measure would push the text off a laptop screen. */
+.prose-omniponder :where(p img[data-portrait]) {
+  max-width: 28rem;
+}
+
+.prose-omniponder :where(p:has(img)) {
+  margin-block: 2.8em;
+}
+
+/* Diagrams and wide photographs use the full width beside the text column. */
+@media (min-width: 68rem) {
+  .prose-omniponder :where(p:has(img:not([data-portrait]))) {
+    width: 61rem;
+  }
+
+  .prose-omniponder :where(p:has(img) > em) {
+    max-width: 42rem;
+  }
+}
+
+.prose-omniponder :where(p:has(img) > em) {
   display: block;
   margin-top: 0.9rem;
   font-family: var(--font-sans);
   font-style: normal;
-  font-size: 0.75rem;
-  line-height: 1.55;
-  letter-spacing: 0.015em;
+  font-size: 0.875rem;
+  line-height: 1.5;
   color: var(--color-ink-faint);
   text-wrap: pretty;
 }

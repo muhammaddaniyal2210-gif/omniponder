@@ -56,10 +56,10 @@ export default function ReadingProgress({ targetId }: ReadingProgressProps) {
     // conveys, so it stays out of the accessibility tree.
     <div
       aria-hidden="true"
-      className="pointer-events-none fixed inset-x-0 top-0 z-50 h-0.5 bg-transparent"
+      className="pointer-events-none fixed inset-x-0 top-0 z-50 h-[3px] bg-transparent"
     >
       <div
-        className="h-full origin-left bg-ink"
+        className="h-full origin-left bg-lamp-low"
         style={{ transform: `scaleX(${progress})` }}
       />
     </div>

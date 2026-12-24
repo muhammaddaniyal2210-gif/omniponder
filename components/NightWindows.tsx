@@ -1,0 +1,103 @@
+/**
+ * The drawings behind each pane of the homepage building. Flat shapes on a
+ * 60 × 80 field; the colours come from the tokens in app/globals.css.
+ */
+
+const PERSON = 'fill-night-deep'
+const PAGE = 'fill-moon'
+
+/** Someone reading in an armchair, under a floor lamp. */
+function Reader() {
+  return (
+    <>
+      <path className="fill-moon" d="M39 20h12l4 11H35z" />
+      <path className={PERSON} d="M44.4 31h1.2v45h-1.2z" />
+      <path className={PERSON} d="M8 80V45q0-6 6-6h3q5 0 5 6v15h19q5 0 5 5v15z" opacity=".55" />
+      <circle className={PERSON} cx="24" cy="38" r="5.4" />
+      <path className={PERSON} d="M21.5 42h4.4v5h-4.4z" />
+      <path
+        className={PERSON}
+        d="M17 62V51q0-6 6-6h2q4 0 5 4l2 7 6-1v4l-9 2v1h11q3 0 3 3v15h-5V68H20q-3 0-3-6z"
+      />
+      <path className={PAGE} d="m36 48 8-2.5v9L36 57z" />
+    </>
+  )
+}
+
+/** Someone standing at the glass with a cup of tea, looking out. */
+function Standing() {
+  return (
+    <>
+      <path className={PERSON} d="M2 80V26h6q3 26-1 54z" opacity=".35" />
+      <circle className={PERSON} cx="31" cy="28.5" r="3.4" />
+      <circle className={PERSON} cx="31" cy="36.5" r="6.8" />
+      <path className={PERSON} d="M28 42h6v7h-6z" />
+      <path className={PERSON} d="M15 80V61q0-12 11-14h10q11 2 11 14v19z" />
+      <path className={PAGE} d="M27 60h8v7h-8zM35 61.500h2.600v4H35v-1.200h1.400v-1.600H35z" />
+    </>
+  )
+}
+
+/** Someone at a table with their head in their hand. */
+function AtTable() {
+  return (
+    <>
+      <path className={PERSON} d="M43.5 0h1v14h-1z" />
+      <path className="fill-moon" d="M37 21q1-8 7-8t7 8z" />
+      <path className={PERSON} d="M12 66V56q0-9 9-9h7q9 0 9 9v10z" />
+      <circle className={PERSON} cx="26.5" cy="39.5" r="6.4" />
+      <path className={PERSON} d="M22.5 44h6v5h-6z" />
+      <path className={PERSON} d="m31.4 40 3.4 1.4L43 65.5H35L31 52z" />
+      <path className="fill-moon" d="M45 58h6v7h-6z" />
+      <path className={PERSON} d="M4 65h52v3.4H4zM9 68h3v12H9zM48 68h3v12h-3z" />
+    </>
+  )
+}
+
+/** A bookshelf, and a cat on the sill. */
+function Cat() {
+  return (
+    <>
+      <g className={PERSON} opacity=".5">
+        <path d="M6 41h30v2H6z" />
+        <path d="M8 27h3v14H8zM12 24h4v17h-4zM17 29h3v12h-3zM21 26h3v15h-3zM26 28l3-1 4 13-3 1z" />
+      </g>
+      <path className={PERSON} d="M35 80q-2-13 5-18-2-4-1-9l3.4 3h4.2L50 53q1 5-1 9 6 6 4 18z" />
+      <path className={PERSON} d="M36 80q-10 1-12-5-1-4 2-5l1.5 2q-2 1 0 3 3 2 9 1z" />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, Cat]
+
+export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
+  const Scene = SCENES[scene % SCENES.length]
+  return (
+    <svg viewBox="0 0 60 80" className="block h-full w-full" aria-hidden="true">
+      <rect
+        width="60"
+        height="80"
+        className={`transition-[fill] duration-200 ${active ? 'fill-lamp' : 'fill-lamp-low'}`}
+      />
+      <Scene />
+      <path className="fill-night-deep" d="M0 15h60v1.6H0z" />
+    </svg>
+  )
+}
+
+/** Four ways for a window to be dark, so the wall does not look tiled. */
+export function DarkWindow({ kind }: { kind: number }) {
+  return (
+    <svg viewBox="0 0 60 80" className="block h-full w-full" aria-hidden="true">
+      <rect width="60" height="80" className="fill-night-pane" />
+      <g className="fill-night-line" opacity=".6">
+        {kind === 1 && <path d="M0 0h17q3 40-3 80H0zM60 0H43q-3 40 3 80h14z" />}
+        {kind === 2 && <path d="M0 0h60v38H0z" />}
+        {kind === 3 && (
+          <path d="M23 80l-2-11h14l-2 11zM27 69q-1-12-9-16 9 1 10.5 9 0-11 6-17-2 9-3 15 3-7 9-8-7 6-9.5 17z" />
+        )}
+      </g>
+      <path className="fill-night-deep" d="M0 15h60v1.6H0z" />
+    </svg>
+  )
+}

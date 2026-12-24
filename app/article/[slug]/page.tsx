@@ -1,10 +1,9 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { ArrowLeft, CalendarDays, Clock } from 'lucide-react'
-import AdPlaceholder from '@/components/AdPlaceholder'
 import ReadingProgress from '@/components/ReadingProgress'
 import JsonLd from '@/components/JsonLd'
+import { LitWindow } from '@/components/NightWindows'
 import ShareButtons from '@/components/ShareButtons'
 import { articleSchema, breadcrumbSchema, faqSchema } from '@/lib/structured-data'
 import {
@@ -14,10 +13,15 @@ import {
   getArticleSlugs,
   getRelatedArticles,
   topicSlug,
+  windowScene,
 } from '@/lib/markdown'
 import { absoluteUrl, siteConfig } from '@/lib/site'
 
 const ARTICLE_BODY_ID = 'article-body'
+
+// Every essay is built ahead of time. Anything else, including the essays
+// retired in the move to philosophy, is a plain static 404.
+export const dynamicParams = false
 
 export async function generateStaticParams() {
   const slugs = await getArticleSlugs()
@@ -49,7 +53,7 @@ export async function generateMetadata(props: PageProps<'/article/[slug]'>): Pro
       type: 'article',
       locale: 'en_US',
       publishedTime: article.date,
-      modifiedTime: article.date,
+      modifiedTime: article.updated,
       section: article.topic,
       tags: article.tags,
       authors: [siteConfig.author],
@@ -71,7 +75,8 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
   }
 
   const url = absoluteUrl(`/article/${article.slug}`)
-  const related = getRelatedArticles(article, await getAllArticles())
+  const essays = await getAllArticles()
+  const related = getRelatedArticles(article, essays)
 
   return (
     <>
@@ -82,150 +87,124 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
       />
       <ReadingProgress targetId={ARTICLE_BODY_ID} />
 
-      <div className="mx-auto max-w-[42rem] px-6 py-12 sm:py-16">
-        <Link
-          href="/"
-          className="group text-ink-muted hover:text-ink inline-flex items-center gap-2 text-[0.6875rem] font-medium tracking-[0.18em] uppercase transition-colors"
-        >
-          <ArrowLeft
-            className="h-4 w-4 transition-transform group-hover:-translate-x-0.5"
-            aria-hidden="true"
-          />
-          Back to latest
-        </Link>
-
-        <article className="mt-10">
-          <header className="border-b border-rule pb-10">
-            <Link
-              href={`/archive#${topicSlug(article.topic)}`}
-              className="text-ink-faint hover:text-ink inline-block text-[0.625rem] tracking-[0.2em] uppercase transition-colors"
+      <article>
+        <header className="on-night bg-night text-moon">
+          <div className="mx-auto grid max-w-6xl gap-x-14 gap-y-8 px-6 pt-8 pb-14 sm:px-10 sm:pt-16 sm:pb-20 md:grid-cols-[minmax(0,1fr)_auto] md:items-center">
+            {/* The essay's own window, from the building on the homepage. */}
+            <div
+              aria-hidden="true"
+              className="bg-night-deep w-28 p-2.5 md:order-last md:w-60 md:p-5 lg:w-72"
             >
-              {article.topic}
-            </Link>
-
-            <h1 className="text-ink mt-7 font-serif text-[2.5rem] leading-[1.06] font-medium tracking-[-0.025em] text-balance sm:text-[3.25rem]">
-              {article.title}
-            </h1>
-
-            {/* Byline sits directly under the headline, above the standfirst. */}
-            <div className="text-ink-muted mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-[0.6875rem] tracking-[0.14em] uppercase">
-              <span className="text-ink font-medium">By {siteConfig.author}</span>
-              <span aria-hidden="true" className="text-rule-strong">
-                &middot;
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <CalendarDays className="h-4 w-4" aria-hidden="true" />
-                <time dateTime={article.date}>{formatDate(article.date)}</time>
-              </span>
-              <span aria-hidden="true" className="text-rule-strong">
-                &middot;
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Clock className="h-4 w-4" aria-hidden="true" />
-                {article.readingTime} min read
-              </span>
+              <div className="aspect-[3/4]">
+                <LitWindow scene={windowScene(article.slug, essays)} active />
+              </div>
             </div>
 
-            {article.excerpt && (
-              <p className="text-ink-muted mt-10 font-serif text-[1.4rem] leading-[1.5] tracking-[-0.01em] text-pretty sm:text-[1.6rem]">
-                {article.excerpt}
-              </p>
-            )}
-          </header>
+            <div>
+              <Link
+                href={`/archive#${topicSlug(article.topic)}`}
+                className="text-lamp text-[0.9375rem] underline-offset-4 hover:underline"
+              >
+                {article.topic}
+              </Link>
 
-          <div
-            id={ARTICLE_BODY_ID}
-            className="prose prose-neutral prose-omniponder mt-14 max-w-none"
-            dangerouslySetInnerHTML={{ __html: article.contentHtml }}
-          />
-        </article>
+              <h1 className="mt-5 font-serif font-medium tracking-[-0.03em] text-[2.4rem] leading-[1.08] text-balance sm:text-[3.5rem]">
+                {article.title}
+              </h1>
 
-        {article.faq.length > 0 && (
-          <section
-            aria-labelledby="faq-heading"
-            className="border-rule mt-16 border-t pt-10"
-          >
-            <h2
-              id="faq-heading"
-              className="text-ink-faint text-[0.625rem] tracking-[0.2em] uppercase"
-            >
-              Common Questions
-            </h2>
+              {article.excerpt && (
+                <p className="text-moon-muted mt-6 max-w-[38rem] font-serif text-[1.2rem] leading-[1.6] text-pretty sm:text-[1.35rem]">
+                  {article.excerpt}
+                </p>
+              )}
 
-            <dl className="divide-rule mt-8 divide-y">
-              {article.faq.map((entry) => (
-                <div key={entry.question} className="py-6 first:pt-0">
-                  <dt className="text-ink font-serif text-xl leading-snug font-medium tracking-[-0.015em]">
-                    {entry.question}
-                  </dt>
-                  <dd className="text-ink-muted mt-3 font-serif leading-relaxed text-pretty">
-                    {entry.answer}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </section>
-        )}
-
-        {article.tags.length > 0 && (
-          <div className="border-rule mt-16 border-t pt-8">
-            <h2 className="text-ink-faint text-[0.625rem] tracking-[0.2em] uppercase">
-              Filed under
-            </h2>
-            <ul className="mt-4 flex flex-wrap gap-x-2 gap-y-2">
-              {article.tags.map((tag) => (
-                <li
-                  key={tag}
-                  className="border-rule text-ink-muted border px-3 py-1.5 text-[0.6875rem] tracking-[0.12em] uppercase"
+              <p className="text-moon-muted mt-9 text-[0.9375rem]">
+                By{' '}
+                <Link
+                  href="/about"
+                  rel="author"
+                  className="text-moon underline-offset-4 hover:underline"
                 >
-                  {tag}
-                </li>
-              ))}
-            </ul>
+                  {siteConfig.author}
+                </Link>
+                , <time dateTime={article.date}>{formatDate(article.date)}</time>
+                {article.updated !== article.date && (
+                  <>
+                    {' '}
+                    (updated <time dateTime={article.updated}>{formatDate(article.updated)}</time>)
+                  </>
+                )}
+                . <span className="whitespace-nowrap">{article.readingTime}-minute read.</span>
+              </p>
+            </div>
           </div>
-        )}
+        </header>
 
-        <div className="border-rule mt-12 border-t pt-10">
-          <ShareButtons url={url} title={article.title} />
-        </div>
+        <div className="mx-auto max-w-6xl px-6 pt-12 pb-20 sm:px-10 sm:pt-16 sm:pb-28">
+          <div>
+            <div
+              id={ARTICLE_BODY_ID}
+              className="prose prose-neutral prose-omniponder opens-large max-w-[42rem]"
+              dangerouslySetInnerHTML={{ __html: article.contentHtml }}
+            />
+          </div>
 
-        {related.length > 0 && (
-          <section aria-labelledby="related-heading" className="border-rule mt-16 border-t pt-10">
-            <h2
-              id="related-heading"
-              className="text-ink-faint text-[0.625rem] tracking-[0.2em] uppercase"
-            >
-              Related Essays
-            </h2>
-            <ul className="divide-rule mt-6 divide-y">
-              {related.map((item) => (
-                <li key={item.slug}>
-                  <Link href={`/article/${item.slug}`} className="group block py-5 first:pt-0">
-                    <div className="text-ink-faint flex items-baseline gap-2 text-[0.625rem] tracking-[0.18em] uppercase">
-                      <span>{item.topic}</span>
-                      <span aria-hidden="true" className="text-rule-strong">
-                        /
-                      </span>
-                      <time dateTime={item.date}>{formatDate(item.date)}</time>
+          <div className="max-w-[42rem]">
+            {article.faq.length > 0 && (
+              <section aria-labelledby="faq-heading" className="border-rule mt-20 border-t pt-12">
+                <h2
+                  id="faq-heading"
+                  className="text-ink font-serif font-medium tracking-[-0.03em] text-[2rem] leading-tight"
+                >
+                  Common questions
+                </h2>
+                <dl className="mt-8 grid gap-8">
+                  {article.faq.map((entry) => (
+                    <div key={entry.question}>
+                      <dt className="text-ink font-serif font-medium tracking-[-0.025em] text-xl leading-snug">
+                        {entry.question}
+                      </dt>
+                      <dd className="text-ink-soft mt-2 font-serif text-lg leading-[1.6] text-pretty">
+                        {entry.answer}
+                      </dd>
                     </div>
-                    <h3 className="text-ink mt-2 font-serif text-xl leading-snug font-medium tracking-[-0.015em] text-pretty transition-opacity group-hover:opacity-60">
-                      {item.title}
-                    </h3>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
+                  ))}
+                </dl>
+              </section>
+            )}
 
-        <AdPlaceholder variant="leaderboard" className="mt-16" />
+            <div className="border-rule mt-16 border-t pt-10">
+              <ShareButtons url={url} title={article.title} />
+            </div>
 
-        <div className="border-rule mt-16 border-t pt-8 text-[0.6875rem] tracking-[0.18em] uppercase">
-          <Link href="/archive" className="text-ink-muted hover:text-ink transition-colors">
-            Browse the archive
-          </Link>
+            {related.length > 0 && (
+              <section
+                aria-labelledby="related-heading"
+                className="border-rule mt-12 border-t pt-12"
+              >
+                <h2 id="related-heading" className="text-ink-muted text-[0.9375rem]">
+                  More questions
+                </h2>
+                <ul className="mt-5 grid gap-6">
+                  {related.map((item) => (
+                    <li key={item.slug}>
+                      <Link href={`/article/${item.slug}`} className="group block">
+                        <h3 className="text-ink decoration-rust font-serif font-medium tracking-[-0.03em] text-[1.65rem] leading-[1.2] text-balance decoration-2 underline-offset-[0.16em] group-hover:underline">
+                          {item.question}
+                        </h3>
+                        <p className="text-ink-muted mt-1.5 text-[0.9375rem]">
+                          {item.topic},{' '}
+                          <span className="whitespace-nowrap">{item.readingTime}-minute read</span>
+                        </p>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+          </div>
         </div>
-      </div>
+      </article>
     </>
   )
 }

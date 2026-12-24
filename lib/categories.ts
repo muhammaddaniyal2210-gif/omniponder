@@ -1,11 +1,10 @@
 /**
- * The three editorial pillars — the single source of truth for OmniPonder's
- * category structure. Homepage, archive, article pages, and the editorial guide
- * all read from here, so the taxonomy never drifts between surfaces.
+ * The four subjects — the single source of truth for OmniPonder's structure.
+ * Homepage, essay index, article pages and the About page all read from here.
  *
  * `slug` is what `topicSlug()` in lib/markdown.ts produces from `name`
- * ("Power & Systems" → "power-systems"), so archive anchors and the category
- * links on article pages line up without a second mapping.
+ * ("Life & Death" → "life-death"), so the index anchors and the subject links
+ * on article pages line up without a second mapping.
  */
 export type Category = {
   name: string
@@ -15,34 +14,38 @@ export type Category = {
 
 export const CATEGORIES: Category[] = [
   {
-    name: 'Power & Systems',
-    slug: 'power-systems',
-    description:
-      'Geopolitics, technology, climate, institutions and the forces organizing modern life.',
+    name: 'Life & Death',
+    slug: 'life-death',
+    description: 'Being born at all, running out of time, and what makes a life worth having.',
   },
   {
-    name: 'History & Economy',
-    slug: 'history-economy',
-    description:
-      'How empires, trade, money and decisions from the past created the world we live in.',
+    name: 'Self & Free Will',
+    slug: 'self-free-will',
+    description: 'Who you are, whether you really choose, and what your consciousness might be.',
   },
   {
-    name: 'Human Nature & Ideas',
-    slug: 'human-nature-ideas',
-    description:
-      'Psychology, philosophy, science and the ideas changing how we understand ourselves and the universe.',
+    name: 'Right & Wrong',
+    slug: 'right-wrong',
+    description: 'Where morality comes from, and who benefits when you believe in it.',
+  },
+  {
+    name: 'AI & Being Human',
+    slug: 'ai-being-human',
+    description: 'What stays ours to think, feel and decide once machines can write and talk.',
   },
 ]
 
 const orderByName = new Map(CATEGORIES.map((category, index) => [category.name, index]))
-const descriptionByName = new Map(CATEGORIES.map((category) => [category.name, category.description]))
+const descriptionByName = new Map(
+  CATEGORIES.map((category) => [category.name, category.description])
+)
 
 /** Canonical position of a category, or Infinity for anything outside the set. */
 export function categoryOrder(name: string): number {
   return orderByName.get(name) ?? Number.POSITIVE_INFINITY
 }
 
-/** The editorial description for a category name, or '' if it is not a pillar. */
+/** The description for a category name, or '' if it is not one of the four. */
 export function categoryDescription(name: string): string {
   return descriptionByName.get(name) ?? ''
 }

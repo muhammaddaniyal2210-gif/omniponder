@@ -1,46 +1,50 @@
 import Link from 'next/link'
+import NewsletterForm from '@/components/NewsletterForm'
 import SocialLinks from '@/components/SocialLinks'
 
-const linkClass =
-  'text-[0.6875rem] font-medium tracking-[0.18em] text-ink-muted uppercase transition-colors hover:text-ink'
+const links = [
+  { label: 'Essays', href: '/archive' },
+  { label: 'About', href: '/about' },
+]
 
 export default function Footer() {
-  const year = new Date().getFullYear()
-
   return (
-    <footer className="border-rule mt-24 border-t">
+    <footer className="on-night bg-night text-moon">
+      <NewsletterForm />
+
       <div className="mx-auto max-w-6xl px-6 sm:px-10">
-        <div className="border-rule grid gap-10 border-b py-16 md:grid-cols-[1.4fr_1fr] md:gap-16">
+        <div className="border-night-line flex flex-col gap-8 border-t py-10 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <Link
-              href="/"
-              className="text-ink font-serif text-3xl font-medium tracking-[-0.02em] transition-opacity hover:opacity-60"
-            >
+            <Link href="/" className="font-serif text-2xl font-medium tracking-[-0.02em]">
               OmniPonder
             </Link>
-            <p className="text-ink-muted mt-5 max-w-sm font-serif text-lg leading-relaxed text-pretty">
-              Original, deeply researched essays published throughout the week on power,
-              history, economics, human behaviour and consequential ideas.
+            <p className="text-moon-muted mt-2 text-[0.9375rem]">
+              &copy; {new Date().getFullYear()} Muhammad Daniyal
             </p>
           </div>
 
-          <div className="flex flex-col items-start gap-7 md:items-end">
-            <nav aria-label="Footer" className="flex flex-col items-start gap-4 md:items-end">
-              <Link href="/archive" className={linkClass}>
-                Archive
-              </Link>
-              <Link href="/about" className={linkClass}>
-                About
-              </Link>
+          <div className="flex flex-wrap items-center gap-x-7 gap-y-4">
+            <nav aria-label="Footer" className="flex gap-x-7">
+              {links.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="text-moon-muted hover:text-moon py-2 text-[0.9375rem] transition-colors"
+                >
+                  {link.label}
+                </Link>
+              ))}
+              {/* A feed, not a page: a plain anchor keeps the router out of it. */}
+              <a
+                href="/feed.xml"
+                className="text-moon-muted hover:text-moon py-2 text-[0.9375rem] transition-colors"
+              >
+                RSS
+              </a>
             </nav>
-
-            <SocialLinks label="OmniPonder social accounts" />
+            <SocialLinks label="OmniPonder social accounts" tone="night" />
           </div>
         </div>
-
-        <p className="text-ink-faint py-8 text-[0.6875rem] tracking-[0.16em] uppercase">
-          &copy; {year} OmniPonder
-        </p>
       </div>
     </footer>
   )

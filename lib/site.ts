@@ -20,9 +20,10 @@ export const siteUrl = resolveSiteUrl()
 export const siteConfig = {
   name: 'OmniPonder',
   author: 'Muhammad Daniyal',
-  title: 'OmniPonder — Essays on Power, History and Human Nature',
+  title: "OmniPonder | Philosophy Essays on Life's Deepest Questions",
+  /** One plain sentence saying what this is. Reused wherever the site describes itself. */
   description:
-    'Original essays explaining the systems, histories and human behaviours shaping the modern world.',
+    'Philosophy essays on the questions that keep you awake: why you exist at all, whether you choose who you become, and what makes an act wrong.',
   url: siteUrl,
 } as const
 

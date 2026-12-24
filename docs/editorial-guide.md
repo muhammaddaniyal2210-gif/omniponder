@@ -1,71 +1,92 @@
-# OmniPonder — Editorial Guide
+# Editorial guide
 
-Internal reference for positioning, categories, and commissioning decisions.
-The category structure it describes is enforced in code by `lib/categories.ts`
-(the single source of truth) and the `topic` field in each article's frontmatter.
+## The promise
 
-## Umbrella positioning
+OmniPonder takes the questions people usually keep to themselves and stays with
+them until there is an answer worth having. The reader is awake late, clever,
+and not a philosophy student. They want company in the question and an honest
+attempt at an answer.
 
-**OmniPonder explains the hidden systems, histories and human behaviours shaping
-the modern world.**
+## Choosing a question
 
-Public-facing line: *Understand the forces shaping the modern world.* The
-publication serves one intellectually curious reader through three connected
-editorial pillars. It is not a general educational site and should never read as
-a collection of unrelated subjects.
+A question is ready when all four are true:
 
-## The three primary categories (pillars)
+1. **Someone has felt it.** You can picture the person and the moment.
+2. **It has two real sides.** A thoughtful reader could end up on either.
+3. **It can be asked in plain words**, without naming a school or an "-ism".
+4. **People search for it**, or for something close to it. Check before writing.
 
-Every article belongs to exactly one pillar, set via `topic:` in frontmatter.
+The four subjects are Life & Death, Self & Free Will, Right & Wrong, and AI &
+Being Human. If a question fits none of them, it is probably not for this site.
 
-1. **Power & Systems** — Geopolitics, technology, climate, institutions and the
-   forces organizing modern life.
-2. **History & Economy** — How empires, trade, money and decisions from the past
-   created the world we live in.
-3. **Human Nature & Ideas** — Psychology, philosophy, science and the ideas
-   changing how we understand ourselves and the universe.
+## Writing the essay
 
-These three names are the only primary categories. They appear on the homepage
-(the "Start Here" pillars), the archive, and each article's category label.
+- **Open on a scene, a person or a hard fact.** Never on a definition.
+- **Take a side.** By the end the reader knows what the essay believes and why.
+- **Give the best objection its full strength**, then answer it.
+- **Bring philosophers in when they help**, as people with something at stake.
+  Explain the idea in plain words before naming it.
+- **Return to the opening** near the end, so the reader feels the distance travelled.
+- **Say what nobody knows.**
 
-## Tags, not categories
+Length follows the question. Most essays land between 7 and 12 minutes; going
+past 13 needs a reason. The reading time on the page is worked out from the text.
 
-Discipline labels — **Science, AI, Geopolitics, Philosophy, Climate, Psychology,
-History**, and similar — are **tags**, never primary categories. Tags live in the
-`tags:` frontmatter array; they drive keywords, `article:tag` metadata, JSON-LD,
-and the "Related Essays" logic. Use tags freely for the specific entities and
-disciplines a reader would search; reserve the three pillars for the primary
-lens of the piece.
+## Keeping the reader
 
-## The intended reader
+- Short paragraphs, with one idea in each. Vary the length.
+- Headings that raise a question or make a claim. Avoid labels such as "Background".
+- Two or three `==highlights==` and one `[pull]` line per essay.
+- One or two images, each earning its place.
 
-One intellectually curious reader: someone who wants to *understand* events
-rather than merely keep up with them, who values one argument followed to its
-conclusion over hot takes and summaries, and who returns because each essay
-reveals something structural beneath the visible surface.
+## Facts and quotes
 
-## Recommended content distribution
+Every fact, study and quotation is checked against a real source before it goes
+in. Quote only words you have found in the source
+itself, in one named translation, and keep them exact. If a claim cannot be checked,
+leave it out or say it is uncertain. Never invent a statistic, a quote or a
+person; if a scene is imagined, make that plain.
 
-A guideline for commissioning over time — not a quota to force onto any single
-week, and not a reason to misfile an article whose true angle sits elsewhere.
+## Difficult subjects
 
-- **Power & Systems:** ~50%
-- **History & Economy:** ~30%
-- **Human Nature & Ideas:** ~20%
+Essays on death, never having been born, or whether life is worth living will be
+read by people who are struggling. Write with warmth, never present death as a
+solution, and include the findahelpline.com note where the subject calls for it.
 
-## The editorial test for a new article
+## Voice
 
-> Would the same intellectually curious reader who enjoys our best essays
-> reasonably value this article, and does it reveal a deeper system, history,
-> human mechanism or consequential idea?
+Write as someone who has spent twenty-five years mostly alone with these
+questions: metaphysics, the old histories, the philosophers and the people they
+argued with. That person
 
-If the answer is no, it does not belong on OmniPonder — regardless of how
-interesting the subject is in isolation.
+- knows the old books well enough to bring in a scene from one of them, and not
+  only its famous line;
+- has changed their mind before, and says "I think" and "I don't know" when it is so;
+- is in no hurry, dislikes showing off, and is sometimes dryly funny;
+- is kind to the reader, who may be reading this on a bad night.
 
-## Where general science fits
+This is a way of writing. Never state it as a fact about the author, and never
+invent a memory, a friend or a conversation to go with it.
 
-General science articles belong **only** when they connect to OmniPonder's
-central editorial promise — human understanding, civilization, or a consequential
-idea. A cosmology piece earns its place when it is about how we understand the
-universe and our place in it (file under **Human Nature & Ideas**); a purely
-technical science explainer with no connection to that promise does not.
+**Nothing may read as if a machine wrote it.** Before an essay is finished, read it
+aloud and take out:
+
+- the long dash. Use a full stop, a comma, or "and". None in the text, titles,
+  captions, FAQ or search descriptions.
+- "It's not X, it's Y" and its cousins ("not just", "not merely", "less a … than a …").
+  Once in an essay is plenty.
+- lists of three where two or four would be truer
+- paragraphs that end on a polished little saying
+- "quietly", "genuinely", "profound", "delve", "tapestry", "testament", "vibrant",
+  "in conclusion", "navigate the complexities", "in today's fast-paced world"
+- endings that repeat the essay back to the reader
+
+What should be there instead: a sentence that surprises, plain objects (a front door
+key, a grocery aisle), uneven rhythm, an opinion that costs something, and an
+objection the writer could not fully answer.
+
+Run `npm run check:essays` before publishing. It finds the mechanical slips. It
+cannot tell whether an essay is any good.
+
+Newsletter and social posts use the same voice: what the essay argues and why it
+is worth the time. No hype and no false urgency.

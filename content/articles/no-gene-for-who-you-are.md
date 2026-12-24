@@ -1,73 +1,95 @@
 ---
 title: "There Is No Gene for the Person You Are"
 seoTitle: "Is Personality Genetic? What 1,200 Gene Variants Show"
-excerpt: "A study of a million people tied 1,200 genetic variants to your personality. Read closely, it dismantles the idea that your character is written in your DNA."
+excerpt: "A study of a million people tied 1,200 genetic variants to personality. Read closely, it shows genes giving you a first nudge and your life doing the rest."
 date: "2026-09-10"
+updated: "2026-12-24"
 image: "/images/reading-the-genome.jpg"
 imageAlt: "A scientist reading DNA sequencing film, 1989."
-topic: "Human Nature & Ideas"
-tags: ["Personality Genetics", "Big Five Personality", "Nature vs Nurture", "Heritability", "Behavioral Genetics", "Free Will", "Polygenic Scores", "Twin Studies"]
+question: "How much of who you are did you choose?"
+topic: "Self & Free Will"
+tags: ["Free Will", "Personal Identity", "Determinism", "Nature vs Nurture", "Aristotle", "Genetics of Personality", "Twin Studies", "Heritability"]
 faq:
   - question: "Is personality genetic?"
-    answer: "Partly. Decades of twin and adoption research suggest that roughly 40 to 50 percent of the variation in personality traits between people is heritable, and a 2026 study of over a million people identified more than 1,200 specific genetic variants linked to the Big Five traits. But heritable does not mean fixed: personality also emerges from environment, experience, and choice, and no single gene determines who you are."
-  - question: "What are the Big Five personality traits?"
-    answer: "The Big Five, sometimes remembered by the acronym OCEAN, are the five broad dimensions that personality psychologists use to describe human character: openness to experience, conscientiousness, extraversion, agreeableness, and neuroticism. Rather than sorting people into types, the model places each person somewhere along all five continuous scales."
+    answer: "Partly. Twin studies suggest that roughly 40 to 50 percent of the differences in personality between people can be traced to genes. A 2026 study of more than a million people linked over 1,200 genetic variants to the Big Five traits, each with a very small effect. The rest comes from upbringing, experience, chance and choice."
+  - question: "Do we choose who we become?"
+    answer: "Not from nothing. Nobody picks their genes, their parents or the time they are born into. But habits can be changed by long effort, and changed habits make a different person. Aristotle thought this was how character is formed: we are fitted by nature to acquire it, and we acquire it by practice."
   - question: "Did scientists find a gene for extraversion or neuroticism?"
-    answer: "No. There is no single gene for any personality trait. The 2026 study found that each trait is influenced by more than a thousand genetic variants, each contributing a tiny effect. Personality is polygenic — the sum of many minuscule genetic nudges — which is why claims about a single 'gene for' a trait are misleading."
-  - question: "How much of personality is inherited versus shaped by environment?"
-    answer: "The best estimates from twin studies put the heritable share of personality differences at roughly 40 to 50 percent, leaving the majority to environment, experience, and chance. Even that split understates the entanglement, because genes also influence the environments people seek out, which then shape personality further — nature acting partly through nurture."
-  - question: "Can genetic tests predict someone's personality or life outcomes?"
-    answer: "Not reliably at the individual level. The genetic variants each have tiny effects and are strongly entangled with environment, so a genetic score captures only a faint statistical tendency, not a person's character or destiny. The researchers behind the 2026 study explicitly warned against using the findings to assess people for jobs, education, insurance, or healthcare."
+    answer: "No. The 2026 study found that personality is shaped by a very large number of genetic differences, each contributing a tiny amount. Michel Nivard, one of its lead authors, said plainly that they had not found a gene for personality."
+  - question: "What are the Big Five personality traits?"
+    answer: "Openness to experience, conscientiousness, extraversion, agreeableness and neuroticism. Psychologists use them as five scales. Everyone falls somewhere along each one, so they describe degrees and do not sort people into types."
+  - question: "Can a genetic test tell me what someone is like?"
+    answer: "No. The findings describe patterns across very large groups and cannot read one person's character from their DNA. The researchers said the results should not be used to assess people for employment, education, insurance or healthcare."
   - question: "What is gene-environment correlation?"
-    answer: "Gene-environment correlation is the phenomenon where a person's genetic tendencies shape the environments they experience, which then further shape them. For example, a genetic nudge toward curiosity may lead someone to seek novel experiences, which deepens that very trait. It means nature and nurture are not separate forces but a single feedback loop."
+    answer: "It is the way inherited leanings steer people toward certain surroundings, which then shape them further. A child who is slightly more curious may seek out new places, and the new places make her more curious still. After thirty years it is very hard to say which part was nature and which was nurture."
 ---
 
-Earlier this month, scientists published the results of a strange and enormous experiment. They read the genomes of more than a million people, across forty-six studies and thirteen countries, and set them against one of the oldest questions we ask about each other: what are you like? Are you anxious or steady, curious or cautious, warm or guarded, driven or easygoing?
+In *The Tempest*, Prospero gives up on Caliban. He took him in, he took trouble over him, and it has all come to nothing. So he passes sentence. "A devil, a born devil, on whose nature / Nurture can never stick."
 
-They found more than 1,200 places in human DNA that tilt a person one way or another along those lines. And then the finding turned quietly unsettling. Many of the same variants that nudge someone toward anxiety or openness also track things that feel like they should belong to biography, not biology — how much a person earns, how often they change jobs, how much time they will spend in a hospital bed over a lifetime.
+Most of us have said that about somebody, in politer words. He was always like that. She gets it from her mother. And late at night we say it about ourselves, with more fear in it. Is this temper mine, or was it handed to me? If I was always going to turn out like this, what have I been doing all these years that I called deciding?
 
-It is the kind of result that invites two opposite panics. One is that our characters are written in our code, and the self we take credit for is mostly a readout of genes we never chose. The other, milder despair says the number itself is the cage: twelve hundred genetic variants steering us, so what room is left for a person to decide anything? Both reactions are natural. Both, read carefully, get the science exactly backwards.
+In September 2026 the old sentence was put to the largest test it has ever had. A study in *Nature* pooled the DNA and the personality questionnaires of forty-six groups of volunteers, more than a million people altogether. It found over 1,200 places in the genome where a small difference in spelling goes along with a small difference in character.
 
-## The Oldest Question, Finally Measurable
+So was Prospero right?
 
-That some of who we are arrives with us is not a new suspicion. Parents of more than one child usually abandon the blank-slate theory within a few years, watching temperaments they did nothing to install harden in the crib. The Victorian polymath Francis Galton coined the phrase "nature versus nurture" a century and a half ago precisely because the tension was already obvious.
+## What the Twins Told Us
 
-What was missing was proof, and then a location. The proof came, across the twentieth century, mostly from twins. Identical twins share all their DNA; fraternal twins share half; and by comparing how alike each kind turns out, researchers can estimate how much of a trait's variation is heritable. The results were consistent and, to blank-slate hopes, deflating: for the broad dimensions of personality, something like 40 to 50 percent of the differences between people trace to genes. The most haunting evidence came from identical twins separated at birth and reunited as adults, who again and again described the same fears, the same humour, the same odd habits, as though a single script had been performed twice on different stages.
+Anyone who has raised two children knows that the slate does not arrive blank. One baby startles at every noise. The next one sleeps through a thunderstorm. Nobody taught them that.
 
-![A photograph of a scientist in a white coat in 1989, holding a DNA sequencing autoradiograph film up to the light and studying it, with a second sequencing film in his other hand](/images/reading-the-genome.jpg) *Caption: Reading DNA by eye in 1989. For decades the genes behind personality stayed invisible in images like these; it took a million genomes to find them. National Cancer Institute (John Crawford); public domain.*
+Francis Galton turned "nature and nurture" into a scientific question in the 1870s, and for most of the century that followed, the best evidence came from twins. Identical twins share all of their DNA and fraternal twins share, on average, half. If the identical pairs turn out more alike in temperament, the extra likeness is a rough measure of what was inherited. Across many studies the answer for personality has come out at somewhere between 40 and 50 percent of the differences between people.
 
-But knowing that personality was partly heritable told us nothing about *where* it lived. When gene-hunting began in earnest, the genes refused to appear. Studies would turn up a variant supposedly tied to neuroticism or extraversion, and it would explain a fraction of a percent, and it would fail to replicate. Twin studies insisted half of personality was in the DNA; the DNA itself seemed nearly empty. Behavioural geneticists gave the puzzle a name: the missing heritability. This month's study is, more than anything, the answer to where it was hiding.
+That number is misread so often that it is worth stopping on. It does not say that half of your kindness came from your parents and half from the world, as though you could be sorted into two piles. It is about why the people in a crowd differ from one another. About one person standing alone, it says nothing.
 
-## There Is No Gene for Who You Are
+![A photograph of a scientist in a white coat in 1989, holding a DNA sequencing film up to the light and studying it, with a second sequencing film in his other hand](/images/reading-the-genome.jpg) *Reading DNA by eye in 1989. National Cancer Institute (John Crawford); public domain.*
 
-It was hiding, it turns out, almost everywhere — in thousands of pieces, each so small it was invisible until the sample grew enormous.
+It was also a strange kind of knowledge, like being told there is money in the house and not which room. When geneticists went looking for the genes behind temperament they kept coming back with almost nothing. A variant would be announced as the gene for anxiety, and then in the next group of people it would fail to appear. They called the puzzle the missing heritability.
 
-This is the first thing the study actually shows, and it quietly destroys the entire genre of headline it will generate. There is no gene for extraversion. There is no gene for neuroticism, or openness, or any of it. What there is instead is a haze of more than a thousand variants per trait, each one nudging a person by a whisper — a hair's width toward talkative, a fraction of a degree toward worry — that only sums to something visible when you add up a million people. The effect of any single one, on any single person, is almost nothing.
+## Where Was It Hiding?
 
-![A two-panel diagram. On the left, labelled the headline version, a single large switch marked gene for extraversion flips to produce an outgoing person, crossed out as false. On the right, labelled what a million genomes show, a dense field of roughly a thousand tiny marks, each a genetic variant nudging a needle by a hair, together tilting a dial only slightly toward one end of a reserved-to-outgoing scale](/images/personality-polygenic.svg) *Caption: Personality is not switched on by a gene. It is the running sum of more than a thousand variants, each shifting you almost imperceptibly.*
+Nearly everywhere. The inheritance is spread so thinly, over so many places, that it could not be seen until a million people were looked at together.
 
-This matters because the shape of the answer changes its meaning. A trait produced by one powerful gene would be a kind of fate — present or absent, inherited like eye colour. A trait produced by the faint agreement of a thousand variants is something else entirely: not a switch but a lean, a barely weighted die, a slight and constant pressure that the rest of a life is free to confirm, resist, or overwhelm. Your character is not a note struck once at conception. It is a chord of a thousand almost-silent strings, and it still has to be played.
+There is no gene for extraversion and there is none for worry. There are a great many variants, and each does so little that ==if you carried one and your neighbour did not, nobody who knew you both could ever tell.== Even added together, the ones found so far explain only a modest part of how people differ.
 
-## The Genes That Follow You Through Life
+![A diagram in two parts. The first, what the headline says, shows a single gene leading straight to an outgoing person, crossed out. The second, what a million genomes show, is a field of 1,200 tiny dots that together move a dial only slightly from reserved toward outgoing](/images/personality-polygenic.svg) *Each dot stands for one of the variants linked to personality. No single one of them would be noticed. Together they lean.*
 
-The genuinely disquieting part of the study is not the traits. It is that the same variants show up in your bank balance and your medical chart. Genetic tendencies toward neuroticism predicted more time spent in hospital; tendencies toward openness were linked to income and to changing careers. It looks, at first glance, like proof that the genome reaches past personality and into the whole arc of a life.
+[pull] Your nature is the slope of the floor. It is real, and you can still walk across the room.
 
-But look at how it would actually have to work, and the fatalism drains out of it. A genetic variant cannot deposit money in an account or book a hospital stay. What it can do is tip a disposition — and a disposition goes out into the world and *chooses*. A faint pull toward openness makes novelty a little more tempting, so a person takes the unfamiliar job, moves to the larger city, keeps looking; those choices, not the variant, move the income. A lean toward anxiety shapes ten thousand small decisions about risk and vigilance and rest, and those decisions, compounded over decades, leave their mark on a body.
+This changes what sort of thing an inheritance is. If character hung on a single gene it would be like eye colour, settled before you drew breath. A thousand faint tendencies are more like a floor that isn't level. Put a marble down and you know roughly which way it will go. A person can get up.
 
-Behavioural geneticists have a name for this loop: gene-environment correlation. Your genes influence the environments you seek, and those environments then shape you further, so that a tiny initial bias can grow into a settled trait by the simple mechanism of a life lived in its direction. This is the deep reason the old question — nature *or* nurture — was always malformed. It was never a contest between two forces. It is one feedback system: nature acting through nurture, a whisper at the start that recruits the world to make itself louder. The genes do not script the life. They tilt the earliest choices, and the choices do the rest.
+I don't want to make that sound easy. Some floors are steep. A man with a bad temper, or a woman who has been frightened since before she can remember, will feel the pull every day of their lives, and it does them no good to be told that the floor is flat. Your nature is the slope of the floor. It is real, and you can still walk across the room.
 
-## The Temptation
+## How a Small Push Becomes a Life
 
-None of this will stop the misuse, which is why the researchers built a warning into their own announcement. A genetic score for a personality trait is already technically possible; the study's co-lead, Michel Nivard, was blunt that these influences "do not determine who we become," and the team cautioned explicitly against using the findings to judge anyone for a job, a school place, an insurance policy, or a course of care.
+What troubled people most about the study was how far the variants seemed to reach. The same ones overlap with health, with education and work, even with where people choose to live. It sounds as if the genome had climbed out of the body and started arranging the furniture.
 
-The temptation is old and it has a dark record. The dream of reading character off the body — from the skull, the face, the blood, and now the genome — has always ended in the same place: treating a probability as a verdict, and a group average as a sentence on an individual. What makes the current version seductive is that it wears the authority of real, careful science. But the science, read honestly, refutes the misuse from the inside. The effects are minuscule. They are probabilistic, not deterministic. They are so entangled with environment that pulling the two apart for any single person is impossible. A polygenic score is a faint weather forecast for a life, not a photograph of a soul, and anyone who treats it as the latter has misunderstood the very finding they are citing.
+Think about how it would have to happen. A gene can't apply for a job. What it can do is make a strange city look slightly more inviting to one child than to another. That child grows up and moves there. The move brings friends, then work, perhaps a marriage, and each of these makes the next thing likelier. Thirty years on there is a life that looks as if it had been written in advance, and at every joint of it somebody made a decision.
 
-The way to hold a number like this is with the humility the biology demands. It can tell you something true about populations and almost nothing certain about the person in front of you.
+Geneticists call this gene-environment correlation, which is an ugly name for something novelists have always known. We go where we lean, and the place we go to leans on us in return. ==The first push is given to you. How far it carries you is worked out over a lifetime.==
 
-## What Is Left of You
+Aristotle came near to this without knowing what a gene was. "Neither by nature, then, nor contrary to nature do the virtues arise in us," he wrote; "rather we are adapted by nature to receive them, and are made perfect by habit." Men become builders by building, he said, and lyre players by playing the lyre. Courage is the same. You do the brave thing first, badly and with your knees shaking, and the bravery comes later.
 
-We approached this kind of research half-braced to be told that we are prisoners of our code, that the self is a genetic readout dressed up as a story we tell about our choices. The study says something closer to the reverse.
+## But Who Chose the Chooser?
 
-There is no finished person hidden in the genome, waiting to be printed. There is no master gene holding your temperament in trust. What the million genomes reveal is that heredity's grip on character is real but astonishingly diffuse — a thousand faint pressures, no one of which decides anything, all of them together amounting to a lean rather than a law. The rest is the environment those leanings drew you toward, the accidents no gene anticipated, and the long accumulation of what you actually did with the disposition you were handed.
+Here is the best objection I know, and it is a serious one.
 
-You are not the twelve hundred variants. You are what a lifetime of choices, chances, and corrections made of them — which is to say you are the one thing the genome cannot supply, and never claimed to. It gave you a first inclination and then fell silent. Everything after that, you had to become.
+Very well, says the determinist. The genes only tilted you, and your choices did the rest. But where did the choosing come from? The will that resisted your temper was also made out of genes and childhood, and you picked neither. You can't have chosen the self that does the choosing, because there would have to be an earlier self to choose it, and another one before that. The philosopher Galen Strawson has pressed this argument for decades, and I have not found a clean way out of it.
+
+I would concede this much. Nobody makes themselves from nothing. There was never a moment when you stood outside every influence and picked. If that is what freedom means, no one has ever had any.
+
+But it is an odd thing to want. When we say that a woman has become patient, we don't mean that she conjured patience out of the void. We mean that she noticed her temper, disliked what it did to people, and worked on it for years, and that there is now a small space between the insult and the answer where there used to be none. She had reasons for doing it, and the reasons had causes. The work was still done, and she was the one who did it.
+
+## The Old Temptation
+
+People have been trying to read character off the body for as long as there have been bodies to read. They tried the bumps of the skull, the set of the eyes, the blood. Every time, something faint or imaginary in a crowd was turned into a verdict on one man standing in front of a desk.
+
+A genetic score will be offered in the same spirit, with far better science behind it, and it will tempt the same kind of person. The researchers saw this coming. Their findings, said Michel Nivard, one of the lead authors, "should not be used to assess people in employment, education, insurance or healthcare." If we want to know a person's personality, he added, we can just measure it directly.
+
+Or, one might say, get to know them.
+
+## So How Much Did You Choose?
+
+Less than you would like, and more than Prospero thought. You did not choose the slope. You did not choose the house either, or the decade, or the people who first taught you what to be afraid of. What you have had a hand in is what was done with all that, and it was mostly done in moments too small to remember. ==Each time you went against your own grain and it held, the person you are moved a little.==
+
+Caliban, as it happens, gets the last word on this. Near the end of the play, when Prospero has finished with him and sends him off to tidy the cell, the born devil says something nobody has prepared us for. "I'll be wise hereafter," he says, "and seek for grace."
+
+We never find out whether he managed it.

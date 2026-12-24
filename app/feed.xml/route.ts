@@ -15,7 +15,7 @@ function escapeXml(value: string) {
 
 export async function GET() {
   const articles = await getAllArticles()
-  const updated = articles[0]?.date ? new Date(articles[0].date) : new Date()
+  const updated = articles[0]?.date ? new Date(articles[0].date) : new Date(0)
 
   const items = articles
     .map((article) => {

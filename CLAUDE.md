@@ -2,246 +2,128 @@
 
 # OmniPonder
 
-A daily editorial publication. One long-form piece per day, published to be read
-once, carefully — not skimmed, not fed to an algorithm.
+A philosophy journal. Each essay takes one deep question about being alive and
+works toward an answer. These rules are binding; prefer them over generic
+Next.js/Tailwind defaults.
 
-These rules are binding. Prefer them over generic Next.js/Tailwind defaults.
+## What belongs here
 
-## Brand goal
+Philosophy only. An essay starts from a question somebody has lain awake with:
+*What if you had never been born? Is morality real, or a tool of the powerful?*
+Definition pieces ("What is existentialism?") do not belong, and neither do
+politics, economics, history or science for their own sake. Science is welcome
+as evidence for an answer.
 
-**Authority, clarity, and zero distractions.** Every decision is judged against
-those three words, in that order. If a feature makes the page busier without
-making the argument clearer, it does not ship.
+Four subjects, defined once in `lib/categories.ts`: **Life & Death**, **Self &
+Free Will**, **Right & Wrong**, **AI & Being Human**. How to choose and write an
+essay is in `docs/editorial-guide.md`.
 
-The reader should feel they are holding something considered — closer to a
-printed quarterly than a content site. Nothing on the page may compete with the
-prose for attention.
+Essays from the site's earlier, wider life are in `content/retired/`. They are
+not built and their addresses return a 404. Its README says how to restore one.
 
-## Aesthetic
+## Voice
 
-High-end editorial. The reference points are **Farnam Street** and
-**The Atlantic**: publications where typography carries the design and almost
-nothing else is asked to.
+Every essay is written as if by a solitary thinker with twenty-five years in
+metaphysics, old histories and philosophy. **Nothing may read as machine-written,
+and the long dash is banned everywhere a reader can see it.** The full voice is in
+`docs/editorial-guide.md`; read it before writing a word, and run
+`npm run check:essays` afterwards. Check every quotation against its source: a
+misquoted William James was once live on this site.
 
-- **Typography is the design.** Before adding a border, a shadow, or a colour,
-  try solving it with size, weight, leading, or space. Usually that works.
-- **Generous whitespace.** Whitespace is structure, not leftover. Sections
-  breathe (`py-16`+); nothing is packed. When in doubt, add space.
-- **High contrast on ivory.** The ground is warm off-white (`#fbfaf7`), not
-  pure `#ffffff` — paper, not screen. Text is deep charcoal, at 17:1.
-- **Restraint.** No gradients, no drop shadows, no decorative colour. Motion is
-  limited to subtle state transitions, with one sanctioned exception: the
-  scroll-reactive lattice on the About page (`components/ScrollCanvas.tsx`).
-  It is monochrome, decorative-only (`aria-hidden`), withheld from phones,
-  paused when off-screen, and honours `prefers-reduced-motion`. Any further
-  motion needs the same justification.
+## Design
 
-### Colour
+**The idea: a building at night.** The homepage is a dark apartment block where
+every lit window is one essay. An essay keeps its window for good, and the same
+drawing greets the reader at the top of the essay. This is the one bold thing on
+the site. Everything around it stays quiet.
 
-The palette is **deep charcoal on ivory**. Warm neutrals only — **do not
-introduce zinc, slate, gray, or neutral scales**; they carry a cool cast that
-fights the paper ground. Use the semantic tokens, never raw Tailwind colours.
+- **Night** frames every page: masthead, titles, footer.
+- **Paper** carries the reading: a plain warm tan. It takes its colour from old
+  books and stops there. Do not add textures, page edges, drop capitals, ornaments
+  or antique typefaces; the owner saw that version and rejected it.
+- **Lamp** yellow means a light that is on. On night it marks lit windows and
+  links; on paper it appears only as the marker-pen highlight.
+- **Rust** is the accent on paper: pull-outs, quotation bars, link hovers.
+
+Use the tokens in `app/globals.css`, never raw Tailwind colours.
 
 | Role | Token | Hex |
 | --- | --- | --- |
-| Page ground | `bg-paper` | `#fbfaf7` |
-| Recessed panel | `bg-paper-deep` | `#f3f0e9` |
-| Headlines, primary text | `text-ink` | `#171614` |
-| Long-form body prose | `text-ink-soft` | `#3a3833` |
-| Metadata, secondary copy | `text-ink-muted` | `#66625a` |
-| Eyebrows, labels, captions | `text-ink-faint` | `#77736a` |
-| Hairline rules | `border-rule` | `#e2ded4` |
-| Emphasised rules | `border-rule-strong` | `#c8c2b4` |
+| Night ground / building / unlit window | `night` `night-deep` `night-pane` | `#18213b` `#0f162b` `#25304f` |
+| Text on night / secondary | `moon` `moon-muted` | `#e8ecf7` `#aab4d0` |
+| Light that is on / dimmed | `lamp` `lamp-low` | `#f6c667` `#c08f3e` |
+| Reading ground / recessed | `paper` `paper-deep` | `#eee0c7` `#e4d2b1` |
+| Headlines / prose | `ink` `ink-soft` | `#231a12` `#372b20` |
+| Secondary / captions | `ink-muted` `ink-faint` | `#624f3a` `#69553f` |
+| Accent on paper | `rust` | `#8f3d1f` |
+| Hairlines | `rule` `rule-strong` | `#d8c5a2` `#b0966c` |
 
-Every text token clears WCAG AA (4.5:1) against `bg-paper`. If you add one,
-verify the ratio before using it — `text-ink-faint` is already at the limit.
+Every text colour clears WCAG AA (4.5:1) on its ground. Check the ratio before
+adding one.
 
-There is no accent colour. Colour beyond this scale is reserved for genuine
-error states.
+**Type.** Literata (`font-serif`) for everything that is read; its optical-size
+axis must stay in `app/layout.tsx`. Inter Tight (`font-sans`) for navigation,
+dates, captions and buttons. Sentence case everywhere: no all-caps labels, no
+wide tracking, no labels stacked above headings.
 
-### Form
+**Layout.** Everything hangs from one left edge, the same as the masthead. The
+text column is `42rem`; diagrams and pull-outs may use the space to its right.
+Sharp corners, no shadows.
 
-- **Sharp edges, always.** The radius scale is zeroed in `@theme`, so a stray
-  `rounded-lg` is inert — but do not write one.
-- **No shadows.** The shadow scale is zeroed too. Depth comes from rules and
-  space, never from blur.
-- **Hairlines do the separating.** 1px `border-rule` between sections, in the
-  manner of newspaper column rules. Prefer a rule over a filled panel.
-- **Whitespace is bounded.** Generous space *inside* ruled sections; never a
-  large unbounded void between two rules.
+**Motion.** The windows light up once when the homepage opens. Everything else
+moves only when the reader does something, and `prefers-reduced-motion` is honoured.
 
-### Type
+**Check at 375px and 320px.** Read `window.innerWidth` as well as `scrollWidth`:
+phones widen the page to fit an overflowing element, which hides the overflow.
 
-- **Serif — Newsreader (`font-serif`)**: all editorial content. Article body,
-  headlines, standfirsts, pull-quotes, the masthead wordmark. It carries an
-  optical-size axis, so display sizes sharpen automatically.
-- **Sans — Inter Tight (`font-sans`)**: chrome only. Navigation, metadata,
-  bylines, eyebrows, buttons, labels. Set small, uppercase, with wide tracking
-  (`tracking-[0.18em]`–`tracking-[0.2em]`).
-- That split *is* the contrast in the design. Do not set body copy in sans or
-  navigation in serif.
-- Display headlines take negative tracking (`-0.02em` to `-0.03em`) and
-  `text-balance`; body copy takes `text-pretty`.
-- Article measure stays near 65–75 characters (`max-w-[42rem]`). Never widen
-  the reading column to fill a screen.
+## Essay files
 
-## Content
-
-**The topic sets the length — the length never sets the quality.** Ask what this
-particular piece needs to be complete, and write that.
-
-The usual landing zone is **7–12 minutes**, but it is a guideline, not a target.
-Go shorter when the argument is genuinely finished sooner; go longer when the
-context, history, or evidence demands it. Past roughly **12–13 minutes** you need
-an actual editorial reason, not momentum.
-
-Never trade substance for a number in either direction: no cutting context to hit
-seven minutes, no filler or restatement to reach ten. Reading time is *derived,
-not declared* — `lib/markdown.ts` divides the body by 220 words per minute, so
-the figure on the page follows the prose. Write first, report the time after.
-
-Before finalising, check the length honestly: is every point properly explained,
-is there enough context, was anything valuable cut to hit a number, is anything
-repeated or padded, does it hold interest end to end? It should feel complete
-without being exhausting. Subjects:
-
-- **Human nature** — why people behave as they do.
-- **Science** — what was recently learned, and what it overturns.
-- **Philosophy** — the old questions treated as live ones.
-- **Global systems** — the slow forces shaping the decades ahead.
-
-Each piece makes one argument and follows it through. House voice is calm,
-precise, and unhurried; it explains rather than asserts, and it never sells.
-No listicles, no hot takes, no engagement bait, no padding to hit a length.
-
-### Publishing contract
-
-Articles are Markdown files in `content/articles/`. The newest date becomes the
-homepage's "Today's Read" — publishing is adding a file. Ties on date break on
-slug, so two pieces sharing a date resolve deterministically.
+Markdown in `content/articles/`. The newest date leads the homepage.
 
 ```yaml
-title:   "Headline — front-load the keyword phrase; aim under 60 chars"
-excerpt: "The meta description. 150–160 characters, complete sentence, carries the hook."
-date:    "YYYY-MM-DD"
-topic:   "Economic History"        # the DISCIPLINE — drives archive grouping
-tags:    ["Onam", "King Mahabali"] # 5–8 entities — drives keywords, article:tag, JSON-LD
+title:    "Headline"
+question: "The question it answers, in the reader's words?"  # how it is listed
+seoTitle: "Optional search title, under 60 characters"
+excerpt:  "Meta description and standfirst. 150–158 characters, a full sentence."
+date:     "YYYY-MM-DD"
+updated:  "YYYY-MM-DD"        # only after a real revision
+topic:    "Life & Death"      # exactly one of the four subjects
+tags:     ["Epicurus", "..."] # 5–8 names and phrases people search for
+image:    "/images/….jpg"     # lead photograph, also used on the homepage
+imageAlt: "What the picture shows"
+faq:      # 3–6 real questions; shown on the page and sent to Google
+  - question: "…"
+    answer: "…"
 ```
 
-`topic` and `tags` do different jobs. **`topic` is the discipline** and must
-stay in the small, stable set the archive groups by (Geopolitics, Economic
-History, Science, Philosophy, Human Nature, Global Systems). **`tags` are search
-entities** — specific proper nouns and phrases people actually type. Never let
-a one-off subject become a topic. If `topic` is omitted it falls back to the
-first tag, which is a convenience, not the intended path.
+Two marks keep a long read from going grey. Use them sparingly or they stop working:
 
-### DUAL-IMAGE PROTOCOL
+- `==a line==` draws a marker-pen highlight. Two or three per essay, on the
+  sentences that carry the argument.
+- `[pull] a line` on a line of its own makes a large pull-out. One per essay,
+  near the middle, repeating a sentence already in the text. Leave a couple of
+  paragraphs between it and the next wide image.
 
-Every article ships with exactly TWO visual elements, **both present at publish
-time**. Never commit an image reference without its file — the reserved-frame
-fallback in `lib/markdown.ts` is a safety net against mistakes, not a licence to
-publish a gap and fill it later.
+**Images: one or two per essay.** Rules and credits are in
+`public/images/README.md`. Diagrams need a second, stacked drawing named
+`<name>-phone.svg`, because desktop labels cannot be read on a phone.
 
-1. **Primary (Top):** A hand-coded, minimalist SVG infographic — map, data, or
-   conceptual diagram — directly below the intro. Authored in-repo, in the ivory
-   / charcoal / copper palette. This one is always drawn, because it carries the
-   article's specific argument and no stock image can.
+## SEO
 
-2. **Secondary (Mid-article):** A `.jpg` deeper in the body that grounds the
-   essay in a real place or object.
+- Every route sets its own title, description, canonical, OG and Twitter card.
+  Absolute URLs come from `lib/site.ts`; never hardcode an origin.
+- JSON-LD lives in `lib/structured-data.ts` and must match what the page says.
+- Sitemap, robots, feed, share cards and `generateStaticParams` are generated from
+  the essay files.
+- One `<h1>` per page, no skipped heading levels, real alt text on every image.
 
-   **Reach for a real photograph first.** There is no image-generation tool
-   here, but there are deep public-domain archives, and a genuine photograph
-   beats hand-drawn vector art every time — it looks real because it is:
+## Code
 
-   - **NASA Earth Observatory** and **NASA Visible Earth** — earth systems,
-     climate, geography, weather, land use
-   - **USGS EROS / Landsat** — satellite and aerial imagery
-   - **NASA image galleries** — space, aviation, instrumentation
-   - Government and agency archives generally: usually public domain, though
-     confirm rather than assume
-
-   Verify the frame actually matches the subject — a Peruvian river in an
-   article about Brazil is quietly misleading — and carry the required credit
-   line in the caption.
-
-   **Only illustrate when no photograph of the thing can exist** — an abstract
-   mechanism, a hypothetical, a diagrammatic concept. Then render it to `.jpg`
-   and keep it tonally distinct from the FIG. 01 infographic so the two do not
-   read as a matched pair. Do not iterate on vector art hoping it will start
-   looking photographic. It will not.
-
-Unlicensed stock is never an option: this is a commercial site running ad
-placements. Both images need real, descriptive alt text — describing what the
-image *actually shows*, including whether it is a photograph or an illustration.
-
-### SEO requirements
-
-These are wired up already; the point is not to break them.
-
-- Every route sets its own title, description, canonical, OG, and Twitter card.
-  Absolute URLs come from `lib/site.ts` — never hardcode an origin.
-- Article pages emit `Article` + `BreadcrumbList` JSON-LD from
-  `lib/structured-data.ts`; the root layout emits `Organization` + `WebSite`.
-  **Structured data must never contradict what the page visibly says** — that
-  is a manual-action risk, not an optimisation.
-- `app/sitemap.ts`, `app/robots.ts`, and `app/feed.xml` are generated from the
-  article list. New articles appear in all three with no extra work.
-- One `<h1>` per page; heading order must not skip levels. Work the target
-  entities into `##`/`###` naturally.
-- Every image needs real alt text. Markdown images have **no build-time
-  existence check** — a missing file ships a broken image.
-
-### House style
-
-One argument per piece, followed to a conclusion, uncertainties stated. Calm,
-precise, unhurried; explains rather than asserts; never sells. No listicles, no
-hot takes, no padding to hit a length.
-
-**Banned:** "delve", "tapestry", "testament", "in conclusion", "vibrant",
-"navigate the complexities", "in today's fast-paced world".
-
-**Openings.** Never open with a dictionary definition or a throat-clearing
-generality. Open on a surprising fact, a live contradiction, a concrete scene, a
-real question, or a specific development. The first hundred words have to earn
-the next hundred.
-
-**Structure follows the argument.** Use only the sections this particular piece
-needs. Do not fit a topic to a template, and do not add headings to break up text
-that is already readable.
-
-**Also banned, as patterns rather than words:** empty motivational filler,
-unsupported claims, invented statistics or quotes, keyword stuffing, conclusions
-that restate the article back to the reader, and the evenly-weighted
-three-clause sentence rhythm that reads as machine-written.
-
-**Promotional copy** — newsletter and social — carries the same voice as the
-essays: intelligent, specific, unhurried. It states what the piece argues and why
-it is worth the time. No hype ("this will change everything", "you can't afford
-to miss this"), no manufactured urgency, no overselling.
-
-## Architecture
-
-- Next.js App Router, **Next 16**: `params` is a `Promise` and must be awaited.
-  Use the generated `PageProps<'/route'>` helpers rather than hand-written prop
-  types.
-- **Tailwind v4**: configuration lives in `app/globals.css` (`@theme`,
-  `@plugin`) — the design tokens above ARE that config. There is no
-  `tailwind.config.js`/`.ts` and creating one will not be picked up.
-- Server Components by default. Add `'use client'` only for genuine
-  interactivity (form state, scroll listeners, clipboard).
-- Content reads go through `lib/markdown.ts`. Absolute URLs and origin
-  resolution go through `lib/site.ts` — never hardcode an origin.
-- **lucide-react v1 has no brand icons.** Twitter/LinkedIn/Facebook marks are
-  inlined SVG paths in `components/BrandIcons.tsx` — the single source for both
-  `ShareButtons` and `SocialLinks`. Never re-inline them elsewhere.
-
-## Non-negotiables
-
-- Articles are pre-rendered (`generateStaticParams`); the reading path stays
-  static.
-- Every route sets its own OG and Twitter Card metadata with an absolute
-  `og:url` — link previews are the primary distribution channel.
-- Ad slots reserve their space before load. Layout must never shift.
-- Accessibility is part of "flawless": real landmarks, labelled controls,
-  visible focus rings, `prefers-reduced-motion` respected.
+- Next.js App Router, Next 16: `params` is a `Promise`. Use the generated
+  `PageProps<'/route'>` helpers.
+- Tailwind v4: configuration is `@theme` in `app/globals.css`. There is no
+  `tailwind.config`.
+- Server Components by default; `'use client'` only for real interactivity.
+- Content reads go through `lib/markdown.ts`.
+- lucide-react v1 has no brand icons. They live in `components/BrandIcons.tsx`.
+- Pushing to `main` publishes the live site through Vercel.

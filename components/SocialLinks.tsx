@@ -4,6 +4,8 @@ type SocialLinksProps = {
   /** `sm` (18px) for the footer rail, `md` (20px) for the author block. */
   size?: 'sm' | 'md'
   className?: string
+  /** Which ground the icons sit on. */
+  tone?: 'paper' | 'night'
   /** Screen-reader name for the list, e.g. "OmniPonder social accounts". */
   label?: string
 }
@@ -22,13 +24,19 @@ const sizes = {
   md: 'h-5 w-5',
 } as const
 
+const tones = {
+  paper: 'text-ink-muted hover:text-ink',
+  night: 'text-moon-muted hover:text-moon',
+} as const
+
 export default function SocialLinks({
   size = 'sm',
   className = '',
+  tone = 'paper',
   label = 'Social accounts',
 }: SocialLinksProps) {
   return (
-    <ul aria-label={label} className={`flex items-center gap-5 ${className}`}>
+    <ul aria-label={label} className={`flex items-center -mx-2 gap-2 ${className}`}>
       {accounts.map(({ name, href, Icon }) => (
         <li key={name}>
           <a
@@ -37,7 +45,7 @@ export default function SocialLinks({
             rel="noopener noreferrer"
             aria-label={name}
             title={name}
-            className="text-ink-faint hover:text-ink focus-visible:outline-ink inline-flex transition-colors duration-200 focus-visible:outline-1 focus-visible:outline-offset-4"
+            className={`inline-flex p-2 transition-colors ${tones[tone]}`}
           >
             <Icon className={sizes[size]} />
           </a>

@@ -4,7 +4,10 @@ import { absoluteUrl, siteUrl } from '@/lib/site'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const articles = await getAllArticles()
-  const newest = articles[0]?.date ? new Date(articles[0].date) : new Date()
+  // The day the site became a philosophy journal: every fixed page was rewritten.
+  const relaunch = new Date('2026-12-24')
+  const latest = articles[0]?.date ? new Date(articles[0].date) : relaunch
+  const newest = latest > relaunch ? latest : relaunch
 
   return [
     {
@@ -22,14 +25,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: absoluteUrl('/about'),
-      lastModified: newest,
+      lastModified: relaunch,
       changeFrequency: 'monthly',
       priority: 0.5,
     },
     ...articles.map((article) => ({
       url: absoluteUrl(`/article/${article.slug}`),
-      lastModified: new Date(article.date),
-      // Published pieces are not revised; crawl budget belongs elsewhere.
+      lastModified: new Date(article.updated),
+      images: article.image ? [absoluteUrl(article.image)] : undefined,
       changeFrequency: 'yearly' as const,
       priority: 0.9,
     })),

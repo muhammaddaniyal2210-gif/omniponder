@@ -1,81 +1,99 @@
 ---
 title: "Why the Years Keep Getting Shorter"
-seoTitle: "Why Time Speeds Up as You Age — and How to Slow It"
-excerpt: "Childhood summers felt endless; now decades vanish. Time isn't speeding up — you're recording less of it. The science of why, and how to bring the years back."
+seoTitle: "Why Time Speeds Up as You Age, and How to Slow It"
+excerpt: "A childhood summer seemed to last forever, and now whole years slip by. The reason lies in how memory works, and it points to a way of getting some time back."
 date: "2026-09-14"
-image: "/images/endless-summer-1940.jpg"
+updated: "2026-12-24"
+image: "/images/endless-summer-1940-photo.jpg"
 imageAlt: "Swimmers' clothes on a pole by a lake, 1940."
-topic: "Human Nature & Ideas"
-tags: ["Time Perception", "Why Time Speeds Up", "Memory", "Aging", "Psychology of Time", "Reminiscence Bump", "Novelty", "Attention"]
+question: "Why does time speed up as you get older?"
+topic: "Life & Death"
+tags: ["Philosophy of Time", "Why Time Speeds Up", "Augustine", "Seneca", "William James", "Memory", "Reminiscence Bump", "Time Perception"]
 faq:
   - question: "Why does time seem to speed up as you get older?"
-    answer: "The leading explanation is that we judge how long a period of time was by how much we remember of it. Childhood and youth are full of novel, first-time experiences that the brain encodes richly, so they feel long in memory. Adult life becomes routine and predictable, which the brain records only thinly, so the years feel as though they collapse. Time isn't literally accelerating; we are simply storing less of it."
+    answer: "The best supported explanation is memory. When we look back, we judge how long a period lasted by how much of it we remember. Childhood and youth are full of first experiences, which leave many memories, so those years feel long. Adult routine leaves few, so whole years seem to shrink."
   - question: "Is time actually going faster as I age?"
-    answer: "No. Clock time is constant, and there is no evidence that the physical passage of time changes. What changes is your perception of it — specifically, how much of each period you encode into memory and how you judge its length in retrospect. The acceleration is real as an experience but is a feature of the mind, not of time itself."
-  - question: "What is the proportional theory of time perception?"
-    answer: "First proposed by Paul Janet in 1877, the proportional theory holds that we judge a span of time relative to the total time we have lived. A year is one-fifth of a five-year-old's life but only one-fiftieth of a fifty-year-old's, so each successive year feels proportionally smaller. It is an elegant idea, but critics note it is purely mathematical and offers no psychological mechanism, so most researchers see it as only part of the answer."
-  - question: "How does memory affect our sense of how long time was?"
-    answer: "When we look back, we estimate the length of a past period largely by how many distinct memories it contains. A week full of new experiences leaves many vivid memories and feels long in retrospect; a week of routine leaves almost none and seems to vanish. This is why a novel holiday can feel fast while you live it but long when you remember it — the 'holiday paradox.'"
-  - question: "How can I make time feel slower and fuller?"
-    answer: "Because remembered time tracks memory density, the way to lengthen it is to give the brain more to encode: seek novelty — new places, skills, people, and routes — and, just as importantly, pay full attention to ordinary experience instead of moving through it on autopilot. Novelty and attention both increase how much of your life you actually record, which makes it feel longer in memory."
+    answer: "No. A year has the same length at nine and at ninety. What changes is how much of the year you keep in memory, and that is what you consult when you ask yourself how long it was."
+  - question: "What did Augustine say about time?"
+    answer: "In the eleventh book of the Confessions, Augustine argued that the past and the future do not exist, and that the present has no length. He concluded that we measure time in the mind. A long past, he wrote, is 'a long memory of the past.'"
+  - question: "What is the proportional theory of time?"
+    answer: "It is the idea, put forward by the French philosopher Paul Janet in 1877, that we judge a stretch of time against the whole of the life behind it. A year is a fifth of a five-year-old's life and a fiftieth of a fifty-year-old's. William James thought the formula described the feeling without explaining it."
   - question: "What is the reminiscence bump?"
-    answer: "The reminiscence bump is the well-documented tendency of people to recall a disproportionate number of memories from roughly ages ten to thirty. This period is dense with first-time experiences and identity-forming events, which the brain encodes especially vividly — one reason those years feel, in memory, to have lasted far longer than later decades of similar length."
+    answer: "Older people asked for the memories of their lives give an unusually large share from between about ten and thirty. Psychologists call this the reminiscence bump. Those are the years when most things happen for the first time and when people work out who they are."
+  - question: "How can I make time feel slower?"
+    answer: "Give memory something to keep. Do things you have not done before, even small ones, and look properly at the things you do every day. Neither adds an hour to your life, but both change how long it seems when you look back."
 ---
 
-Ask anyone past forty and they will tell you the same thing, usually with a note of quiet alarm: the years are moving faster. A childhood summer once stretched to the horizon, an unbroken country of long afternoons. Now whole decades seem to fold up and disappear between one glance at the calendar and the next. Children are born and start school in what feels like a single season. You look up, and it is September again, and then it is September again.
+"Let any one remember his last eight or ten school years: it is the space of a century. Compare with them the last eight or ten years of life: it is the space of an hour."
 
-The strange part is that nothing about time has actually changed. A year is still 365 turns of the earth; an hour is still sixty minutes, ticking at exactly the rate they ticked when you were eight and an hour could contain an entire universe. The clock is innocent. Whatever is accelerating, it is not time. It is us.
+The French philosopher Paul Janet wrote that in the 1870s, and nobody past forty needs it explained. You can remember a summer when you were nine that went on for about a year. You cannot say where the last three summers went. Somewhere in between, without any announcement, time changed its pace.
 
-The question of why has occupied philosophers and psychologists for a century and a half, and the best answer turns out to be both more interesting and more unsettling than the folk wisdom about time simply "flying." The years are not being taken from you faster. You are recording fewer of them.
+Or it seemed to. The earth still takes the same trip around the sun. An hour in your kitchen tonight is exactly as long as an hour in that classroom was, however hard that is to believe. ==The years are not being taken from you any faster. You are keeping less of them.==
 
-## The Oldest Answer: A Year Is a Smaller Slice of a Longer Life
+## What Augustine Could Not Say
 
-The most familiar explanation is also the most mathematical, and it has a certain undeniable elegance. In 1877, the French philosopher Paul Janet proposed what is now called the proportional theory: that we judge the length of a stretch of time against the total time we have already lived.
+Around the year 400, a bishop in North Africa sat down to think about time and got into difficulty almost at once. "What then is time?" Augustine wrote. "If no one asks me, I know: if I wish to explain it to one that asketh, I know not."
 
-To a five-year-old, a single year is a full fifth of conscious existence — an enormous, weighty fraction. To a fifty-year-old, that same year is one-fiftieth of the whole, a thin sliver by comparison. If our sense of duration is relative rather than absolute, then each successive year must feel smaller than the last, not because it is, but because the yardstick keeps getting longer. On this view the interval from five to ten, proportionally, feels equivalent to the entire span from fifty to a hundred. Subjective time runs not on a straight scale but a compressing one, and by the grim arithmetic of the theory, a surprising share of the life you will ever *feel* is already behind you by early adulthood.
+His trouble is easy to state. The past has gone, so it isn't anywhere. The future hasn't come, so it isn't anywhere either. The present is real enough, but it has no width, and the moment you try to hold it, it has joined the past. So when we say that a summer was long, what was it that was long? We seem to be measuring a thing that no longer exists.
 
-It is a tidy idea, and there is surely something to it. But most researchers have never found it fully satisfying, for a simple reason: it is only a formula. It describes a ratio without explaining a single thing about how the mind actually produces the sensation of time. It tells us that a year should feel shorter without telling us why it does — what is happening inside a person that makes the felt texture of a decade thin out. For that, you have to look not at arithmetic but at memory.
+Augustine's way out is still one of the strangest and best ideas anyone has had on the subject. We do our measuring in the mind. A long past, he said, is "a long memory of the past."
 
-## Time Is Measured in Memories
+He had no laboratory and wanted none. It took about fifteen hundred years for psychology to arrive at much the same place.
 
-Here is the deeper mechanism, and it was already visible to the founders of psychology. When William James considered the problem in 1890, he located the answer not in ratios but in the contents of recollection. In youth, he observed, experience is a dense thicket of firsts; in later life, "the days and weeks smooth themselves out in recollection to a monotonous, memorable flatness," and the years grow hollow and collapse.
+## Is a Year Just a Smaller Slice?
 
-The insight modern research has built on his is this: we do not perceive the length of a past period directly. We *reconstruct* it, after the fact, from how much we remember of it. A stretch of time crowded with distinct, vivid memories reads, in retrospect, as long. A stretch that left almost nothing behind reads as short — as if it barely happened at all.
+Janet's own explanation was arithmetic. We judge each stretch of time against the whole of the life behind it. To a child of five, a year is a fifth of everything that has ever happened. To someone of fifty it is a fiftieth. Naturally it looks small.
 
-![A diagram contrasting two years. On the left, a year in childhood shown as a dense field of many marks, each a vivid first-time memory. On the right, a year in adulthood shown as a nearly empty field with only a few scattered marks, representing how little routine experience is encoded. A note explains that we judge how long a period was by how much of it we remember](/images/time-memory-density.svg) *Caption: We measure a past year not by its days but by its memories. Childhood lays down many; a routine adult year lays down almost none — so it vanishes in recollection.*
+There is something in this, and it has the charm of all neat ideas. It also has a hole in it, which William James found when he took up Janet's theory in 1890. The formula, he said, "roughly expresses the phenomena," but it can't be the reason for them. A fraction describes the feeling. It doesn't tell you where the feeling comes from.
 
-This is why novelty is the true currency of subjective time. The brain encodes new experiences richly and lazily skips the familiar, and childhood is nothing but novelty — a relentless sequence of things happening for the very first time. The first day of school, the first ocean, the first funeral, the first time riding a bicycle without a hand on the seat: each is laid down in dense, high-resolution memory, and the years that hold them swell accordingly in recollection. Psychologists even have a name for the residue of this: the reminiscence bump, the well-documented fact that people recall a wildly disproportionate share of their life's memories from roughly ages ten to thirty, when most of the firsts occur. Those years feel, from the far side, enormous — because they are, in the only sense that memory can measure.
+James looked for the cause in memory. When we are young, he wrote, we may have "an absolutely new experience, subjective or objective, every hour of the day." Then habit moves in. Each year hands a little more of life over to routine, until "the days and the weeks smooth themselves out in recollection to contentless units, and the years grow hollow and collapse."
 
-Adulthood, by contrast, is the slow triumph of repetition. The same commute, the same work, the same faces, the same route through the same grocery store. The brain, efficient to a fault, sees little worth writing down, and so it doesn't. A year of genuine routine can pass leaving barely a handful of distinct memories, and a year that left no memories is, in retrospect, indistinguishable from no time at all. This also resolves a puzzle everyone has felt — the holiday paradox, described by the writer Claudia Hammond: a week somewhere new races by while you are living it, yet looms large and long when you look back, precisely because it was dense with the novel impressions the brain bothered to keep.
+*Hollow* is the right word. A year is held up from the inside by what happened in it. Take the contents out and the walls come in.
 
 ## Why the Brain Stops Writing Things Down
 
-To understand why the recording thins with age, it helps to see what the brain is actually for. It is not a camera dutifully capturing everything. It is a prediction engine, and its entire economy runs on surprise.
+Later research has mostly filled in James's sketch. When we look back and ask how long something lasted, we have no clock to consult, so we guess from the amount of material we find there. A week with forty separate memories in it must have been a long one. A week with none might as well have been an afternoon.
 
-Novel experience carries information — it violates expectation, and so it must be attended to, processed, and stored. Familiar experience carries almost none; it confirms what the brain already knows, and so it can be handled on autopilot, predicted rather than perceived, and safely left unrecorded. This is a magnificent efficiency for staying alive. It is also, quietly, why life speeds up. As we age, we accumulate expertise about our own existence. More and more of what happens to us is something that has happened before, and the more predictable a life becomes, the less of it the brain judges worth encoding. The acceleration of time is, at bottom, the accumulation of the familiar.
+![A diagram of two years, each drawn as 365 dots, one for every day. In the year at age 8, close to half the dots are dark, marking days still remembered. In the year at age 44, only six are dark. The childhood year feels enormous looking back and the routine year barely seems to have happened](/images/time-memory-density.svg) *Two years with the same number of days in them. We judge the length of each by what we kept.*
 
-There are other, more speculative pieces. Some researchers have proposed that the brain's raw processing rate slows with age, so that we sample fewer mental "frames" per unit of clock time and the world seems to slip by faster; the idea is intriguing but far from settled. The robust and repeatable finding is the one about memory. However the machinery works in detail, the pattern holds: we feel the length of our lives through what we retain, and with age we retain less of each passing day.
+This accounts for a few odd things at once. Ask old people for the memories of their lives and a surprising share will come from between about ten and thirty, when most things were happening for the first time. The first wage, the first funeral, the first room with your own key to it. Psychologists call it the reminiscence bump. And there is what the writer Claudia Hammond calls the holiday paradox. A week in a strange city is gone before you know it, and yet when you put your key in your own front door you feel you have been away for ages.
 
-## The Paradox of a Life on Autopilot
+Why should a brain be so careless with everything else? From its own point of view it isn't being careless. A brain is there to keep a body alive, and what it most needs to notice is whatever it did not expect. The surprise gets studied and stored. The thing that went exactly as it went yesterday needs no record, for the same reason that nobody keeps a diary of the sun coming up. So the better you know your own life, the less of it is written down, and ==a year that leaves no memories is, looking back, hardly different from no time at all.==
 
-Follow this to its conclusion and it stops being a curiosity about clocks and becomes something closer to a warning about how to live.
+There are other theories. Some researchers suspect that an ageing brain takes in fewer images each second, so that the world appears to run faster. That may turn out to be true. The part played by memory has much more behind it.
 
-If the years feel short because they were thinly recorded, and they were thinly recorded because they were lived on autopilot — predicted rather than experienced, moved through rather than noticed — then the sensation of time speeding up is really the sensation of a life passing without full attention. The vanished years did not vanish because they were dull to live. Many of them were not dull at all. They vanished because we were, in the way that matters most to memory, only half present for them. The mind that is running on prediction is, in a sense, somewhere else — and the time it spends there does not get saved.
+## Seneca's Complaint
 
-That is the genuinely uncomfortable part. The complaint that time is flying is often, underneath, a report that we have stopped paying attention to our own lives.
+Here the subject stops being a curiosity. In the middle of the first century, Seneca wrote an essay on the shortness of life and addressed it to a man named Paulinus, who was in charge of Rome's grain supply. "It is not that we have a short space of time," he told him, "but that we waste much of it."
 
-## How to Slow It Down
+[pull] When someone says the years are flying, they may be telling you about their attention.
 
-The consolation is that the same mechanism that steals the years also tells you exactly how to get them back, and it is not a trick or a hack. It follows directly from the science, and it comes in two parts.
+We usually hear that as a scolding for the idle. But Seneca's targets were the busy. He meant the men with full days, who gave an hour to everyone who asked for one and were astonished, at the end, to find that nothing was left. Their time had been spent with nobody at home to spend it.
 
-The first is novelty, deliberately sought. Because the brain encodes the new and skips the familiar, anything that breaks the pattern buys back memory and, with it, felt time. A different route home, an unfamiliar city, a skill attempted badly for the first time in decades, a conversation with someone unlike anyone you know — each forces the brain out of prediction and back into recording. This is why a single week of travel can, years later, outweigh whole seasons of the life you cannot remember. It is not that the trip contained more hours. It contained more that you kept.
+Put him beside James and the result is uncomfortable. The years that vanished did not vanish because they were empty. Many of them were crowded. They vanished because we went through them expecting each thing before it came, and so never quite looked at it. You drove home and can't remember the road. You read a child a story, and the words came out in the right order while you thought about something else.
 
-![A 1940 color photograph of children's swimming clothes — pale shirts, a straw hat, and canvas sneakers — hung on a wooden telegraph pole beside a calm lake, the children themselves out of frame, off swimming in the water](/images/endless-summer-1940.jpg) *Caption: Swimmers' clothes on a pole by a Louisiana lake, 1940 — the children out in the water, wholly absorbed, not a thought spared for the time. The complete attention childhood gives by default. Marion Post Wolcott, Farm Security Administration; Library of Congress, public domain.*
+When someone says the years are flying, they may be telling you about their attention.
 
-The second part is subtler and, in the end, more powerful, because you cannot fill a life entirely with novelty and most of it will always be ordinary. It is attention. The contemplative traditions have taught for millennia what the psychology of memory now quietly confirms: that it is possible to meet even a familiar moment as though it were new — to attend to the ordinary with the full, unhurried notice that childhood gave to everything by default. The endless summers were never really a gift of youth. They were a gift of first-ness, of a mind so new to the world that it paid complete attention because it had no choice. That quality of attention is not gone. It has only become optional, and it can be practiced.
+## Is It Cruel to Say So?
+
+It can be. A person who works two jobs, or nurses a parent through a long illness, does not live by routine out of laziness. They live that way because the rent is due and the tablets have to be given at eight. It is a bit much for a philosopher to tell them to look harder at the grocery aisle. Seneca was one of the richest men in Rome, and he could afford to recommend leisure.
+
+I think that objection is right, and it should trim what we claim. Nobody chooses all of their days. What the old argument shows is smaller, though I still find it useful. Inside whatever day you have been given, some of it can be met and some of it will be slept through, and the difference shows up later as length.
+
+There is a second objection, which is cleverer. A dull week drags while you are in it and shrinks afterwards. A rich one flies and then grows. So why prefer the rich one? It seems to come out even. But you live through an hour once, and you live with the memory of it for the rest of your life.
+
+## How Do You Get Some of It Back?
+
+The first way is to do things you haven't done. Everyone knows this part. A week's travel can weigh more in memory than the whole autumn around it. But it needn't be travel. Walk home by another road. Learn something you will be bad at. Talk for an hour with somebody whose life is nothing like yours. The mind has no groove ready for these things, so it has to look.
+
+![A 1940 color photograph of children's swimming clothes, pale shirts, a straw hat and canvas sneakers, hung on a wooden pole beside a calm lake, with the children themselves out of frame](/images/endless-summer-1940-photo.jpg) *Swimmers' clothes on a pole by a lake in Louisiana, 1940. The children are in the water and out of the picture. Photograph by Marion Post Wolcott, Farm Security Administration; Library of Congress, public domain.*
+
+The second way is harder and matters more, since no life can be new all the time. It is to look at the familiar thing as though you had been asked to describe it to somebody who will never see it. The contemplatives of most old traditions practised some version of this. So do children, without being told to. We talk about endless summers as if they belonged to youth. They belonged to a way of looking, which the young get free of charge because everything is new to them, and which the rest of us have to choose.
 
 ## The Length of a Life, From the Inside
 
-Time does not speed up. We stop noticing it pass, and mistake our own inattention for the acceleration of the clock. The years we feel we have lost are, almost exactly, the years we did not trouble to record — the ones we spent predicting instead of perceiving, arriving instead of being anywhere.
+Suppose you were offered twenty more years, on the condition that you live them exactly as you lived the last two. Most of us would say yes before the sentence was finished. But think about what would be delivered. If the last two years have left you with a handful of mornings, the twenty will leave you with a few handfuls, and you will stand at the end of them just as surprised as you are now.
 
-There is a familiar, understandable wish, as the calendar pages turn faster, for simply more time. But the deepest implication of all this research is that more time is not really the answer, and might not even help; a longer life lived on the same autopilot would only feel short in the same way, at greater length. What lengthens a life from the inside is not duration but density — how much of it you were actually awake for. The difference between a year that lasts and a year that disappears is not the year. It is you, and whether you were there for it. The clock will keep its steady, indifferent time. Whether the years feel like a country or a corridor is, more than we like to admit, up to us.
+So the wish for more time, which is about the most natural wish there is, may be aimed a little wide. ==From the inside, a life is as long as the part of it you were there for.==
+
+There is no guarantee in this. Memory is unfair, and illness can take it. Some people who paid full attention were given very few years. I don't know what to say to that, and I am wary of anyone who does. But whatever number of years you have left, the next one will have as many days in it as the one when you were nine.

@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="OmniPonder">
-  <rect width="512" height="512" rx="116" fill="#171614"/>
-  <text x="256" y="368" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Noto Serif', serif" font-size="360" fill="#fbfaf7">O</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="OmniPonder: a lit window at night">
+  <rect width="512" height="512" fill="#18213b"/>
+  <path fill="#f6c667" d="M136 80h240v352H136z"/>
+  <path fill="#18213b" d="M136 168h240v20H136zM246 188h20v244h-20z"/>
 </svg>

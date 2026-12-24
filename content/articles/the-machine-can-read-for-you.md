@@ -1,79 +1,85 @@
 ---
 title: "The Machine Can Read for You. That's the Problem"
 seoTitle: "Deep Reading vs. AI: What a Post-Literate Society Loses"
-excerpt: "On the 60th International Literacy Day, the danger isn't people who can't read. It's a machine that offers to read for them — and a mind that forgets how."
+excerpt: "An AI can do your reading and hand you the conclusion. Plato feared something similar 2,400 years ago. This time, the part you skip is the thinking itself."
 date: "2026-09-08"
+updated: "2026-12-24"
 image: "/images/reading-library-of-congress.jpg"
 imageAlt: "The Main Reading Room of the Library of Congress."
-topic: "Human Nature & Ideas"
-tags: ["Deep Reading", "International Literacy Day", "Artificial Intelligence", "Attention", "Maryanne Wolf", "Literacy", "Reading Brain", "Post-Literate Society"]
+question: "If a machine reads for you, who is doing the thinking?"
+topic: "AI & Being Human"
+tags: ["Artificial Intelligence", "Philosophy of Mind", "Plato's Phaedrus", "Augustine", "Deep Reading", "Critical Thinking", "Cognitive Debt", "Literacy"]
 faq:
   - question: "What is deep reading?"
-    answer: "Deep reading is the slow, effortful mode of reading in which a person follows an argument in sequence, holds ambiguity, draws inferences, and reflects — as opposed to merely decoding words or skimming for the gist. The cognitive neuroscientist Maryanne Wolf uses the term for the layer of processes where meaning is actually made, distinct from the basic recognition of words."
-  - question: "When is International Literacy Day?"
-    answer: "International Literacy Day falls on 8 September every year, designated by UNESCO in 1966 and first observed in 1967. The 2026 observance marks its 60th anniversary, with the global celebration hosted in Chiapas, Mexico, under the theme 'Literacy for people, the planet and prosperity.'"
-  - question: "Is reading natural to the human brain?"
-    answer: "No. Unlike spoken language, which children acquire through immersion without instruction, reading has no dedicated genetic circuit. Each brain must build one from scratch, repurposing regions evolved for vision, language, and cognition. Because reading is a cultural invention roughly 5,000 years old rather than an inherited instinct, the skill can also weaken or be lost."
+    answer: "Deep reading is slow reading in which you follow an argument step by step, draw inferences, notice contradictions and argue back. The cognitive neuroscientist Maryanne Wolf uses the term for what happens beyond recognising the words, where a reader builds up the meaning in their own mind."
   - question: "Does AI make people worse at reading and thinking?"
-    answer: "The evidence is early and should not be overstated. A 2025 study from MIT's Media Lab found that people who wrote essays with an AI assistant showed weaker neural engagement and remembered their own work less well than those who wrote unaided — an effect the researchers called 'cognitive debt.' It was a small, preliminary study, but it aligns with a broader concern that delegating the act of reading may erode the capacities reading builds."
+    answer: "The evidence is early. In a 2025 preprint from MIT's Media Lab, 54 people wrote essays with an AI model, with a search engine or with no help. Those using the AI showed the weakest brain connectivity and had trouble quoting their own essays. The study was small and concerned writing, so it is a hint and not a proof."
+  - question: "What did Plato say about writing?"
+    answer: "In the Phaedrus, Socrates tells of the Egyptian god Theuth, who offers writing to King Thamus. The king replies that it will produce forgetfulness in those who learn to use it, and will give pupils the appearance of wisdom and not true wisdom. We know the warning because Plato wrote it down."
+  - question: "Is it wrong to use AI summaries?"
+    answer: "No. A great deal of reading only exists to deliver a fact, and a summary can also open a door for someone who is tired, busy or reading in another language. The trouble starts with arguments and beliefs, because a summary gives you the conclusion without the steps you would need to judge it."
+  - question: "Is reading natural to the human brain?"
+    answer: "No. Children pick up speech from the people around them, but reading has to be taught. Writing is only about five thousand years old, so every reader's brain has to adapt regions that serve vision, language and memory. That takes years of practice."
   - question: "What is a post-literate society?"
-    answer: "A post-literate society is one in which most people can read but increasingly choose not to, relying instead on summaries, audio, video, and now AI to deliver information without sustained reading. The concern is not the loss of the ability to decode words, but the loss of the deep-reading habits — attention, sequential reasoning, reflection — that sustained reading develops."
-  - question: "Do people comprehend less when reading on screens?"
-    answer: "Many studies comparing the same text on paper and on screen have found a modest 'screen inferiority' effect — lower comprehension and recall from digital reading — that tends to grow with longer, more demanding material and under time pressure. The effect is not universal, but it is consistent enough that researchers treat it as a real pattern rather than a one-off finding."
+    answer: "It is a society in which most people can read but fewer and fewer choose to, and in which information arrives through summaries, video, audio and AI. The worry is less about losing the alphabet and more about losing the patience and judgment that long reading builds."
 ---
 
-This morning, in the highland town of San Juan Chamula in Chiapas, Mexico, UNESCO opened the sixtieth International Literacy Day. The occasion is older than the personal computer. When it was first observed in 1967, the problem it named was clear and almost entirely about access: well over a third of the world's adults could not read a sentence, and the work was to reach them — build the schools, print the primers, teach the letters.
+In Milan, in the 380s, a young teacher of rhetoric used to call on the bishop and find him reading. Anyone could walk in unannounced, so Augustine and the others walked in, sat down, and said nothing. "When he was reading," Augustine remembered years afterwards, "his eye glided over the pages, and his heart searched out the sense, but his voice and tongue were at rest." After a while the visitors got up and left. Nobody liked to interrupt.
 
-Sixty years on, the letters have largely been taught. Global adult literacy now stands around 87 percent. And a different problem has arrived, one the founders would have struggled to picture: a growing share of people who can read perfectly well and increasingly choose not to — and now, for the first time, a machine that offers to do their reading for them.
+It is one of the oldest portraits we have of a person alone with a book. The bishop was Ambrose. I keep returning to that silent room, because we are now being offered a way to skip what was going on in it.
 
-That machine is very good, and getting better. Ask it to read the report, the contract, the long essay, and it will hand back a clean summary in seconds. This looks like pure gain, and often it is. But it quietly changes what the word *literacy* is measuring. For sixty years the question was *can you read?* The question underneath this anniversary is becoming *will you* — and if a competent machine will do it for you, why would you?
+On 8 September 2026, UNESCO marked sixty years of International Literacy Day with a ceremony in Chiapas, Mexico. When the day was founded the trouble was plain. Well over a third of the world's adults could not read. That work isn't finished, and UNESCO still counts at least 739 million young people and adults without basic literacy. But most of the world has now been taught its letters, and a stranger question has come up behind the old one. Give a machine the report, the contract or the long essay, and it will hand back a tidy summary in seconds. If it will read for you, and do it well, why would you?
 
-![A two-path diagram titled Two Ways Through a Text. On the left, deep reading runs from text through sustained attention, sequence, and inference to the reader's own judgment. On the right, delegated reading runs from text through a machine to a summary and a borrowed conclusion, skipping the reasoning in between](/images/reading-two-paths.svg) *Caption: The same text, two routes. Only one of them leaves you able to check the conclusion you end up holding.*
+![A diagram of two ways through the same text. When you read it, you pass through attention, sequence and doubt to a judgment you can defend. When a machine reads it for you, every step in between is skipped and you end with a borrowed verdict you cannot check](/images/reading-two-paths.svg) *Both of these end with a conclusion. Only one of them ends with a reader who can say why.*
 
-## Reading Was Never Supposed to Happen
+## You Were Never Meant to Read
 
-The first thing to understand about reading is that you were not built for it.
+Speech comes by itself. Put a small child among people who talk and she will talk. Nobody has ever picked up reading that way. Writing is about five thousand years old, which is nothing in the life of a species, and for most of that time hardly anyone could do it. No part of the brain was made for the job.
 
-Spoken language is written into the species. Set a small child among talking people and speech arrives on its own, without lessons, on roughly the same schedule everywhere on Earth. The brain comes with scaffolding for it. Reading has no such scaffolding. There is no reading gene, no region of the cortex that evolution set aside for the printed word — because for almost all of human history there was no printed word. Writing is barely 5,000 years old, an eyeblink on the evolutionary clock, and for most of that time only a tiny elite used it.
+What happens instead, as the neuroscientist Maryanne Wolf has spent her career describing, is that every reader builds the equipment. Regions that serve sight and speech and memory are wired together over years of practice, until marks on a page turn into a voice in the head. You did this. You have probably forgotten how hard it was.
 
-So the reading brain has to be jury-rigged. As the cognitive neuroscientist Maryanne Wolf has spent a career describing, each of us who reads has forged a new circuit that was never standard equipment — wiring together regions built for vision, for spoken language, for memory and inference, into something that can turn marks on a surface into meaning in a mind. Every literate person is running a piece of custom cultural software on hardware that shipped without it.
+Two things follow. What has to be built again in every child can be lost in a generation without anyone deciding to lose it. And the most delicate part isn't recognising the words. It is what Wolf calls deep reading: drawing the inference, catching the contradiction, holding one thought still while another is brought up beside it. That part is built last, and I suspect it is the first to go.
 
-This is the fact that should give us pause today. A capacity that is inherited is hard to lose; a capacity that must be rebuilt from scratch by every single person, through years of effort, is exactly the kind of thing a civilization can let slip. And what is most fragile in that capacity is not the decoding of words — recognizing *cat* on a page — but what Wolf calls the deep-reading processes layered on top of it: inference, analogy, critical judgment, the slow assembly of another person's thought inside your own head. That is the part that takes effort. It is also the first part to go when the effort stops.
+## Hasn't Everyone Always Said This?
 
-## The Oldest Complaint
+They have, and an honest person should begin by admitting it. In Plato's *Phaedrus*, Socrates tells a story about the Egyptian god Theuth, who invents writing and brings it proudly to King Thamus. The king is not impressed. Your invention, he says, "will produce forgetfulness in the minds of those who learn to use it." And then the famous line: "You offer your pupils the appearance of wisdom, not true wisdom."
 
-There is an obvious objection, and it is worth taking seriously, because it is old and it is usually right.
+We know about this warning because Plato wrote it down. The joke is old and still good. Thamus was wrong, or at any rate what we gained was worth far more than what we lost. After him came the alarms over print, novels, newspapers, the telephone and television. We are still here, and a good many more of us can read than could under the pharaohs.
 
-Every new technology of thought has been met with exactly this alarm, and the alarm has usually been wrong. The first recorded version is about 2,400 years old. In Plato's *Phaedrus*, Socrates tells of the Egyptian god Theuth, who offers the gift of writing to King Thamus, promising it as a remedy for memory and wisdom. Thamus refuses the praise. Writing, he warns, will do the opposite: it will "implant forgetfulness," letting people trust the external marks instead of remembering for themselves, so that they acquire "the appearance of wisdom, not true wisdom." Plato, of course, wrote the warning down. We only have it because he did.
+So anyone who says that this time is different owes you a reason. Here is mine.
 
-He was wrong, or at least the fear was. Writing did not hollow out human thought; it externalized memory and, in doing so, freed the mind to build on itself across generations. Print did not make people shallow; it spread literacy from an elite to a majority. The same panic was raised, in turn, about newspapers, the telephone, television, and the internet — and each time the more extreme predictions failed to arrive. A person who has learned this history is right to be suspicious of one more voice announcing that this time, finally, the machine will make us stupid.
+## What Is Different This Time?
 
-So intellectual honesty requires the harder question. Not *is someone worried* — someone is always worried. The question is whether there is something structurally different about this shift, or whether it is just the newest verse of a very old song.
+Every earlier change moved the words to a new place. They went from clay to papyrus, from the scroll to the bound page, from paper to glass. Some of those moves cost us something. When researchers give people the same text on paper and on a screen, they often find that slightly less of it is understood on the screen, above all when the text is long and the reader is in a hurry. But the person with the screen was still reading. The eyes went along the line and the mind went after them.
 
-## What Is Actually Different Now
+A summary takes away the walk and gives you the destination. With a railway timetable that is a kindness. With an argument, the walk is the only place where you can find out whether the thing is any good. The premise you would have doubted, the step that did not follow, the paragraph where the author was hoping you had stopped looking: all of these are on the road, and none of them is in the summary. ==Take the verdict without the trial and you are left holding a conclusion you have no way to question.==
 
-There is something different, and it is precise.
+[pull] A summary takes away the walk and gives you the destination.
 
-Every earlier change was a change of *medium*. Clay tablet to papyrus scroll to bound codex to glowing screen — the container changed, but the act did not. Your eyes still crossed every line; the reading was still yours to do. Even the most-studied downgrade of the digital era stays inside that boundary. Comparing the same text on paper and on screen, researchers keep finding a modest but stubborn "screen inferiority" — slightly lower comprehension and recall from the screen, an effect that grows with longer and harder material and under time pressure. It is a real cost. But it is a cost paid by a reader who is still, however distractedly, reading.
+There is a hint of the cost from the laboratory, though it should be handled with care. In 2025 a group at MIT's Media Lab recorded the brain activity of fifty-four people while they wrote essays, some with an AI model, some with a search engine and some with nothing. Those using the model showed the weakest connections across the brain, and they had trouble quoting from the essays they had just handed in. The study was small, and it was about writing. The authors called what they saw "cognitive debt," and the phrase is a good one whatever becomes of the data.
 
-Generative AI is not a change of medium. It is a change of the act. It does not merely hold the text and wait for your eyes; it offers to perform the reading and give you the result. The summary arrives without the passage. And this matters more than it first appears, because an argument's worth lives in the passage, not the summary. Whether a claim actually holds — whether the reasoning earns its conclusion or quietly cheats somewhere in the middle — is only visible if you walk the steps. The place you would have paused, the premise you would have doubted, the leap the author hoped you wouldn't notice: all of it is in the sequence that the summary throws away. Take the verdict without the trial and you are left holding a conclusion you have no way to cross-examine.
+## What Was He Doing in There?
 
-There is an early, contested hint that the delegation costs something neurologically as well. In 2025, researchers at MIT's Media Lab had people write essays with and without an AI assistant while recording their brain activity. The group that leaned on the model showed weaker neural engagement and, tellingly, were less able afterward to recall or quote what "they" had written. The researchers called the effect *cognitive debt*. It was a small and preliminary study, and it should not be oversold. But it points at something most of us already suspect from ordinary experience: a mind that does not do the work does not keep the work.
+Go back to the bishop's room. What was Ambrose doing that his visitors were so unwilling to disturb?
 
-## Where the Thinking Actually Happens
+He was staying with something difficult. That is most of it. A hard page resists you. You read it again, and for a while you are simply a person who does not understand. Then something gives. It can't be hurried, and nobody can do it on your behalf, any more than they can sleep for you.
 
-To see what is at stake, it helps to be concrete about what deep reading trains, because it is easy to mistake it for a literary luxury.
+![The Main Reading Room of the Library of Congress in Washington, D.C., a vast domed circular hall lined with tiers of books, with readers seated at wooden desks radiating from the center beneath ornate arches and columns](/images/reading-library-of-congress.jpg) *The Main Reading Room of the Library of Congress, Washington, D.C. Photograph by Carol M. Highsmith; Library of Congress, dedicated to the public domain.*
 
-It is the discipline of staying with difficulty long enough for it to resolve — remaining inside a hard paragraph past the point of discomfort, until the sense of it clicks into place. It is the practice of holding two ideas that don't yet agree without collapsing one into the other. It is following an argument whose destination you cannot see from where you're standing, trusting that the steps will get you there. And it is the strange, valuable experience of disagreeing with a book — arguing back in the margin, catching the author in a move you don't accept.
+I would guess that he was also arguing. A good reader talks back. He objects in the margin, loses, and has to think again. It is one of the few ways we have of being changed by somebody who has been dead for centuries.
 
-![The Main Reading Room of the Library of Congress in Washington, D.C., a vast domed circular hall lined with tiers of books, with readers seated at wooden desks radiating from the center beneath ornate arches and columns](/images/reading-library-of-congress.jpg) *Caption: The Main Reading Room of the Library of Congress, Washington, D.C. Photograph by Carol M. Highsmith; Library of Congress, dedicated to the public domain.*
+Someone who can't sit with a hard page will find it hard to sit with a hard decision, because it is the same patience. That is where a private habit becomes a public matter. A people fed on good summaries won't sound ignorant. They may sound better informed than any people before them. What they will lack is a way of checking, and ==if you cannot test what you are told, you will end up believing whoever told you last.==
 
-None of those are decorative skills. They are the motor movements of judgment itself. A person who cannot sit with a difficult paragraph will struggle to sit with a difficult decision; the two require the same muscle. This is why the real risk of a post-literate society is not the one we usually name. The danger is not that people will become stupid — a population fed on fluent summaries may sound more informed than any before it. The danger is that they will become *suggestible*. A public that no longer reads deeply loses the ability to independently check the summaries it is handed, and a mind that cannot check what it is told will, in the end, believe whoever summarizes last.
+## In Fairness to the Machine
 
-## The New Literacy
+A great deal of reading deserves to be skipped. Nobody's soul was ever enlarged by the terms and conditions. A summary can also open a door for someone who reads slowly, or in a third language, or at the end of a twelve-hour shift, and it would be ugly to sneer at that.
 
-Sixty years ago, literacy was a threshold you crossed once. Could you decode the marks — yes or no. UNESCO's fight, still unfinished for the hundreds of millions who cannot read this sentence in any language, was a fight for access, and it remains a fully justified one.
+So the question is only which reading is which. A rule that seems sound to me is this. If you need the fact, let the machine fetch it. If you are going to hold the belief, do the reading. A summary can tell you what a book says. It can't tell you whether you agree, because you have not met the argument yet, and until you do there is nobody there to agree.
 
-But for the billions who *can* now read, the frontier has quietly moved from *can* to *will*. Literacy is becoming less a skill you possess than a practice you keep — the deliberate choice to read the hard thing slowly, in sequence, in your own head, precisely when a capable machine is offering, reasonably and helpfully, to spare you the trouble. That is a harder thing to teach than the alphabet, because it cannot be finished. It has to be chosen again every time.
+## Who Is Doing the Thinking?
 
-The machine can read for you. It is genuinely good at it, and there are a thousand occasions when letting it is exactly the right call. But reading was never only the intake of information. It was the place where a person did the thinking that turns information into judgment — and those, until this decade, were the same act. The quiet task of the next sixty years is to keep them from coming apart: to remember that the point of reading a difficult thing was never to have read it, but to become the kind of mind that could.
+Literacy used to be a line you crossed once. For those of us who have crossed it, it is turning into something we have to keep choosing, like staying in touch with an old friend. From now on there will always be a machine at your elbow, offering politely to save you the trouble.
+
+Sometimes you should accept. But ==nobody ought to read Plato in order to have read Plato.== You read him so that something gets built in your mind that was not there before, and the building is done by the very effort that the summary spares you.
+
+Augustine never learned why Ambrose read in silence. Perhaps he was saving his voice, which gave out easily. Perhaps he was afraid that if he read aloud, someone in the room would ask him to explain the hard parts. In the end Augustine stopped guessing. "But with what intent soever he did it," he wrote, "certainly in such a man it was good."

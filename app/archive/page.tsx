@@ -1,18 +1,21 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import JsonLd from '@/components/JsonLd'
 import { formatDate, getAllArticles, groupByTopic } from '@/lib/markdown'
 import { categoryDescription } from '@/lib/categories'
+import { essayIndexSchema } from '@/lib/structured-data'
 import { absoluteUrl, siteConfig } from '@/lib/site'
 
+const title = 'Philosophy Essays: Every Question So Far'
 const description =
-  'The complete OmniPonder index — every essay, organized into three editorial pillars.'
+  'Every OmniPonder essay, listed by the question it answers. Life and death, the self and free will, right and wrong, AI and being human.'
 
 export const metadata: Metadata = {
-  title: 'Archive',
+  title,
   description,
   alternates: { canonical: absoluteUrl('/archive') },
   openGraph: {
-    title: `Archive | ${siteConfig.name}`,
+    title: `${title} | ${siteConfig.name}`,
     description,
     url: absoluteUrl('/archive'),
     siteName: siteConfig.name,
@@ -21,108 +24,72 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `Archive | ${siteConfig.name}`,
+    title: `${title} | ${siteConfig.name}`,
     description,
   },
 }
 
-export default async function ArchivePage() {
-  const articles = await getAllArticles()
-  const groups = groupByTopic(articles)
+export default async function EssaysPage() {
+  const essays = await getAllArticles()
+  const groups = groupByTopic(essays)
 
   return (
-    <div className="mx-auto max-w-6xl px-6 py-16 sm:px-10 sm:py-20">
-      <header className="max-w-2xl">
-        <p className="text-ink-faint text-[0.625rem] tracking-[0.2em] uppercase">The Library</p>
-        <h1 className="text-ink mt-7 font-serif text-5xl leading-[1.04] font-medium tracking-[-0.025em] text-balance sm:text-7xl">
-          Archive
-        </h1>
-        <p className="text-ink-muted mt-7 font-serif text-xl leading-[1.6] text-pretty">
-          Every essay published to date, organized into three editorial pillars.{' '}
-          {articles.length} {articles.length === 1 ? 'essay' : 'essays'} across {groups.length}{' '}
-          {groups.length === 1 ? 'pillar' : 'pillars'}.
-        </p>
+    <>
+      <JsonLd data={essayIndexSchema(essays, description)} />
+
+      <header className="on-night bg-night text-moon">
+        <div className="mx-auto max-w-6xl px-6 pt-12 pb-16 sm:px-10 sm:pt-20 sm:pb-24">
+          <h1 className="max-w-3xl font-serif font-medium tracking-[-0.03em] text-[2.75rem] leading-[1.03] text-balance sm:text-[4.25rem]">
+            Every question so far
+          </h1>
+          <p className="text-moon-muted mt-6 max-w-xl font-serif text-xl leading-[1.55] text-pretty">
+            Each essay takes one question and works toward an answer. Start with whichever one you
+            have already asked yourself.
+          </p>
+        </div>
       </header>
 
-      {groups.length > 0 && (
-        <nav
-          aria-label="Jump to subject"
-          className="border-rule mt-14 flex flex-wrap gap-x-8 gap-y-3 border-y py-5"
-        >
-          {groups.map((group) => (
-            <a
-              key={group.slug}
-              href={`#${group.slug}`}
-              className="group text-ink-muted hover:text-ink inline-flex items-baseline gap-2 text-[0.6875rem] tracking-[0.18em] uppercase transition-colors"
-            >
-              <span className="border-b border-transparent group-hover:border-ink">
+      <div className="mx-auto max-w-6xl px-6 sm:px-10">
+        {groups.map((group) => (
+          <section
+            key={group.slug}
+            id={group.slug}
+            aria-labelledby={`${group.slug}-heading`}
+            className="border-rule grid scroll-mt-8 gap-x-16 gap-y-8 border-b py-14 last:border-b-0 sm:py-20 lg:grid-cols-[17rem_minmax(0,1fr)]"
+          >
+            <div>
+              <h2
+                id={`${group.slug}-heading`}
+                className="text-ink font-serif text-2xl font-medium tracking-[-0.02em]"
+              >
                 {group.topic}
-              </span>
-              <span className="text-ink-faint text-[0.625rem] tabular-nums">
-                {group.articles.length}
-              </span>
-            </a>
-          ))}
-        </nav>
-      )}
+              </h2>
+              <p className="text-ink-muted mt-2 max-w-md font-serif text-lg leading-[1.5] text-pretty">
+                {categoryDescription(group.topic)}
+              </p>
+            </div>
 
-      {groups.length === 0 ? (
-        <p className="mt-16 text-ink-muted">
-          Nothing published yet. Add a Markdown file to{' '}
-          <code className="rounded bg-paper-deep px-1.5 py-0.5 text-sm">content/articles</code>.
-        </p>
-      ) : (
-        <div className="divide-rule divide-y">
-          {groups.map((group) => (
-            <section
-              key={group.slug}
-              id={group.slug}
-              aria-labelledby={`${group.slug}-heading`}
-              className="grid scroll-mt-28 gap-8 py-16 lg:grid-cols-[15rem_1fr] lg:gap-16"
-            >
-              {/* Discipline rail — sticks alongside its entries on desktop. */}
-              <div className="lg:sticky lg:top-28 lg:self-start">
-                <h2
-                  id={`${group.slug}-heading`}
-                  className="text-ink font-serif text-3xl font-medium tracking-[-0.02em]"
-                >
-                  {group.topic}
-                </h2>
-                {categoryDescription(group.topic) && (
-                  <p className="text-ink-muted mt-3 text-sm leading-snug text-pretty">
-                    {categoryDescription(group.topic)}
-                  </p>
-                )}
-                <p className="text-ink-faint mt-3 text-[0.625rem] tracking-[0.18em] uppercase">
-                  {group.articles.length} {group.articles.length === 1 ? 'essay' : 'essays'}
-                </p>
-              </div>
-
-              <ul className="grid gap-x-12 gap-y-12 sm:grid-cols-2">
-                {group.articles.map((article) => (
-                  <li key={article.slug}>
-                    <Link href={`/article/${article.slug}`} className="group block">
-                      <div className="text-ink-faint flex items-baseline gap-2 text-[0.625rem] tracking-[0.18em] uppercase">
-                        <time dateTime={article.date}>{formatDate(article.date)}</time>
-                        <span aria-hidden="true">&middot;</span>
-                        <span className="tabular-nums">{article.readingTime} min</span>
-                      </div>
-
-                      <h3 className="text-ink mt-3.5 font-serif text-2xl leading-[1.2] font-medium tracking-[-0.015em] text-balance transition-opacity group-hover:opacity-60">
-                        {article.title}
-                      </h3>
-
-                      <p className="text-ink-muted mt-3 font-serif leading-relaxed text-pretty">
-                        {article.excerpt}
-                      </p>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          ))}
-        </div>
-      )}
-    </div>
+            <ul className="grid gap-12">
+              {group.articles.map((essay) => (
+                <li key={essay.slug}>
+                  <Link href={`/article/${essay.slug}`} className="group block">
+                    <h3 className="text-ink decoration-rust max-w-2xl font-serif font-medium tracking-[-0.03em] text-[2rem] leading-[1.12] text-balance decoration-2 underline-offset-[0.14em] group-hover:underline sm:text-[2.6rem]">
+                      {essay.question}
+                    </h3>
+                    <p className="text-ink-soft mt-4 max-w-2xl font-serif text-lg leading-[1.55] text-pretty">
+                      {essay.excerpt}
+                    </p>
+                    <p className="text-ink-muted mt-3 text-[0.9375rem]">
+                      <time dateTime={essay.date}>{formatDate(essay.date)}</time>,{' '}
+                      <span className="whitespace-nowrap">{essay.readingTime}-minute read</span>
+                    </p>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </>
   )
 }

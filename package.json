@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:essays": "node scripts/check-essays.mjs"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.20",
@@ -18,7 +19,9 @@
     "react-dom": "19.2.8",
     "remark": "^15.0.1",
     "remark-gfm": "^4.0.1",
-    "remark-html": "^16.0.1"
+    "remark-html": "^16.0.1",
+    "remark-smartypants": "^3.1.0",
+    "sharp": "^0.35.3"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

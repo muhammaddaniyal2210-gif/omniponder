@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { Check, Link2, Share2, TriangleAlert } from 'lucide-react'
+import { Check, Link2, TriangleAlert } from 'lucide-react'
 import { FacebookIcon, LinkedInIcon, XIcon } from '@/components/BrandIcons'
 
 type ShareButtonsProps = {
@@ -11,7 +11,7 @@ type ShareButtonsProps = {
 }
 
 const buttonClass =
-  'inline-flex h-11 w-11 items-center justify-center border border-rule text-ink-muted transition-colors hover:border-ink hover:bg-ink hover:text-paper focus-visible:outline-1 focus-visible:outline-offset-2 focus-visible:outline-ink'
+  'inline-flex h-11 w-11 items-center justify-center border border-rule text-ink-muted transition-colors hover:border-ink hover:bg-ink hover:text-paper'
 
 export default function ShareButtons({ url, title }: ShareButtonsProps) {
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'error'>('idle')
@@ -63,10 +63,9 @@ export default function ShareButtons({ url, title }: ShareButtonsProps) {
 
   return (
     <div className="flex flex-wrap items-center justify-between gap-5">
-      <span className="text-ink-faint inline-flex items-center gap-2 text-[0.625rem] tracking-[0.2em] uppercase">
-        <Share2 className="h-4 w-4" aria-hidden="true" />
-        Share this piece
-      </span>
+      <p className="text-ink font-serif text-xl">
+        Know someone who asks this too? Send it to them.
+      </p>
 
       <ul className="flex items-center gap-2">
         {targets.map(({ name, href, Icon }) => (

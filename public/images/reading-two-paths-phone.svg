@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 1544" width="700" height="1544" role="img" aria-label="Two ways through a text. Reading it yourself runs through attention, sequence and doubt to your own judgment. Letting a machine read it skips those steps and ends in a borrowed verdict.">
+<text x="0" y="44" font-family="Georgia,'Times New Roman',serif" font-size="48" fill="#231a12" text-anchor="start" font-weight="700">Two ways through</text>
+<text x="0" y="100" font-family="Georgia,'Times New Roman',serif" font-size="48" fill="#231a12" text-anchor="start" font-weight="700">the same text</text>
+<text x="0" y="180" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#231a12" text-anchor="start" font-weight="400">You read it</text>
+<rect x="1" y="211" width="698" height="124" fill="none" stroke="#231a12" stroke-width="2"/>
+<text x="22" y="266.52" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#231a12" text-anchor="start" font-weight="400">Attention</text>
+<text x="22" y="309.72" font-family="Georgia,'Times New Roman',serif" font-size="29" fill="#624f3a" text-anchor="start" font-weight="400">You stay with it</text>
+<path d="M350 342L350 378M341 364L350 378L359 364" fill="none" stroke="#231a12" stroke-width="3"/>
+<rect x="1" y="385" width="698" height="124" fill="none" stroke="#231a12" stroke-width="2"/>
+<text x="22" y="440.52" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#231a12" text-anchor="start" font-weight="400">Sequence</text>
+<text x="22" y="483.72" font-family="Georgia,'Times New Roman',serif" font-size="29" fill="#624f3a" text-anchor="start" font-weight="400">You follow each step</text>
+<path d="M350 516L350 552M341 538L350 552L359 538" fill="none" stroke="#231a12" stroke-width="3"/>
+<rect x="1" y="559" width="698" height="124" fill="none" stroke="#231a12" stroke-width="2"/>
+<text x="22" y="614.52" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#231a12" text-anchor="start" font-weight="400">Doubt</text>
+<text x="22" y="657.72" font-family="Georgia,'Times New Roman',serif" font-size="29" fill="#624f3a" text-anchor="start" font-weight="400">You argue back</text>
+<path d="M350 690L350 726M341 712L350 726L359 712" fill="none" stroke="#231a12" stroke-width="3"/>
+<rect x="1" y="733" width="698" height="124" fill="#231a12" stroke="#231a12" stroke-width="2"/>
+<text x="22" y="788.52" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#eee0c7" text-anchor="start" font-weight="400">Your judgment</text>
+<text x="22" y="831.72" font-family="Georgia,'Times New Roman',serif" font-size="29" fill="#cdb68f" text-anchor="start" font-weight="400">You can defend it</text>
+<text x="0" y="942" font-family="Georgia,'Times New Roman',serif" font-size="34" fill="#8f3d1f" text-anchor="start" font-weight="400">A machine reads it for you</text>
+<rect x="1" y="973" width="698" height="124" fill="none" stroke="#8f3d1f" stroke-width="2"/>
+<text x="22" y="1028.52" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#231a12" text-anchor="start" font-weight="400">A summary</text>
+<text x="22" y="1071.72" font-family="Georgia,'Times New Roman',serif" font-size="29" fill="#624f3a" text-anchor="start" font-weight="400">It takes seconds</text>
+<path d="M350 1104L350 1140M341 1126L350 1140L359 1126" fill="none" stroke="#8f3d1f" stroke-width="3"/>
+<rect x="1" y="1147" width="698" height="218" fill="#e4d2b1" stroke="#8f3d1f" stroke-width="2" stroke-dasharray="9 8"/>
+<text x="22" y="1249.52" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#8f3d1f" text-anchor="start" font-weight="400">Every step in between is skipped</text>
+<text x="22" y="1292.72" font-family="Georgia,'Times New Roman',serif" font-size="29" fill="#8f3d1f" text-anchor="start" font-weight="400">You never see the weak point</text>
+<path d="M350 1372L350 1408M341 1394L350 1408L359 1394" fill="none" stroke="#8f3d1f" stroke-width="3"/>
+<rect x="1" y="1415" width="698" height="124" fill="none" stroke="#8f3d1f" stroke-width="2"/>
+<text x="22" y="1470.52" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#231a12" text-anchor="start" font-weight="400">A borrowed verdict</text>
+<text x="22" y="1513.72" font-family="Georgia,'Times New Roman',serif" font-size="29" fill="#624f3a" text-anchor="start" font-weight="400">You cannot check it</text>
+</svg>
