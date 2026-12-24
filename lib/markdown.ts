@@ -252,7 +252,9 @@ async function prepareImages(html: string, slug: string) {
     }
 
     const { width, height } = dimensions
-    const shape = height > width ? ' data-portrait' : ''
+    // The stylesheet uses the shape to keep every picture within one screen.
+    const shape =
+      height > width ? ' data-portrait' : ` style="--shape:${(width / height).toFixed(3)}"`
     const size = `width="${width}" height="${height}" loading="lazy" decoding="async"${shape}`
 
     if (/\.svg$/i.test(src)) {

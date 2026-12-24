@@ -4,7 +4,7 @@ seoTitle: "Why Does Time Go Faster as You Get Older?"
 excerpt: "A childhood summer seemed to last forever, and now whole years slip by. The reason lies in how memory works, and it points to a way of getting some time back."
 date: "2026-09-14"
 updated: "2026-12-24"
-image: "/images/endless-summer-1940-photo.jpg"
+image: "/images/swimmers-clothes-lake-providence-1940.jpg"
 imageAlt: "Swimmers' clothes on a pole by a lake, 1940."
 question: "Why does time go faster as you get older?"
 topic: "Philosophy of Life"
@@ -40,7 +40,7 @@ Or it seemed to. The earth still takes the same trip around the sun. An hour in 
 
 Around the year 400, a bishop in North Africa sat down to think about time and got into difficulty almost at once. "What then is time?" Augustine wrote. "If no one asks me, I know: if I wish to explain it to one that asketh, I know not."
 
-His trouble is easy to state. The past has gone, so it isn't anywhere. The future hasn't come, so it isn't anywhere either. The present is real enough, but it has no width, and the moment you try to hold it, it has joined the past. So when we say that a summer was long, what was it that was long? We seem to be measuring a thing that no longer exists.
+His trouble is easy to state. The past has gone, so it isn't anywhere. The future hasn't come, so it isn't anywhere either. The present is real enough, but it has no width, and the moment you try to hold it, it has joined the past. So when we say that a summer was long, what was it that was long? We seem to be measuring [a thing that no longer exists](/article/does-the-past-still-exist).
 
 Augustine's way out is still one of the strangest and best ideas anyone has had on the subject. We do our measuring in the mind. A long past, he said, is "a long memory of the past."
 
@@ -92,7 +92,7 @@ There is a second objection, which is cleverer. A dull week drags while you are 
 
 The first way is to do things you haven't done. Everyone knows this part. A week's travel can weigh more in memory than the whole autumn around it. But it needn't be travel. Walk home by another road. Learn something you will be bad at. Talk for an hour with somebody whose life is nothing like yours. The mind has no groove ready for these things, so it has to look.
 
-![A 1940 color photograph of children's swimming clothes, pale shirts, a straw hat and canvas sneakers, hung on a wooden pole beside a calm lake, with the children themselves out of frame](/images/endless-summer-1940-photo.jpg) *Swimmers' clothes on a pole by a lake in Louisiana, 1940. The children are in the water and out of the picture. Photograph by Marion Post Wolcott, Farm Security Administration; Library of Congress, public domain.*
+![A 1940 color photograph of children's swimming clothes, pale shirts, a straw hat and canvas sneakers, hung on a wooden pole beside a calm lake, with the children themselves out of frame](/images/swimmers-clothes-lake-providence-1940.jpg) *Swimmers' clothes on a pole by a lake in Louisiana, 1940. The children are in the water and out of the picture. Photograph by Marion Post Wolcott, Farm Security Administration; Library of Congress, public domain.*
 
 The second way is harder and matters more, since no life can be new all the time. It is to look at the familiar thing as though you had been asked to describe it to somebody who will never see it. The contemplatives of most old traditions practised some version of this. So do children, without being told to. We talk about endless summers as if they belonged to youth. They belonged to a way of looking, which the young get free of charge because everything is new to them, and which the rest of us have to choose.
 

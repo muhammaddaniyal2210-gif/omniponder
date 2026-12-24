@@ -90,7 +90,36 @@ function EmptyRoom() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Cat]
+/** Supper on the table, and someone calling a child in to it. */
+function Supper() {
+  return (
+    <>
+      <path className={PERSON} d="M43.500 0h1v23h-1z" />
+      <path className="fill-moon" d="M36.500 30q1-7.500 7.500-7.500t7.500 7.500z" />
+      <circle className={PERSON} cx="19.500" cy="35.500" r="5.700" />
+      <circle className={PERSON} cx="13.800" cy="33.200" r="2.700" />
+      <path className={PERSON} d="M16 39h5.500v6H16z" />
+      <path
+        className={PERSON}
+        d="M7.500 80q1.500-9 3-15-1.500-6-1-12 .6-8.500 8-9.500h4q5.500 1 6 8 .4 7-1.500 13 3 7 3.500 15.500z"
+      />
+      <path className={PERSON} d="m21.500 45 8 3.600-3.800-8.200 2.300-1.300 5.700 12.500-1.900 1.900L22.500 51.500z" />
+      <circle className={PERSON} cx="26.200" cy="39.200" r="1.900" />
+      <path className={PERSON} d="M31.500 63H60v2.600H31.500zM35 65.600h2.400V80H35z" />
+      <path
+        className="fill-moon"
+        d="M36 59.500h9q-.6 3.500-3 3.500h-3q-2.400 0-3-3.500zM48.500 59.500h9q-.6 3.500-3 3.500h-3q-2.400 0-3-3.500z"
+      />
+      <path
+        className="fill-moon"
+        d="M40 57.500q-1.800-2.300 0-4.600t0-4.600h1.200q1.800 2.300 0 4.600t0 4.600zM52.500 57.500q-1.800-2.300 0-4.600t0-4.600h1.200q1.800 2.300 0 4.600t0 4.600z"
+        opacity=".75"
+      />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]

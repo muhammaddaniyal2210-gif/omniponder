@@ -835,6 +835,11 @@ time,
   max-width: 28rem;
 }
 
+/* A nearly square one is held to the height of the others, and of the screen. */
+.prose-omniponder :where(p img:not([data-portrait])) {
+  max-width: min(100%, calc(var(--shape, 2) * min(43.75rem, 88svh)));
+}
+
 .prose-omniponder :where(p:has(img)) {
   margin-block: 2.8em;
 }
