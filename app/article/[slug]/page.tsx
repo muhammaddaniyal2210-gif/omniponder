@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import FallingLeaves from '@/components/FallingLeaves'
+import LightsComeOn from '@/components/LightsComeOn'
 import ReadingCandle from '@/components/ReadingCandle'
 import ReadingProgress from '@/components/ReadingProgress'
 import JsonLd from '@/components/JsonLd'
@@ -88,6 +90,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
         )}
       />
       <ReadingProgress targetId={ARTICLE_BODY_ID} />
+      <LightsComeOn />
 
       <article>
         {/* Clipped, or the candle's glow would widen the page on a phone. */}
@@ -162,6 +165,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
           >
             <div className="candle-light absolute -top-44 right-[-8.6rem] h-88 w-[28rem] sm:right-[-8.25rem] lg:right-[13.625rem]" />
           </div>
+          <FallingLeaves besideId={ARTICLE_BODY_ID} />
           <div>
             <div
               id={ARTICLE_BODY_ID}

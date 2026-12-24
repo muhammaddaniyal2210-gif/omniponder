@@ -446,6 +446,187 @@ body {
   }
 }
 
+/* ── Leaves beside the essay ─────────────────────────────────────────────
+   Wide screens only. Each leaf falls evenly, swings like a cradle on the way and
+   slowly turns over. `--wind` runs from -1 to 1 while the page is moving. */
+.leaf {
+  position: absolute;
+  top: var(--rest);
+  --front: var(--color-rust);
+  --back: color-mix(in oklab, var(--color-rust), var(--color-paper) 52%);
+}
+
+.leaf[data-colour="gold"] {
+  --front: var(--color-lamp-low);
+  --back: color-mix(in oklab, var(--color-lamp-low), var(--color-paper) 55%);
+}
+
+.leaf[data-colour="brown"] {
+  --front: var(--color-ink-muted);
+  --back: var(--color-rule-strong);
+}
+
+.leaf-in-wind {
+  --wind-near: calc(var(--wind, 0) * var(--near));
+  transform: translate(calc(var(--wind-near) * 2.2rem), calc(var(--wind-near) * -5rem))
+    rotate(calc(var(--wind-near) * 24deg));
+}
+
+.leaf-turns {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: rotate(var(--angle));
+}
+
+.leaf-side {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  backface-visibility: hidden;
+  fill: var(--front);
+}
+
+.leaf-back {
+  position: absolute;
+  inset: 0;
+  fill: var(--back);
+  transform: rotateY(180deg);
+}
+
+.leaf-stalk,
+.leaf-veins {
+  fill: none;
+  stroke-linecap: round;
+  stroke-width: 1.8;
+  stroke: var(--front);
+}
+
+.leaf-back .leaf-stalk {
+  stroke: var(--back);
+}
+
+.leaf-veins {
+  stroke-width: 1;
+  stroke: var(--color-paper);
+  opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes leaf-falls {
+    to {
+      transform: translateY(calc(100svh + 10rem));
+    }
+  }
+
+  /* Highest and most tilted at each end of the swing, lowest and level between. */
+  @keyframes leaf-swings {
+    from {
+      transform: perspective(12rem) translate(calc(var(--reach) * -1), -0.7rem) rotate(34deg);
+      animation-timing-function: cubic-bezier(0.12, 0, 0.39, 0);
+    }
+    50% {
+      transform: perspective(12rem) translate(0, 0.5rem) rotate(0deg);
+      animation-timing-function: cubic-bezier(0.61, 1, 0.88, 1);
+    }
+    to {
+      transform: perspective(12rem) translate(var(--reach), -0.7rem) rotate(-34deg);
+    }
+  }
+
+  /* Mostly face on, tilting a little; it passes edge on quickly. */
+  @keyframes leaf-turns {
+    from {
+      transform: rotate(var(--angle)) rotate3d(0.35, 1, 0, -28deg);
+    }
+    38% {
+      transform: rotate(calc(var(--angle) + 14deg)) rotate3d(0.35, 1, 0, 34deg);
+    }
+    50% {
+      transform: rotate(calc(var(--angle) + 24deg)) rotate3d(0.35, 1, 0, 152deg);
+    }
+    88% {
+      transform: rotate(calc(var(--angle) + 10deg)) rotate3d(0.35, 1, 0, 214deg);
+    }
+    to {
+      transform: rotate(var(--angle)) rotate3d(0.35, 1, 0, 332deg);
+    }
+  }
+
+  .leaf {
+    top: -5rem;
+    animation: leaf-falls var(--fall) linear var(--fallen) infinite;
+  }
+
+  .leaf-swings {
+    transform-style: preserve-3d;
+    animation: leaf-swings var(--swing) linear var(--fallen) infinite alternate;
+  }
+
+  .leaf-turns {
+    animation: leaf-turns var(--turn) ease-in-out var(--fallen) infinite;
+  }
+}
+
+/* ── Rooms and doors ─────────────────────────────────────────────────────
+   A picture is a dark room until the reader comes to it, then its light flickers
+   once and comes up slowly. The button and the large line rise from below, and
+   the button's small window lights when it has arrived. Diagrams stay as drawn. */
+@media (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  :is(.artwork, .plate):not([data-woken], [src$=".svg"]) {
+    filter: brightness(0.3) saturate(0.45);
+  }
+
+  @keyframes room-lights {
+    0% {
+      filter: brightness(0.3) saturate(0.45);
+    }
+    9% {
+      filter: brightness(0.62) saturate(0.75);
+    }
+    17% {
+      filter: brightness(0.36) saturate(0.5);
+    }
+    100% {
+      filter: brightness(1) saturate(1);
+    }
+  }
+
+  @keyframes rises {
+    from {
+      opacity: 0;
+      transform: translateY(3rem);
+    }
+  }
+
+  @keyframes window-catches {
+    0%,
+    22% {
+      background-color: var(--color-night-pane);
+    }
+    12%,
+    36% {
+      background-color: var(--color-lamp-low);
+    }
+  }
+
+  :is(.artwork, .plate)[data-woken]:not([src$=".svg"]) {
+    animation: room-lights 2800ms cubic-bezier(0.4, 0, 0.3, 1) backwards;
+  }
+
+  [data-below] {
+    opacity: 0;
+    transform: translateY(3rem);
+  }
+
+  :is(.lit-link, .pull-out)[data-woken] {
+    animation: rises 1300ms cubic-bezier(0.16, 1, 0.3, 1) 150ms backwards;
+  }
+
+  .lit-link[data-woken] .lit-link-window {
+    animation: window-catches 1400ms ease-out 1000ms backwards;
+  }
+}
+
 ::selection {
   background-color: var(--color-lamp);
   color: var(--color-ink);

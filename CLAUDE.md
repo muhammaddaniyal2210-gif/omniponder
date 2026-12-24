@@ -88,7 +88,13 @@ away from the words, because the owner disliked it in the middle. On an essay a
 candle (`components/ReadingCandle.tsx`) stands on the edge of the page, out until
 the reader first scrolls to it. The LinkedIn and Substack icons light when the
 reader reaches the foot of a page. One star falls, once, a few seconds after the
-homepage opens. A few stars waver, slowly and faintly, and nothing else may loop.
+homepage opens. A few stars waver, slowly and faintly.
+On wide screens a few leaves fall beside every essay without end
+(`components/FallingLeaves.tsx`): the owner found that space empty, and chose leaves
+over a tall candle. They keep out of the text column and fade before a picture or a
+pull-out. Nothing else may loop. `components/LightsComeOn.tsx` lights each picture
+slowly when the reader comes to it and raises the button and the pull-out from below,
+once each; the reading text itself never moves.
 Draw things lit and let the animation hold them back, so `prefers-reduced-motion`
 simply shows them lit.
 

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import JsonLd from '@/components/JsonLd'
+import LightsComeOn from '@/components/LightsComeOn'
 import LitLink from '@/components/LitLink'
 import SocialLinks from '@/components/SocialLinks'
 import { CATEGORIES } from '@/lib/categories'
@@ -34,6 +35,7 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <>
+      <LightsComeOn />
       <JsonLd data={aboutSchema(description)} />
 
       <header className="on-night bg-night text-moon">
@@ -94,7 +96,7 @@ export default function AboutPage() {
             width={560}
             height={560}
             sizes="(min-width: 640px) 14rem, 9rem"
-            className="h-36 w-36 object-cover sm:h-56 sm:w-56"
+            className="plate h-36 w-36 object-cover sm:h-56 sm:w-56"
           />
           <div className="max-w-xl">
             <h2

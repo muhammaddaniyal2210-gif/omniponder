@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
+import LightsComeOn from '@/components/LightsComeOn'
 import LitLink from '@/components/LitLink'
 import NightHero from '@/components/NightHero'
 import {
@@ -77,6 +78,7 @@ export default async function HomePage() {
 
   return (
     <>
+      <LightsComeOn />
       <NightHero
         essays={essays.map(({ slug, question }) => ({
           slug,
