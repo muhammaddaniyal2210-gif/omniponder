@@ -1,7 +1,7 @@
 import Link from 'next/link'
 
 const navItems = [
-  { label: 'Night questions', href: '/archive', fit: '' },
+  { label: 'Night Thoughts', href: '/archive', fit: '' },
   { label: 'About', href: '/about', fit: 'max-[22rem]:hidden' },
   { label: 'Comment', href: '#contact', fit: 'max-[28rem]:hidden' },
 ]

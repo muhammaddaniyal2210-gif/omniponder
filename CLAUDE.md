@@ -68,8 +68,10 @@ wide tracking, no labels stacked above headings.
 
 **Links that invite.** The way into an essay is `components/LitLink.tsx`: a piece
 of night wall with one window lit, saying "Come in, the light is on". The list of
-essays is called "Night questions" in the menu and footer. The owner found "Read
-the essay", "Essays" and "More questions" too casual, so do not bring them back.
+essays is called "Night Thoughts" in the menu and footer: a name, so it keeps both
+capitals. The owner chose it himself, after turning down "Essays", "Night questions"
+and a dozen others. He also found "Read the essay" and "More questions" too casual.
+Suggest new wording for menus, buttons and headings, and wait for his yes.
 
 **Layout.** Everything hangs from one left edge, the same as the masthead. The
 text column is `42rem`; diagrams and pull-outs may use the space to its right.
