@@ -11,6 +11,8 @@ tags: ["Never Being Born", "Non-Existence", "Meaning of Life", "Lucretius", "Boo
 faq:
   - question: "What would happen if you were never born?"
     answer: "Most of the world would go on as it does. The weather, the street and the people you know would be there, and nobody would feel a gap, because there would be no one to miss. What would be gone is your own view of it all: every room, face and evening as you saw them. Nobody else has a copy of that."
+  - question: "Did we have a choice to be born?"
+    answer: "No. To choose, there would already have to be somebody there doing the choosing, and before you were born there was nobody. That is also why nobody could have been robbed if you had never come. The question only opens once you are here to ask it."
   - question: "Is it possible to imagine not existing?"
     answer: "Not quite. We can know that the world was here before us, but when we try to picture it without us we go on watching it from somewhere. Freud noticed the same thing about death. When we try to imagine our own, he wrote, 'we find that we survive ourselves as spectators.'"
   - question: "What did Lucretius say about the time before we were born?"
@@ -19,6 +21,22 @@ faq:
     answer: "Many philosophers think not. Derek Parfit argued that if your parents had conceived a child a month or more earlier or later, that child would have been somebody else, because you grew from one particular egg and one particular sperm. Others think that who we are is less strictly tied to that moment."
   - question: "Is it better never to have been born?"
     answer: "It is a very old thought. The chorus says so in Sophocles' Oedipus at Colonus, and the philosopher David Benatar has defended a version of it in our own time. The trouble with weighing a life against never having lived is that there is nobody on the other side of the scales. If the thought is with you as a wish, please talk to someone. The site findahelpline.com lists helplines country by country."
+sources:
+  - text: "Lucretius, On the Nature of Things, Book III, translated by William Ellery Leonard"
+    url: "https://www.gutenberg.org/ebooks/785"
+  - text: "Sigmund Freud, Reflections on War and Death, translated by A. A. Brill and Alfred B. Kuttner"
+    url: "https://www.gutenberg.org/ebooks/35875"
+  - text: "Virginia Woolf, To the Lighthouse (1927)"
+    url: "https://gutenberg.net.au/ebooks01/0100101h.html"
+  - text: "'The Nonidentity Problem,' Stanford Encyclopedia of Philosophy, on Derek Parfit's argument"
+    url: "https://plato.stanford.edu/entries/nonidentity-problem/"
+  - text: "The Book of Job, chapters 3, 38 and 39, King James Version"
+    url: "https://www.biblegateway.com/passage/?search=Job%203%2C%2038-39&version=KJV"
+  - text: "Aristotle, Nicomachean Ethics, Book VI, translated by W. D. Ross, quoting Agathon"
+    url: "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html"
+  - text: "Vladimir Nabokov, Speak, Memory, chapter 1"
+  - text: "Vladimir Jankélévitch, L'Irréversible et la nostalgie (1974). The plaque is at 1 Quai aux Fleurs, Paris"
+    url: "https://www.hmdb.org/m.asp?m=258808"
 ---
 
 Think of the tree you know best. It may stand behind the house where you grew up, or at the end of the road. It is evening and the wind has got into it. The leaves turn over and show their pale sides, and for a few seconds the whole tree looks like something breathing.
@@ -77,7 +95,7 @@ So the exercise fails, and it is worth seeing how. The leaves would move without
 
 ## But Who Would Lose It?
 
-The objection comes at once, and it is a strong one. Lost to whom? If you had never been born, nobody would have been robbed of that evening, least of all you. There is no waiting room where the unborn sit with their coats on, listening for their names. The philosopher Derek Parfit pointed out how narrow the door was. If your parents had conceived a child even a month or two earlier or later, he argued, it would have been somebody else. That other child is not grieving because you came instead. It would be silly to feel sorry for them, and so it must be just as silly to feel sorry for you, in the world where you are the one who didn't come.
+The objection comes at once, and it is a strong one. Lost to whom? If you had never been born, nobody would have been robbed of that evening, least of all you. There is no waiting room where the unborn sit with their coats on, listening for their names. The philosopher Derek Parfit pointed out how narrow the door was. If your parents had conceived a child even a month or two earlier or later, he argued, [it would have been somebody else](/article/no-gene-for-who-you-are). That other child is not grieving because you came instead. It would be silly to feel sorry for them, and so it must be just as silly to feel sorry for you, in the world where you are the one who didn't come.
 
 I think this is right, as far as it goes. No one is worse off. Now try it the other way round. Think of the person you love most, and take *them* out. In that world you are not grieving. You don't know. You are in the kitchen, laughing at somebody's story, and the table is laid for the right number. "No one is worse off" is true of everyone in that room. And if you could get in there for one minute you would want to take them all by the shoulders, yourself first.
 
@@ -99,7 +117,7 @@ If the wish never to have been born is more than a question for you tonight, ple
 
 Go back now to Lucretius and his mirror, because I think there is a crack in it. The dark before us and the dark after us are the same, he says, and for whoever is in them perhaps they are. But compare the two worlds. The first has no empty chair in it, and the second will. In the first you had not been, and in the second you will have been, and nothing we know of can turn the one back into the other.
 
-Aristotle took a line on this from the poet Agathon, whose plays are lost. "For this alone is lacking even to God, / To make undone things that have once been done." You can be forgotten, and nearly everyone is. The house will go, and the tree. It will still be the case that one evening the wind got up and you were there to see it.
+Aristotle took a line on this from the poet Agathon, whose plays are lost. "For this alone is lacking even to God, / To make undone things that have once been done." You can be forgotten, and nearly everyone is. The house will go, and the tree. It will still be the case that one evening the wind got up and [you were there to see it](/article/why-the-years-keep-getting-shorter).
 
 The French philosopher Vladimir Jankélévitch had reason to think hard about this. He lost his university post under the wartime laws against Jews and lived through the Occupation under false names, among people whose whole work was to make other people not exist. He wrote afterwards that someone who has been can never again not have been, and that the bare fact of having lived is what we carry with us into eternity. The sentence is on the wall of the building in Paris where he lived, across from the gardens of Notre-Dame.
 

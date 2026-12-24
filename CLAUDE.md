@@ -82,7 +82,7 @@ Markdown in `content/articles/`. The newest date leads the homepage.
 
 ```yaml
 title:    "Headline"
-question: "The question it answers, in the reader's words?"  # how it is listed
+question: "The question it answers, as people type it?"  # listed, and printed under the title
 seoTitle: "Optional search title, under 60 characters"
 excerpt:  "Meta description and standfirst. 150–158 characters, a full sentence."
 date:     "YYYY-MM-DD"
@@ -94,6 +94,9 @@ imageAlt: "What the picture shows"
 faq:      # 3–6 real questions; shown on the page and sent to Google
   - question: "…"
     answer: "…"
+sources:  # at least two, every link opened and checked; books may have no url
+  - text: "Seneca, On the Shortness of Life, translated by John W. Basore"
+    url: "https://…"
 ```
 
 Two marks keep a long read from going grey. Use them sparingly or they stop working:
@@ -115,6 +118,9 @@ Two marks keep a long read from going grey. Use them sparingly or they stop work
 - JSON-LD lives in `lib/structured-data.ts` and must match what the page says.
 - Sitemap, robots, feed, share cards and `generateStaticParams` are generated from
   the essay files.
+- Each essay links to at least one other essay inside its text, and lists its sources.
+- After a new essay is live, run `npm run notify:search` (Bing and IndexNow). Google
+  needs "Request indexing" in Search Console.
 - One `<h1>` per page, no skipped heading levels, real alt text on every image.
 
 ## Code

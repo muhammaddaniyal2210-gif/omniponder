@@ -1,5 +1,5 @@
 import type { Article, ArticleMeta } from '@/lib/markdown'
-import { absoluteUrl, siteConfig, siteUrl } from '@/lib/site'
+import { absoluteUrl, contact, siteConfig, siteUrl } from '@/lib/site'
 
 /**
  * schema.org payloads. Search engines read these to build rich results —
@@ -26,8 +26,10 @@ const author = {
   '@id': `${siteUrl}/about#author`,
   name: siteConfig.author,
   jobTitle: 'Founder and editor',
+  description: 'Thinker, researcher and writer drawn to deep philosophy.',
+  knowsAbout: ['Philosophy', 'Metaphysics', 'Ethics', 'Personal identity', 'Free will'],
   url: absoluteUrl('/about'),
-  sameAs: ['https://x.com/RedactLocal', 'https://www.linkedin.com/in/muhammad-daniyal-3139a23b2/'],
+  sameAs: [contact.linkedin],
 } as const
 
 export function organizationSchema() {
@@ -64,6 +66,8 @@ export function articleSchema(article: Article) {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: article.title,
+    // The plain question, which the page prints under the title.
+    ...(article.question !== article.title && { alternativeHeadline: article.question }),
     description: article.excerpt,
     url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -81,6 +85,13 @@ export function articleSchema(article: Article) {
     wordCount: article.wordCount,
     inLanguage: 'en',
     isAccessibleForFree: true,
+    ...(article.sources.length > 0 && {
+      citation: article.sources.map(({ text, url: link }) => ({
+        '@type': 'CreativeWork',
+        name: text,
+        ...(link && { url: link }),
+      })),
+    }),
   }
 }
 

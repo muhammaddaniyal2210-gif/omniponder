@@ -18,6 +18,12 @@ export type FaqEntry = {
   answer: string
 }
 
+/** Where a quotation, study or fact comes from. Books may have no link. */
+export type Source = {
+  text: string
+  url: string
+}
+
 export type ArticleMeta = {
   slug: string
   title: string
@@ -35,6 +41,7 @@ export type ArticleMeta = {
   topic: string
   tags: string[]
   faq: FaqEntry[]
+  sources: Source[]
   wordCount: number
   readingTime: number
   /** Representative 16:9 image for homepage/cards (site-relative path). '' = none. */
@@ -63,6 +70,7 @@ type Frontmatter = Partial<
     | 'topic'
     | 'tags'
     | 'faq'
+    | 'sources'
     | 'image'
     | 'imageAlt'
     | 'featured',
@@ -122,6 +130,17 @@ function asFaq(value: unknown): FaqEntry[] {
   })
 }
 
+/** Listed at the foot of the essay and sent to search engines as citations. */
+function asSources(value: unknown): Source[] {
+  if (!Array.isArray(value)) return []
+  return value.flatMap((entry) => {
+    if (typeof entry !== 'object' || entry === null) return []
+    const { text, url } = entry as Record<string, unknown>
+    if (typeof text !== 'string' || text.trim() === '') return []
+    return [{ text: curl(text.trim()), url: asString(url) }]
+  })
+}
+
 type Dimensions = { width: number; height: number }
 
 const dimensionCache = new Map<string, Promise<Dimensions | null>>()
@@ -164,6 +183,7 @@ async function toMeta(slug: string, data: Frontmatter, body: string): Promise<Ar
     topic: asString(data.topic, tags[0] ?? 'General'),
     tags,
     faq: asFaq(data.faq),
+    sources: asSources(data.sources),
     wordCount,
     readingTime: estimateReadingTime(wordCount),
     image: dimensions ? image : '',

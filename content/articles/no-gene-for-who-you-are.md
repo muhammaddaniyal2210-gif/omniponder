@@ -1,6 +1,6 @@
 ---
 title: "There Is No Gene for the Person You Are"
-seoTitle: "Is Personality Genetic? What 1,200 Gene Variants Show"
+seoTitle: "Is Personality Genetic or Learned? The New Evidence"
 excerpt: "A study of a million people tied 1,200 genetic variants to personality. Read closely, it shows genes giving you a first nudge and your life doing the rest."
 date: "2026-09-10"
 updated: "2026-12-24"
@@ -10,8 +10,8 @@ question: "How much of who you are did you choose?"
 topic: "Self & Free Will"
 tags: ["Free Will", "Personal Identity", "Determinism", "Nature vs Nurture", "Aristotle", "Genetics of Personality", "Twin Studies", "Heritability"]
 faq:
-  - question: "Is personality genetic?"
-    answer: "Partly. Twin studies suggest that roughly 40 to 50 percent of the differences in personality between people can be traced to genes. A 2026 study of more than a million people linked over 1,200 genetic variants to the Big Five traits, each with a very small effect. The rest comes from upbringing, experience, chance and choice."
+  - question: "Is personality genetic or learned?"
+    answer: "Both. Twin studies suggest that roughly 40 to 50 percent of the differences in personality between people can be traced to genes. A 2026 study of more than a million people linked over 1,200 genetic variants to the Big Five traits, each with a very small effect. The rest comes from upbringing, experience, chance and choice."
   - question: "Do we choose who we become?"
     answer: "Not from nothing. Nobody picks their genes, their parents or the time they are born into. But habits can be changed by long effort, and changed habits make a different person. Aristotle thought this was how character is formed: we are fitted by nature to acquire it, and we acquire it by practice."
   - question: "Did scientists find a gene for extraversion or neuroticism?"
@@ -22,13 +22,22 @@ faq:
     answer: "No. The findings describe patterns across very large groups and cannot read one person's character from their DNA. The researchers said the results should not be used to assess people for employment, education, insurance or healthcare."
   - question: "What is gene-environment correlation?"
     answer: "It is the way inherited leanings steer people toward certain surroundings, which then shape them further. A child who is slightly more curious may seek out new places, and the new places make her more curious still. After thirty years it is very hard to say which part was nature and which was nurture."
+sources:
+  - text: "Schwaba, Nivard, Tucker-Drob and others, 'Robust inference and correlates from genetic associations with personality,' Nature, 2026"
+    url: "https://www.nature.com/articles/s41586-026-10992-9"
+  - text: "Aristotle, Nicomachean Ethics, Book II, translated by W. D. Ross"
+    url: "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html"
+  - text: "'Skepticism About Moral Responsibility,' Stanford Encyclopedia of Philosophy, on Galen Strawson's argument"
+    url: "https://plato.stanford.edu/entries/skepticism-moral-responsibility/"
+  - text: "Shakespeare, The Tempest, Acts 4 and 5"
+    url: "https://www.folger.edu/explore/shakespeares-works/the-tempest/read/5/1/"
 ---
 
 In *The Tempest*, Prospero gives up on Caliban. He took him in, he took trouble over him, and it has all come to nothing. So he passes sentence. "A devil, a born devil, on whose nature / Nurture can never stick."
 
 Most of us have said that about somebody, in politer words. He was always like that. She gets it from her mother. And late at night we say it about ourselves, with more fear in it. Is this temper mine, or was it handed to me? If I was always going to turn out like this, what have I been doing all these years that I called deciding?
 
-In September 2026 the old sentence was put to the largest test it has ever had. A study in *Nature* pooled the DNA and the personality questionnaires of forty-six groups of volunteers, more than a million people altogether. It found over 1,200 places in the genome where a small difference in spelling goes along with a small difference in character.
+In September 2026 the old sentence was put to the largest test it has ever had. [A study in *Nature*](https://www.nature.com/articles/s41586-026-10992-9) pooled the DNA and the personality questionnaires of forty-six groups of volunteers, more than a million people altogether. It found over 1,200 places in the genome where a small difference in spelling goes along with a small difference in character.
 
 So was Prospero right?
 
@@ -88,7 +97,7 @@ Or, one might say, get to know them.
 
 ## So How Much Did You Choose?
 
-Less than you would like, and more than Prospero thought. You did not choose the slope. You did not choose the house either, or the decade, or the people who first taught you what to be afraid of. What you have had a hand in is what was done with all that, and it was mostly done in moments too small to remember. ==Each time you went against your own grain and it held, the person you are moved a little.==
+Less than you would like, and more than Prospero thought. You did not choose [to be born](/article/what-if-you-were-never-born), and you did not choose the slope. You did not choose the house either, or the decade, or the people who first taught you what to be afraid of. What you have had a hand in is what was done with all that, and it was mostly done in moments too small to remember. ==Each time you went against your own grain and it held, the person you are moved a little.==
 
 Caliban, as it happens, gets the last word on this. Near the end of the play, when Prospero has finished with him and sends him off to tidy the cell, the born devil says something nobody has prepared us for. "I'll be wise hereafter," he says, "and seek for grace."
 

@@ -1,6 +1,6 @@
 ---
 title: "The Machine Can Read for You. That's the Problem"
-seoTitle: "Deep Reading vs. AI: What a Post-Literate Society Loses"
+seoTitle: "Is AI Making Us Dumber? Plato's Old Warning"
 excerpt: "An AI can do your reading and hand you the conclusion. Plato feared something similar 2,400 years ago. This time, the part you skip is the thinking itself."
 date: "2026-09-08"
 updated: "2026-12-24"
@@ -12,16 +12,29 @@ tags: ["Artificial Intelligence", "Philosophy of Mind", "Plato's Phaedrus", "Aug
 faq:
   - question: "What is deep reading?"
     answer: "Deep reading is slow reading in which you follow an argument step by step, draw inferences, notice contradictions and argue back. The cognitive neuroscientist Maryanne Wolf uses the term for what happens beyond recognising the words, where a reader builds up the meaning in their own mind."
-  - question: "Does AI make people worse at reading and thinking?"
+  - question: "Is AI making us dumber?"
     answer: "The evidence is early. In a 2025 preprint from MIT's Media Lab, 54 people wrote essays with an AI model, with a search engine or with no help. Those using the AI showed the weakest brain connectivity and had trouble quoting their own essays. The study was small and concerned writing, so it is a hint and not a proof."
   - question: "What did Plato say about writing?"
     answer: "In the Phaedrus, Socrates tells of the Egyptian god Theuth, who offers writing to King Thamus. The king replies that it will produce forgetfulness in those who learn to use it, and will give pupils the appearance of wisdom and not true wisdom. We know the warning because Plato wrote it down."
-  - question: "Is it wrong to use AI summaries?"
+  - question: "Is it bad to use AI to summarize readings?"
     answer: "No. A great deal of reading only exists to deliver a fact, and a summary can also open a door for someone who is tired, busy or reading in another language. The trouble starts with arguments and beliefs, because a summary gives you the conclusion without the steps you would need to judge it."
   - question: "Is reading natural to the human brain?"
     answer: "No. Children pick up speech from the people around them, but reading has to be taught. Writing is only about five thousand years old, so every reader's brain has to adapt regions that serve vision, language and memory. That takes years of practice."
   - question: "What is a post-literate society?"
     answer: "It is a society in which most people can read but fewer and fewer choose to, and in which information arrives through summaries, video, audio and AI. The worry is less about losing the alphabet and more about losing the patience and judgment that long reading builds."
+sources:
+  - text: "Augustine, Confessions, Book VI, translated by E. B. Pusey"
+    url: "https://www.gutenberg.org/ebooks/3296"
+  - text: "Plato, Phaedrus 275a, translated by Harold N. Fowler"
+    url: "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0174%3Atext%3DPhaedrus%3Asection%3D275a"
+  - text: "Kosmyna and others, 'Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task,' preprint, 2025"
+    url: "https://arxiv.org/abs/2506.08872"
+  - text: "Delgado and others, 'Don't throw away your printed books: A meta-analysis on the effects of reading media on reading comprehension,' Educational Research Review, 2018"
+    url: "https://doi.org/10.1016/j.edurev.2018.09.003"
+  - text: "Maryanne Wolf, Reader, Come Home (2018), on deep reading"
+    url: "https://www.maryannewolf.com/reader-come-home-1"
+  - text: "UNESCO, International Literacy Day"
+    url: "https://www.unesco.org/en/days/literacy"
 ---
 
 In Milan, in the 380s, a young teacher of rhetoric used to call on the bishop and find him reading. Anyone could walk in unannounced, so Augustine and the others walked in, sat down, and said nothing. "When he was reading," Augustine remembered years afterwards, "his eye glided over the pages, and his heart searched out the sense, but his voice and tongue were at rest." After a while the visitors got up and left. Nobody liked to interrupt.
@@ -56,7 +69,7 @@ A summary takes away the walk and gives you the destination. With a railway time
 
 [pull] A summary takes away the walk and gives you the destination.
 
-There is a hint of the cost from the laboratory, though it should be handled with care. In 2025 a group at MIT's Media Lab recorded the brain activity of fifty-four people while they wrote essays, some with an AI model, some with a search engine and some with nothing. Those using the model showed the weakest connections across the brain, and they had trouble quoting from the essays they had just handed in. The study was small, and it was about writing. The authors called what they saw "cognitive debt," and the phrase is a good one whatever becomes of the data.
+There is a hint of the cost from the laboratory, though it should be handled with care. In 2025 [a group at MIT's Media Lab](https://arxiv.org/abs/2506.08872) recorded the brain activity of fifty-four people while they wrote essays, some with an AI model, some with a search engine and some with nothing. Those using the model showed the weakest connections across the brain, and they had trouble quoting from the essays they had just handed in. The study was small, and it was about writing. The authors called what they saw "cognitive debt," and the phrase is a good one whatever becomes of the data.
 
 ## What Was He Doing in There?
 
@@ -68,7 +81,7 @@ He was staying with something difficult. That is most of it. A hard page resists
 
 I would guess that he was also arguing. A good reader talks back. He objects in the margin, loses, and has to think again. It is one of the few ways we have of being changed by somebody who has been dead for centuries.
 
-Someone who can't sit with a hard page will find it hard to sit with a hard decision, because it is the same patience. That is where a private habit becomes a public matter. A people fed on good summaries won't sound ignorant. They may sound better informed than any people before them. What they will lack is a way of checking, and ==if you cannot test what you are told, you will end up believing whoever told you last.==
+Someone who can't sit with a hard page will find it hard to sit with a hard decision, because it is the same patience. It is the same attention, too, that decides [how long your years will seem](/article/why-the-years-keep-getting-shorter) when you look back on them. That is where a private habit becomes a public matter. A people fed on good summaries won't sound ignorant. They may sound better informed than any people before them. What they will lack is a way of checking, and ==if you cannot test what you are told, you will end up believing whoever told you last.==
 
 ## In Fairness to the Machine
 

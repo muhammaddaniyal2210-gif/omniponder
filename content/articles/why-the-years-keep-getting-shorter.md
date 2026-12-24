@@ -1,16 +1,16 @@
 ---
 title: "Why the Years Keep Getting Shorter"
-seoTitle: "Why Time Speeds Up as You Age, and How to Slow It"
+seoTitle: "Why Does Time Go Faster as You Get Older?"
 excerpt: "A childhood summer seemed to last forever, and now whole years slip by. The reason lies in how memory works, and it points to a way of getting some time back."
 date: "2026-09-14"
 updated: "2026-12-24"
 image: "/images/endless-summer-1940-photo.jpg"
 imageAlt: "Swimmers' clothes on a pole by a lake, 1940."
-question: "Why does time speed up as you get older?"
+question: "Why does time go faster as you get older?"
 topic: "Life & Death"
 tags: ["Philosophy of Time", "Why Time Speeds Up", "Augustine", "Seneca", "William James", "Memory", "Reminiscence Bump", "Time Perception"]
 faq:
-  - question: "Why does time seem to speed up as you get older?"
+  - question: "Why does time feel faster as you get older?"
     answer: "The best supported explanation is memory. When we look back, we judge how long a period lasted by how much of it we remember. Childhood and youth are full of first experiences, which leave many memories, so those years feel long. Adult routine leaves few, so whole years seem to shrink."
   - question: "Is time actually going faster as I age?"
     answer: "No. A year has the same length at nine and at ninety. What changes is how much of the year you keep in memory, and that is what you consult when you ask yourself how long it was."
@@ -20,8 +20,20 @@ faq:
     answer: "It is the idea, put forward by the French philosopher Paul Janet in 1877, that we judge a stretch of time against the whole of the life behind it. A year is a fifth of a five-year-old's life and a fiftieth of a fifty-year-old's. William James thought the formula described the feeling without explaining it."
   - question: "What is the reminiscence bump?"
     answer: "Older people asked for the memories of their lives give an unusually large share from between about ten and thirty. Psychologists call this the reminiscence bump. Those are the years when most things happen for the first time and when people work out who they are."
-  - question: "How can I make time feel slower?"
+  - question: "How do you slow down time as you get older?"
     answer: "Give memory something to keep. Do things you have not done before, even small ones, and look properly at the things you do every day. Neither adds an hour to your life, but both change how long it seems when you look back."
+sources:
+  - text: "Augustine, Confessions, Book XI, translated by E. B. Pusey"
+    url: "https://www.gutenberg.org/ebooks/3296"
+  - text: "William James, The Principles of Psychology, chapter XV (1890), which quotes Paul Janet"
+    url: "https://psychclassics.yorku.ca/James/Principles/prin15.htm"
+  - text: "Seneca, On the Shortness of Life, translated by John W. Basore"
+    url: "https://en.wikisource.org/wiki/On_the_shortness_of_life"
+  - text: "Munawar, Kuhn and Haque, 'Understanding the reminiscence bump: A systematic review,' PLOS ONE, 2018"
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0208595"
+  - text: "Adrian Bejan, 'Why the Days Seem Shorter as We Get Older,' European Review, 2019, on the theory that an ageing brain takes in fewer images"
+    url: "https://doi.org/10.1017/S1062798718000741"
+  - text: "Claudia Hammond, Time Warped (2012), on the holiday paradox"
 ---
 
 "Let any one remember his last eight or ten school years: it is the space of a century. Compare with them the last eight or ten years of life: it is the space of an hour."
@@ -70,7 +82,7 @@ Here the subject stops being a curiosity. In the middle of the first century, Se
 
 We usually hear that as a scolding for the idle. But Seneca's targets were the busy. He meant the men with full days, who gave an hour to everyone who asked for one and were astonished, at the end, to find that nothing was left. Their time had been spent with nobody at home to spend it.
 
-Put him beside James and the result is uncomfortable. The years that vanished did not vanish because they were empty. Many of them were crowded. They vanished because we went through them expecting each thing before it came, and so never quite looked at it. You drove home and can't remember the road. You read a child a story, and the words came out in the right order while you thought about something else.
+Put him beside James and the result is uncomfortable. The years that vanished did not vanish because they were empty. Many of them were crowded. They vanished because we went through them expecting each thing before it came, and so never quite looked at it. You drove home and can't remember the road. You let [a machine read the report for you](/article/the-machine-can-read-for-you) and can't remember what it said. You read a child a story, and the words came out in the right order while you thought about something else.
 
 When someone says the years are flying, they may be telling you about their attention.
 
@@ -96,4 +108,4 @@ Suppose you were offered twenty more years, on the condition that you live them 
 
 So the wish for more time, which is about the most natural wish there is, may be aimed a little wide. ==From the inside, a life is as long as the part of it you were there for.==
 
-There is no guarantee in this. Memory is unfair, and illness can take it. Some people who paid full attention were given very few years. I don't know what to say to that, and I am wary of anyone who does. But whatever number of years you have left, the next one will have as many days in it as the one when you were nine.
+There is no guarantee in this. Memory is unfair, and illness can take it. Some people who paid full attention were given very few years, and any of us [might never have been given one](/article/what-if-you-were-never-born). I don't know what to say to that, and I am wary of anyone who does. But whatever number of years you have left, the next one will have as many days in it as the one when you were nine.

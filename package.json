@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "check:essays": "node scripts/check-essays.mjs"
+    "check:essays": "node scripts/check-essays.mjs",
+    "notify:search": "node scripts/notify-search.mjs"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.20",

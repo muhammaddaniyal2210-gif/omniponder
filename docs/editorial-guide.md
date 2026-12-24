@@ -42,6 +42,22 @@ title, should name the question outright.
 Length follows the question. Most essays land between 7 and 12 minutes; going
 past 13 needs a reason. The reading time on the page is worked out from the text.
 
+## Being found
+
+- **Look before writing.** Type the question into Google. Take the wording from what
+  it suggests, and look at who holds the first page. Forum threads and thin blogs mean
+  there is room. Encyclopedias and hospitals mean choose a narrower question.
+- **Three places carry the searched wording:** `seoTitle`, `question` (printed under
+  the title) and the first FAQ entry. The title itself stays free to be poetic. The
+  search title must be a question the essay really answers.
+- **The FAQ answers what people ask next.** Take the questions from Google's "People
+  also ask". Each answer has to stand alone, because it may be quoted alone.
+- **Link to at least one other essay** on words already in the sentence, and add a link
+  in an older essay back to the new one. Never "click here".
+- **List the sources**, and open every link before publishing.
+- **The site comes first.** Substack gives no way to mark another site as the original,
+  so it carries the opening of the essay and a link to the rest, never the full text.
+
 ## Keeping the reader
 
 - Short paragraphs, with one idea in each. Vary the length.

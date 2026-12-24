@@ -1,6 +1,6 @@
 /**
  * Finds the mechanical slips in essays: machine-sounding habits, missing search
- * text, missing pictures. Run with `npm run check:essays`.
+ * text, missing sources and links, missing pictures. Run with `npm run check:essays`.
  */
 import { existsSync, readdirSync, readFileSync } from 'node:fs'
 import path from 'node:path'
@@ -43,6 +43,13 @@ for (const file of readdirSync(dir).filter((name) => name.endsWith('.md'))) {
   check(pulls.length === 1, `${pulls.length} pull-out line(s) (one)`)
   for (const [line, text] of pulls) {
     check(content.replace(line, '').replaceAll('==', '').includes(text), 'pull-out is not in the text')
+  }
+
+  check((data.sources ?? []).length >= 2, 'fewer than two sources')
+  const links = [...content.matchAll(/\]\(\/article\/([^)#]+)\)/g)].map((match) => match[1])
+  check(links.length >= 1, 'no link to another essay')
+  for (const slug of links) {
+    check(existsSync(path.join(dir, `${slug}.md`)), `links to an essay that is not there: ${slug}`)
   }
 
   const images = [...content.matchAll(/!\[([^\]]*)\]\(([^)\s]+)\)/g)]

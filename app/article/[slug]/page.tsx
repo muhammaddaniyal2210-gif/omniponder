@@ -112,6 +112,13 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                 {article.title}
               </h1>
 
+              {/* A poetic title still has to say which question it answers. */}
+              {article.question !== article.title && (
+                <p className="mt-5 font-serif font-medium tracking-[-0.02em] text-[1.45rem] leading-[1.3] text-balance sm:text-[1.8rem]">
+                  {article.question}
+                </p>
+              )}
+
               {article.excerpt && (
                 <p className="text-moon-muted mt-6 max-w-[38rem] font-serif text-[1.2rem] leading-[1.6] text-pretty sm:text-[1.35rem]">
                   {article.excerpt}
@@ -123,7 +130,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                 <Link
                   href="/about"
                   rel="author"
-                  className="text-moon underline-offset-4 hover:underline"
+                  className="text-moon decoration-moon-muted hover:decoration-moon underline decoration-1 underline-offset-4"
                 >
                   {siteConfig.author}
                 </Link>
@@ -158,18 +165,45 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                 >
                   Common questions
                 </h2>
-                <dl className="mt-8 grid gap-8">
+                <div className="mt-8 grid gap-8">
                   {article.faq.map((entry) => (
                     <div key={entry.question}>
-                      <dt className="text-ink font-serif font-medium tracking-[-0.025em] text-xl leading-snug">
+                      <h3 className="text-ink font-serif font-medium tracking-[-0.025em] text-xl leading-snug">
                         {entry.question}
-                      </dt>
-                      <dd className="text-ink-soft mt-2 font-serif text-lg leading-[1.6] text-pretty">
+                      </h3>
+                      <p className="text-ink-soft mt-2 font-serif text-lg leading-[1.6] text-pretty">
                         {entry.answer}
-                      </dd>
+                      </p>
                     </div>
                   ))}
-                </dl>
+                </div>
+              </section>
+            )}
+
+            {article.sources.length > 0 && (
+              <section aria-labelledby="sources-heading" className="border-rule mt-16 border-t pt-10">
+                <h2
+                  id="sources-heading"
+                  className="text-ink font-serif font-medium tracking-[-0.02em] text-2xl leading-tight"
+                >
+                  Sources
+                </h2>
+                <ul className="text-ink-muted mt-5 grid gap-3 text-[0.9375rem] leading-relaxed">
+                  {article.sources.map((source) => (
+                    <li key={source.text} className="text-pretty">
+                      {source.url ? (
+                        <a
+                          href={source.url}
+                          className="decoration-rule-strong hover:text-rust hover:decoration-rust underline decoration-1 underline-offset-4"
+                        >
+                          {source.text}
+                        </a>
+                      ) : (
+                        source.text
+                      )}
+                    </li>
+                  ))}
+                </ul>
               </section>
             )}
 
