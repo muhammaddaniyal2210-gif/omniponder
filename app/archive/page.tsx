@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import JsonLd from '@/components/JsonLd'
+import LightsComeOn from '@/components/LightsComeOn'
 import Stars from '@/components/Stars'
 import { formatDate, getAllArticles, groupByTopic } from '@/lib/markdown'
 import { categoryDescription } from '@/lib/categories'
@@ -38,6 +39,7 @@ export default async function EssaysPage() {
     <>
       <JsonLd data={essayIndexSchema(essays, description)} />
 
+      <LightsComeOn />
       <header className="on-night bg-night text-moon relative">
         <Stars sky="list" />
         <div className="relative mx-auto max-w-6xl px-6 pt-12 pb-16 sm:px-10 sm:pt-20 sm:pb-24">

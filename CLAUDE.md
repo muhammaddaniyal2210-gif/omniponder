@@ -73,6 +73,10 @@ capitals. The owner chose it himself, after turning down "Essays", "Night questi
 and a dozen others. He also found "Read the essay" and "More questions" too casual.
 Suggest new wording for menus, buttons and headings, and wait for his yes.
 
+**The footer asks for one thing:** "Subscribe on Substack", the only filled lamp button
+on the site. The owner put it above LinkedIn, which stays as a small link in the text so
+that "Comment" in the menu still leads to a way of writing to him.
+
 **Layout.** Everything hangs from one left edge, the same as the masthead. The
 text column is `42rem`; diagrams and pull-outs may use the space to its right.
 Sharp corners, no shadows.

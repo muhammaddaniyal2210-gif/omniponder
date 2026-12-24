@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation'
 import { useEffect } from 'react'
 
 const PICTURES = '.artwork, .plate'
-const RISERS = '.lit-link, .pull-out'
+const RISERS = '.lit-link, .pull-out, .rises'
 
 /**
  * Wakes a page as the reader comes down it, once for each thing. A picture is a
@@ -34,6 +34,8 @@ export default function LightsComeOn() {
     for (const riser of document.querySelectorAll<HTMLElement>(RISERS)) {
       // Whatever the reader can already see stays where it is.
       if (riser.getBoundingClientRect().top < window.innerHeight) continue
+      // The footer stays while the page above it changes, so it may have risen before.
+      delete riser.dataset.woken
       riser.dataset.below = ''
       risers.observe(riser)
     }

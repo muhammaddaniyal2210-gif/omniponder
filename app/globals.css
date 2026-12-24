@@ -618,7 +618,7 @@ body {
     transform: translateY(3rem);
   }
 
-  :is(.lit-link, .pull-out)[data-woken] {
+  :is(.lit-link, .pull-out, .rises)[data-woken] {
     animation: rises 1300ms cubic-bezier(0.16, 1, 0.3, 1) 150ms backwards;
   }
 
