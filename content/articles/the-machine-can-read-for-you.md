@@ -10,18 +10,12 @@ question: "If a machine reads for you, who is doing the thinking?"
 topic: "AI & Being Human"
 tags: ["Artificial Intelligence", "Philosophy of Mind", "Plato's Phaedrus", "Augustine", "Deep Reading", "Critical Thinking", "Cognitive Debt", "Literacy"]
 faq:
-  - question: "What is deep reading?"
-    answer: "Deep reading is slow reading in which you follow an argument step by step, draw inferences, notice contradictions and argue back. The cognitive neuroscientist Maryanne Wolf uses the term for what happens beyond recognising the words, where a reader builds up the meaning in their own mind."
   - question: "Is AI making us dumber?"
     answer: "The evidence is early. In a 2025 preprint from MIT's Media Lab, 54 people wrote essays with an AI model, with a search engine or with no help. Those using the AI showed the weakest brain connectivity and had trouble quoting their own essays. The study was small and concerned writing, so it is a hint and not a proof."
   - question: "What did Plato say about writing?"
     answer: "In the Phaedrus, Socrates tells of the Egyptian god Theuth, who offers writing to King Thamus. The king replies that it will produce forgetfulness in those who learn to use it, and will give pupils the appearance of wisdom and not true wisdom. We know the warning because Plato wrote it down."
   - question: "Is it bad to use AI to summarize readings?"
     answer: "No. A great deal of reading only exists to deliver a fact, and a summary can also open a door for someone who is tired, busy or reading in another language. The trouble starts with arguments and beliefs, because a summary gives you the conclusion without the steps you would need to judge it."
-  - question: "Is reading natural to the human brain?"
-    answer: "No. Children pick up speech from the people around them, but reading has to be taught. Writing is only about five thousand years old, so every reader's brain has to adapt regions that serve vision, language and memory. That takes years of practice."
-  - question: "What is a post-literate society?"
-    answer: "It is a society in which most people can read but fewer and fewer choose to, and in which information arrives through summaries, video, audio and AI. The worry is less about losing the alphabet and more about losing the patience and judgment that long reading builds."
 sources:
   - text: "Augustine, Confessions, Book VI, translated by E. B. Pusey"
     url: "https://www.gutenberg.org/ebooks/3296"

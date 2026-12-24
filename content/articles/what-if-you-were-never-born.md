@@ -13,14 +13,8 @@ faq:
     answer: "Most of the world would go on as it does. The weather, the street and the people you know would be there, and nobody would feel a gap, because there would be no one to miss. What would be gone is your own view of it all: every room, face and evening as you saw them. Nobody else has a copy of that."
   - question: "Did we have a choice to be born?"
     answer: "No. To choose, there would already have to be somebody there doing the choosing, and before you were born there was nobody. That is also why nobody could have been robbed if you had never come. The question only opens once you are here to ask it."
-  - question: "Is it possible to imagine not existing?"
-    answer: "Not quite. We can know that the world was here before us, but when we try to picture it without us we go on watching it from somewhere. Freud noticed the same thing about death. When we try to imagine our own, he wrote, 'we find that we survive ourselves as spectators.'"
-  - question: "What did Lucretius say about the time before we were born?"
-    answer: "In his poem On the Nature of Things, Lucretius said that the ages before our birth were nothing to us, and that nature holds them up like a mirror of the time after our death. If the first did not trouble us, he argued, the second should not either."
-  - question: "Could I have been born at another time, or to other parents?"
-    answer: "Many philosophers think not. Derek Parfit argued that if your parents had conceived a child a month or more earlier or later, that child would have been somebody else, because you grew from one particular egg and one particular sperm. Others think that who we are is less strictly tied to that moment."
   - question: "Is it better never to have been born?"
-    answer: "It is a very old thought. The chorus says so in Sophocles' Oedipus at Colonus, and the philosopher David Benatar has defended a version of it in our own time. The trouble with weighing a life against never having lived is that there is nobody on the other side of the scales. If the thought is with you as a wish, please talk to someone. The site findahelpline.com lists helplines country by country."
+    answer: "It is a very old thought. The chorus says so in Sophocles' Oedipus at Colonus, and the philosopher David Benatar has defended a version of it in our own time. The trouble with weighing a life against never having lived is that there is nobody on the other side of the scales."
 sources:
   - text: "Lucretius, On the Nature of Things, Book III, translated by William Ellery Leonard"
     url: "https://www.gutenberg.org/ebooks/785"
@@ -110,8 +104,6 @@ For most of the book his friends argue with him about what he must have done to 
 ![A painting of two slender young oak trees standing on a low grassy rise under a wide grey sky, their crowns leaning together to one side. There is no one in the picture](/images/art/hammershoi-young-oaks-1907.jpg) *Vilhelm Hammershøi, Young Oaks, 1907. SMK, National Gallery of Denmark. Public domain.*
 
 It can be read as a snub, and often has been. I have come to think it is nearer to mercy. Suppose the leaves did need you. Then you would have to keep them moving. Being here would be a post, with duties, and you could turn out to be unfit for it. A great many unhappy people feel exactly that. They believe they have to earn the room they take up, and that they are behind with the payments. And here is this enormous place, raining away by itself, which never sent them a bill. ==A world that had no need of you has you in it all the same.==
-
-If the wish never to have been born is more than a question for you tonight, please don't stay alone with an essay. Tell one person who knows you, out loud. If there is nobody you can tell, [findahelpline.com](https://findahelpline.com) lists helplines country by country, and the people who answer have heard it before.
 
 ## The One Thing Nobody Can Undo
 

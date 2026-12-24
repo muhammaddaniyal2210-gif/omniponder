@@ -14,12 +14,6 @@ faq:
     answer: "The best supported explanation is memory. When we look back, we judge how long a period lasted by how much of it we remember. Childhood and youth are full of first experiences, which leave many memories, so those years feel long. Adult routine leaves few, so whole years seem to shrink."
   - question: "Is time actually going faster as I age?"
     answer: "No. A year has the same length at nine and at ninety. What changes is how much of the year you keep in memory, and that is what you consult when you ask yourself how long it was."
-  - question: "What did Augustine say about time?"
-    answer: "In the eleventh book of the Confessions, Augustine argued that the past and the future do not exist, and that the present has no length. He concluded that we measure time in the mind. A long past, he wrote, is 'a long memory of the past.'"
-  - question: "What is the proportional theory of time?"
-    answer: "It is the idea, put forward by the French philosopher Paul Janet in 1877, that we judge a stretch of time against the whole of the life behind it. A year is a fifth of a five-year-old's life and a fiftieth of a fifty-year-old's. William James thought the formula described the feeling without explaining it."
-  - question: "What is the reminiscence bump?"
-    answer: "Older people asked for the memories of their lives give an unusually large share from between about ten and thirty. Psychologists call this the reminiscence bump. Those are the years when most things happen for the first time and when people work out who they are."
   - question: "How do you slow down time as you get older?"
     answer: "Give memory something to keep. Do things you have not done before, even small ones, and look properly at the things you do every day. Neither adds an hour to your life, but both change how long it seems when you look back."
 sources:

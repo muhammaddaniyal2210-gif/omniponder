@@ -91,7 +91,7 @@ topic:    "Philosophy of Life" # exactly one of the five subjects
 tags:     ["Epicurus", "..."] # 5–8 names and phrases people search for
 image:    "/images/….jpg"     # lead photograph, also used on the homepage
 imageAlt: "What the picture shows"
-faq:      # 3–6 real questions; shown on the page and sent to Google
+faq:      # the three main questions, never more; shown on the page and sent to Google
   - question: "…"
     answer: "…"
 sources:  # at least two, every link opened and checked; books may have no url

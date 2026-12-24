@@ -45,6 +45,9 @@ for (const file of readdirSync(dir).filter((name) => name.endsWith('.md'))) {
     check(content.replace(line, '').replaceAll('==', '').includes(text), 'pull-out is not in the text')
   }
 
+  const questions = (data.faq ?? []).length
+  check(questions >= 1 && questions <= 3, `${questions} common question(s) (three at most)`)
+  check(!/helpline/i.test(raw), 'mentions a helpline')
   check((data.sources ?? []).length >= 2, 'fewer than two sources')
   const links = [...content.matchAll(/\]\(\/article\/([^)#]+)\)/g)].map((match) => match[1])
   check(links.length >= 1, 'no link to another essay')

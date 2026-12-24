@@ -51,7 +51,8 @@ past 13 needs a reason. The reading time on the page is worked out from the text
   the title) and the first FAQ entry. The title itself stays free to be poetic. The
   search title must be a question the essay really answers.
 - **The FAQ answers what people ask next.** Take the questions from Google's "People
-  also ask". Each answer has to stand alone, because it may be quoted alone.
+  also ask". Keep the three main ones and no more. Each answer has to stand alone,
+  because it may be quoted alone.
 - **Link to at least one other essay** on words already in the sentence, and add a link
   in an older essay back to the new one. Never "click here".
 - **List the sources**, and open every link before publishing.
@@ -76,8 +77,9 @@ person; if a scene is imagined, make that plain.
 ## Difficult subjects
 
 Essays on death, never having been born, or whether life is worth living will be
-read by people who are struggling. Write with warmth, never present death as a
-solution, and include the findahelpline.com note where the subject calls for it.
+read by people who are struggling. Write with warmth, and never present death as a
+solution. The care belongs in the argument itself: no helpline notes, advice lines
+or other asides, in the essay or in its questions (the owner's decision).
 
 ## Voice
 
