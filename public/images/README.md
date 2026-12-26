@@ -40,5 +40,7 @@ reserved frame. Fix it before publishing.
 | `art/hammershoi-young-oaks-1907.jpg` | Vilhelm Hammershøi, *Young Oaks* (*Unge ege*), 1907, KMS9202; SMK Open, public domain. Edges trimmed. |
 | `art/munch-galloping-horse-1912.jpg` | Edvard Munch, *Galloping Horse* (*Galopperende hest*), 1910 to 1912, MM.M.00541, Munch Museum, Oslo; Google Art Project through Wikimedia Commons, public domain |
 | `art/levitan-vladimirka-1892.jpg` | Isaac Levitan, *The Vladimirka Road* (*Владимирка*), 1892, Tretyakov Gallery, Moscow; Wikimedia Commons, public domain |
+| `art/hammershoi-open-doors-1911.jpg` | Vilhelm Hammershøi, *Living room. The double doors stand open to a room beyond with a closed piano* (*Stue. Fløjdørene står åbne ind til et bagved liggende værelse med et lukket klaver*), 1911, KMS9204; SMK Open, public domain. Frame trimmed. |
+| `art/kobke-limekiln-shore-1837.jpg` | Christen Købke, *Part of the bay near the limekiln, seen from the Strandpromenade towards the north* (*Parti af bugten ved Kalkbrænderiet*), 1837, KMS1700; SMK Open, public domain. Edges trimmed. |
 | `author-profile.jpg` | The editor's portrait, used on the About page |
 | `time-memory-density`, `personality-polygenic`, `reading-two-paths` | Drawn for OmniPonder |

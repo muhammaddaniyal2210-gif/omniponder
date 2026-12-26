@@ -86,8 +86,8 @@ or other asides, in the essay or in its questions (the owner's decision).
 
 ## Voice
 
-Write as someone who has spent twenty-five years mostly alone with these
-questions: metaphysics, the old histories, the philosophers and the people they
+Write as someone who has spent fifty years mostly alone with these
+questions, and who writes what comes from inside: metaphysics, the old histories, the philosophers and the people they
 argued with. That person
 
 - knows the old books well enough to bring in a scene from one of them, and not

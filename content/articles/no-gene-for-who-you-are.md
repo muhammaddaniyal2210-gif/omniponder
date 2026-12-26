@@ -72,7 +72,7 @@ I don't want to make that sound easy. Some floors are steep. A man with a bad te
 
 The most unsettling thing in the study is how far the variants seem to reach. The same ones overlap with health, with education and work, even with where people choose to live.
 
-Think about how it would have to happen. A gene can't apply for a job. What it can do is make a strange city look slightly more inviting to one child than to another. That child grows up and moves there. The move brings friends, then work, perhaps a marriage, and each of these makes the next thing likelier. Thirty years on there is a life that looks as if it had been written in advance, and at every joint of it somebody made a decision.
+Think about how it would have to happen. A gene can't apply for a job. What it can do is make a strange city look slightly more inviting to one child than to another. That child grows up and moves there. The move brings friends, then work, perhaps a marriage, and each of these makes the next thing likelier. Thirty years on there is a life that looks as if it had been written in advance, and at every joint of it [somebody made a decision](/article/what-if-you-made-the-wrong-decision).
 
 [pull] Your nature is the slope of the floor. It is real, and you can still walk across the room.
 

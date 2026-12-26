@@ -23,8 +23,8 @@ not built and their addresses return a 404. Its README says how to restore one.
 
 ## Voice
 
-Every essay is written as if by a solitary thinker with twenty-five years in
-metaphysics, old histories and philosophy. **Nothing may read as machine-written,
+Every essay is written as if by a solitary thinker with fifty years in
+metaphysics, old histories and philosophy, who writes from the soul. **Nothing may read as machine-written,
 and the long dash is banned everywhere a reader can see it.** The full voice is in
 `docs/editorial-guide.md`; read it before writing a word, and run
 `npm run check:essays` afterwards. Check every quotation against its source: a

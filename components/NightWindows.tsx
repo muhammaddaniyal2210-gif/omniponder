@@ -150,7 +150,32 @@ function HomeFromTheRoad() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, Cat]
+/** A man in his hat and coat before a tall cupboard: both doors open, no shelves, one small book. */
+function EmptyCupboard() {
+  return (
+    <>
+      <path
+        className={PERSON}
+        d="M31 22h22v2.400H31zM33 24.400h1.600V74H33zM49.400 24.400H51V74h-1.600zM32 74h20v3H32zM33.500 77h2.500v3h-2.500zM48 77h2.500v3H48z"
+      />
+      <path
+        className={PERSON}
+        d="m33 24.400-6.500 3.600v49L33 74zM51 24.400l6.500 3.600v49L51 74z"
+        opacity=".55"
+      />
+      <path className={PAGE} d="M38.500 71.800h7V74h-7z" />
+      <path className={PERSON} d="M9.800 27.600q.2-5.600 1-6.400 3.200-1.400 6.600 0 .8.8 1 6.400l4 .9q-8.400 2.700-16.600 0z" />
+      <path className={PERSON} d="M10.300 28h7.600q1 3.600-.2 6.400-1.300 2.600-3.500 2.600-2.600 0-3.700-2.800-.8-2.600-.2-6.200z" />
+      <path className={PERSON} d="M11.800 34.500h4.700V40h-4.700z" />
+      <path
+        className={PERSON}
+        d="M11.500 38.500h5.500q4.600 1 5 5.500l1 13.500-2 .3-1.600-8 .6 13.700h-3l-.4 14.500q2.600.4 2.900 2H6.700l.6-16.500H5.600l1.200-19.500q.6-4.500 4.700-5.500z"
+      />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]
