@@ -175,7 +175,29 @@ function EmptyCupboard() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, Cat]
+/** Two rooms and one wall. Somebody sits up in bed on each side of it, with a phone. */
+function AwakeAtThree() {
+  const figure = (
+    <>
+      <path className={PERSON} d="M31 47h4.500q2 0 2 2v21H31z" opacity=".4" />
+      <circle className={PERSON} cx="39.500" cy="40" r="5.300" />
+      <path className={PERSON} d="M36.800 43.500h4.400V49h-4.400z" />
+      <path className={PERSON} d="M33.500 69V55q0-7 6-7h1.500q5 0 5.300 7l.5 14z" />
+      <path className={PERSON} d="m42 50.500 3.200.8 1.600 5.200 4-1.300.9 2.500-6.500 2.500z" />
+      <path className={PAGE} d="m51.200 48.200 2.900 1-3 8.300-2.900-1z" />
+      <path className={PERSON} d="M31 80V68h11q4-7.500 9-7.500 4.500 0 9 6V80z" />
+    </>
+  )
+  return (
+    <>
+      {figure}
+      <g transform="matrix(-1 0 0 1 60 0)">{figure}</g>
+      <path className={PERSON} d="M28.600 16h2.800v64h-2.800z" />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]

@@ -89,7 +89,7 @@ So the question is only which reading is which. A rule that seems sound to me is
 
 ## Who Is Doing the Thinking?
 
-Literacy used to be a line you crossed once. For those of us who have crossed it, it is turning into something we have to keep choosing, like staying in touch with an old friend. From now on there will always be a machine at your elbow, offering politely to save you the trouble.
+Literacy used to be a line you crossed once. For those of us who have crossed it, it is turning into something we have to keep choosing, like staying in touch with an old friend. From now on there will always be [a machine at your elbow](/article/does-ai-care-about-you), offering politely to save you the trouble.
 
 Sometimes you should accept. But ==nobody ought to read Plato in order to have read Plato.== You read him so that something gets built in your mind that was not there before, and the building is done by the very effort that the summary spares you.
 
