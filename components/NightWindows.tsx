@@ -197,7 +197,36 @@ function AwakeAtThree() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, Cat]
+/** A very small child in a tall doorway, looking left at the stacked firewood. */
+function InTheDoorway() {
+  return (
+    <>
+      <path className={PERSON} d="M27 22h30v3H27zM28.500 25h2.400v52h-2.400zM53.100 25h2.400v52h-2.400z" />
+      <path className={PERSON} d="M24.500 76.500H60V80H24.500z" />
+      <path className={PERSON} d="M0 77.500h24.500V80H0z" opacity=".55" />
+      <path
+        className={PERSON}
+        d="M4 70.200a3.600 3.600 0 1 1 0 7.200 3.600 3.600 0 0 1 0-7.200zM11.800 70.200a3.600 3.600 0 1 1 0 7.200 3.600 3.600 0 0 1 0-7.200zM19.600 70.200a3.600 3.600 0 1 1 0 7.200 3.600 3.600 0 0 1 0-7.200zM7.900 63.400a3.600 3.600 0 1 1 0 7.200 3.600 3.600 0 0 1 0-7.200zM15.700 63.400a3.600 3.600 0 1 1 0 7.200 3.600 3.600 0 0 1 0-7.200zM4 56.600a3.600 3.600 0 1 1 0 7.200 3.600 3.600 0 0 1 0-7.200zM11.800 56.600a3.600 3.600 0 1 1 0 7.200 3.600 3.600 0 0 1 0-7.200z"
+      />
+      <path
+        className={PAGE}
+        d="M4 72.600a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400zM11.800 72.600a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400zM19.600 72.600a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400zM7.900 65.800a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400zM15.700 65.800a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400zM4 59a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400zM11.800 59a1.200 1.200 0 1 1 0 2.400 1.200 1.200 0 0 1 0-2.400z"
+        opacity=".7"
+      />
+      <path
+        className={PERSON}
+        d="M42.200 45.600q4.900.2 5 5.200 0 4.800-4.600 5-3.100 0-4.200-2.300l-.2-.8q-.7.1-.9-.3l.7-1.500q-.2-5.200 4.200-5.300z"
+      />
+      <path className={PERSON} d="M41 54.500h3.600V58H41z" />
+      <path
+        className={PERSON}
+        d="M41 56.800h3.800q2.600.6 3 3.200l1.300 6.600-1.600.4-1.100-4 1 7H38.300l1-7-1.100 4-1.600-.4L38 60q.4-2.600 3-3.200zM39.900 69.500h2.300v5.600q.1 1.400-.2 1.600h-3.600q0-1.400 1.500-1.800zM43.700 69.500H46v7.200h-3.400q0-1.400 1.100-1.800z"
+      />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]

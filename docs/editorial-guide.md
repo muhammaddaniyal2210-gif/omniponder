@@ -116,6 +116,19 @@ What should be there instead: a sentence that surprises, plain objects (a front 
 key, a grocery aisle), uneven rhythm, an opinion that costs something, and an
 objection the writer could not fully answer.
 
+**No strange or clumsy line reaches the owner or a reader** (his rule, 28 December 2026).
+He does not proofread; finding the weak sentence is the writer's job. Before any page or
+picture work, read every sentence aloud, one by one, the summary line and common questions
+included, and rewrite it if
+
+- a word or a phrase comes twice by accident ("they might have had, on all the nights they
+  might have had them");
+- "he", "it" or "this" could mean two things, or the text jumps between "you" and "I";
+- nobody would ever say it aloud ("may be being slow", "a thing he had not yet told");
+- it is clever before it is clear, or could be taken in a way that was not meant.
+
+When one line turns out to be weak, recheck the whole essay.
+
 Run `npm run check:essays` before publishing. It finds the mechanical slips. It
 cannot tell whether an essay is any good.
 
