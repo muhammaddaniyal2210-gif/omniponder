@@ -107,7 +107,7 @@ The sentence gets quoted as physics. I think it is a letter from a sick old man 
 
 ## The Rooms You Would Leave Dark
 
-On New Year's Eve, 1922, Hardy wrote out his answer to the wet field. It is a poem in which a voice from beyond the world explains time to him, and I wouldn't call it a good one. It creaks like a gate. But there is a picture in it that I would not be without. A man is plodding along a dark highway with a lantern. All he can see is the small patch the lantern lights, and the road, meanwhile, "lies all its length the same, / Forwardly as at rear." Then the voice lifts the dark from the part behind him. There are the songs, and the full moons, and the idle noons. And there she is. She "still shines on," it tells him, "Though you think she lies yon, / Graved, glow all gone."
+On [New Year's Eve](/article/why-do-i-feel-sad-on-new-years-eve), 1922, Hardy wrote out his answer to the wet field. It is a poem in which a voice from beyond the world explains time to him, and I wouldn't call it a good one. It creaks like a gate. But there is a picture in it that I would not be without. A man is plodding along a dark highway with a lantern. All he can see is the small patch the lantern lights, and the road, meanwhile, "lies all its length the same, / Forwardly as at rear." Then the voice lifts the dark from the part behind him. There are the songs, and the full moons, and the idle noons. And there she is. She "still shines on," it tells him, "Though you think she lies yon, / Graved, glow all gone."
 
 The following June he put it in his notebook in prose, and in brackets, like a man noting a change of address. Emma, Mother and Father "are living still in the past."
 

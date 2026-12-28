@@ -226,7 +226,30 @@ function InTheDoorway() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, Cat]
+/** One minute past twelve. Two people under the clock, one with an arm round the other's shoulder. */
+function PastMidnight() {
+  return (
+    <>
+      <circle className={PERSON} cx="15.500" cy="28.500" r="8.400" />
+      <circle className={PAGE} cx="15.500" cy="28.500" r="7" />
+      <path className={PERSON} d="M14.850 29v-4.400h1.300V29zM15.300 29l.6-6 .7.100-.5 6z" />
+      <circle className={PERSON} cx="15.500" cy="28.700" r=".9" />
+      <circle className={PERSON} cx="21.500" cy="46.800" r="4.900" />
+      <path className={PERSON} d="M19 50h5v5h-5z" />
+      <path className={PERSON} d="M9 81V63.500q0-9 8.500-10h7q5 .500 7 5V81z" />
+      <circle className={PERSON} cx="37" cy="39.500" r="5.600" />
+      <path className={PERSON} d="M34.300 43.500h5.400v6h-5.400z" />
+      <path className={PERSON} d="M26 81V57.500q0-9.500 8.500-10.500h5q9.500 1 9.500 10.500V81z" />
+      <path className="fill-lamp-low" d="M22.500 57.200q8-5.200 18.800-6.900l.1.700q-10.400 1.700-18.500 6.800zM24.600 63.200q8.200-6.300 17.900-8.200l.1.700q-9.300 1.900-17.600 8.100z" />
+      <path
+        className={PAGE}
+        d="M41.300 50.200l2.900-.3q1.700-.1 2.300.7.6.8-.1 1.100.7.500.3 1.200-.3.500-.9.400.3.600-.2 1-.4.300-.9.200 0 .7-.8.700l-1.500-.2z"
+      />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, PastMidnight, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]
