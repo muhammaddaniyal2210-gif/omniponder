@@ -226,7 +226,27 @@ function InTheDoorway() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, Cat]
+/** Somebody standing in front of a lit stove with its door open, holding a letter. */
+function AtTheStove() {
+  return (
+    <>
+      <path className={PERSON} d="M43 16h4.500v28H43z" />
+      <path className={PERSON} fillRule="evenodd" d="M35 43h20.500v3H54v26H36.500V46H35zM40 51v11h10.500V51z" />
+      <path className={PERSON} d="M37.500 72H41l-1 6h-2.500zM49.500 72H53v6h-2.500zM33 77.500h26V80H33z" />
+      <path className={PERSON} d="M40 51v11l-5.500 2.500v-11z" opacity=".55" />
+      <path className={PERSON} d="M42 62q-.5-4 2-6 .2 1.800 1.200 2.400.2-3 1.800-4.600.2 3 1.600 4.400.8 1.600.2 3.800z" opacity=".55" />
+      <path className={PERSON} d="M17.500 26.500q5.300.3 5.300 5.800 0 5.700-5 5.900-5.300-.2-5.500-5.900.2-5.500 5.200-5.800z" />
+      <path className={PERSON} d="M15 36.500h4.500V42H15z" />
+      <path
+        className={PERSON}
+        d="M14.500 40.500h5.500q4.300.9 5 5.500l.8 4 4.700 1.200-.7 2.400-6.600-1.200-1-3 .6 11.600-1 16.500q2.400.4 2.700 2H9.200l.8-17-1.300-14q.4-6.800 5.800-8z"
+      />
+      <path className={PAGE} d="m28.200 45.800 5.200 1.300-1.900 7.700-5.200-1.300z" />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, AtTheStove, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]

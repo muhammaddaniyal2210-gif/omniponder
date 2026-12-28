@@ -46,5 +46,7 @@ reserved frame. Fix it before publishing.
 | `art/munch-night-saint-cloud-1890.jpg` | Edvard Munch, *Night in Saint-Cloud* (*Natt i Saint-Cloud*), 1890, NG.M.01111, National Museum, Oslo; Wikimedia Commons, public domain. Edges trimmed. |
 | `art/hansen-elise-kobke-1850.jpg` | Constantin Hansen, *Portrait of a little girl, Elise Købke, with a cup in front of her*, 1850, KMS3388; SMK Open, public domain. Edges trimmed. |
 | `art/van-gogh-gauguins-chair-1888.jpg` | Vincent van Gogh, *Gauguin's Chair* (*De stoel van Gauguin*), 1888, s0048V1962, Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation); Wikimedia Commons, public domain. Edges trimmed. |
+| `art/vallotton-woman-searching-cupboard-1901.jpg` | Félix Vallotton, *Woman Searching through a Cupboard* (*Femme fouillant dans un placard*), 1901, private collection; copy from The Eclectic Light Company, public domain (the painter died in 1925). Edges trimmed. |
+| `art/vermeer-woman-reading-letter-1663.jpg` | Johannes Vermeer, *Woman Reading a Letter* (*Brieflezende vrouw*), about 1663, SK-C-251, Rijksmuseum, Amsterdam (on loan from the City of Amsterdam, A. van der Hoop Bequest); Rijksmuseum through Wikimedia Commons, CC0. |
 | `author-profile.jpg` | The editor's portrait, used on the About page |
 | `time-memory-density`, `personality-polygenic`, `reading-two-paths` | Drawn for OmniPonder |
