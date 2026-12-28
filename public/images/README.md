@@ -46,7 +46,5 @@ reserved frame. Fix it before publishing.
 | `art/munch-night-saint-cloud-1890.jpg` | Edvard Munch, *Night in Saint-Cloud* (*Natt i Saint-Cloud*), 1890, NG.M.01111, National Museum, Oslo; Wikimedia Commons, public domain. Edges trimmed. |
 | `art/hansen-elise-kobke-1850.jpg` | Constantin Hansen, *Portrait of a little girl, Elise Købke, with a cup in front of her*, 1850, KMS3388; SMK Open, public domain. Edges trimmed. |
 | `art/van-gogh-gauguins-chair-1888.jpg` | Vincent van Gogh, *Gauguin's Chair* (*De stoel van Gauguin*), 1888, s0048V1962, Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation); Wikimedia Commons, public domain. Edges trimmed. |
-| `art/friedrich-two-men-moon-1830.jpg` | Caspar David Friedrich, *Two Men Contemplating the Moon* (*Zwei Männer in Betrachtung des Mondes*), about 1825 to 1830, 2000.51, The Metropolitan Museum of Art, New York; Open Access, public domain. Edges trimmed. |
-| `art/hiroshige-new-years-eve-foxfires-1857.jpg` | Utagawa Hiroshige, *New Year's Eve Foxfires at the Changing Tree, Oji*, 1857, 30.1478.118, Brooklyn Museum; colours restored by trialsanderrors, through Wikimedia Commons, public domain. Paper margin trimmed. |
 | `author-profile.jpg` | The editor's portrait, used on the About page |
 | `time-memory-density`, `personality-polygenic`, `reading-two-paths` | Drawn for OmniPonder |
