@@ -35,8 +35,8 @@ sources:
     url: "https://www.thelatinlibrary.com/justinian/digest50.shtml"
   - text: "Igor Grossmann and Ethan Kross, \"Exploring Solomon's Paradox,\" Psychological Science, 2014"
     url: "https://pubmed.ncbi.nlm.nih.gov/24916084/"
-  - text: "Tate, on Briton Riviere's Sympathy"
-    url: "https://www.tate.org.uk/art/artworks/riviere-sympathy-n01566"
+  - text: "The Gospel of Luke, 15:11 to 32, on the son who comes home, King James Version"
+    url: "https://www.gutenberg.org/ebooks/10"
 ---
 
 In February 1903 a cadet named Franz Kappus opened a letter from Paris and read that nobody could help him.
@@ -93,9 +93,9 @@ But something here ought to worry us. If I give you the words that I once needed
 
 I have a suspicion about those ten letters. Kappus was an officer for fifteen years and then a newspaper editor, a trade the last letter is glad he has escaped. He was not quite the man those letters imagine, and I wonder whether some of what he was sent had been written to another boy, in another school, and he only happened to live at the address. Damion Searls, who translated both halves of the correspondence, reads them more kindly, as answers to one particular person, and he knows them better than I do.
 
-Kind people run into this all the time. We sit up all night with a friend who longs to be left alone, because once, when it mattered, nobody sat up with us. What helps is to remember that we don't know. Briton Riviere painted a small girl in some trouble on the stairs, and a white dog who has put his chin on her shoulder. He has no advice. He has come as close as he can get, and there he stays.
+Kind people run into this all the time. We sit up all night with a friend who longs to be left alone, because once, when it mattered, nobody sat up with us. What helps is to remember that we don't know. In old age Rembrandt painted the son who comes home with nothing. In the story the boy has a speech ready. The father doesn't know yet where the boy has been. He has laid both hands on his back, and the questions can wait.
 
-![A small girl in a blue dress sits on the stairs, her chin in her hand, and a white dog leans his head on her shoulder](/images/art/riviere-sympathy-1878.jpg) *Briton Riviere, Sympathy. Tate, London. Public domain.*
+![An old man in a red cloak lays both hands on the back of his kneeling son](/images/art/rembrandt-prodigal-son-1668.jpg) *Rembrandt, The Return of the Prodigal Son, about 1668, detail. Hermitage Museum. Public domain.*
 
 Rilke did not know either. "Whether my letters can really be a help, I often doubt," he wrote in the ninth. "Do not say: Yes, they are." And Kappus kept them for more than twenty years, and then had them printed, and people have been reading them ever since.
 
