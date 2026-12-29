@@ -246,7 +246,25 @@ function AtTheStove() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, AtTheStove, Cat]
+/** A small child sitting on the floor before a framed picture that was never hung. */
+function PictureOnTheFloor() {
+  return (
+    <>
+      <path className={PERSON} d="M29.500 0h1v19h-1z" />
+      <path className="fill-moon" d="M27.200 19h5.600l.6 2.500a3.400 3.400 0 1 1-6.800 0z" />
+      <path className={PERSON} fillRule="evenodd" d="m33.500 43.500 21-2L57 75l-20.500 1zM36.700 46.500l2.500 26.600 14.300-.7-1.900-27.300z" />
+      <path className={PAGE} d="m36.700 46.500 14.900-1.400 1.900 27.300-14.300.7z" />
+      <path className={PERSON} d="m38.300 63.800 5.200-6.800 3.700 4 2.600-3.200 3 3.700.7 10.900-14.300.7z" opacity=".55" />
+      <path className={PERSON} d="M46.600 49.700a2.300 2.300 0 1 1 0 4.600 2.300 2.300 0 0 1 0-4.600z" opacity=".55" />
+      <path className={PERSON} d="M0 76h60v4H0z" />
+      <path className={PERSON} d="M16.500 49.500q5.200.2 5.300 5.400 0 5-4.900 5.200-3.300 0-4.700-2.700-1.600.6-2.900-.4 1.500-.5 1.900-2.200.2-5 5.300-5.300z" />
+      <path className={PERSON} d="M14.500 59h4v3.500h-4z" />
+      <path className={PERSON} d="M13.800 61.200h4.800q3 .5 3.600 3.400l.8 3.600 5.200 1.200-.5 2-6.300-1 .4 2.200 9.200.7q1.500.4 1.500 2.900H10.300q-1.300-8 .3-12.500.9-2.200 3.200-2.500z" />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, AtTheStove, PictureOnTheFloor, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]

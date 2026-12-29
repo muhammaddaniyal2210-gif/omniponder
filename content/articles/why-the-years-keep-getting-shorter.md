@@ -79,7 +79,7 @@ Here the subject stops being a curiosity. In the middle of the first century, Se
 
 We usually hear that as a scolding for the idle. But Seneca's targets were the busy. He meant the men with full days, who gave an hour to everyone who asked for one and were astonished, at the end, to find that nothing was left. Their time had been spent with nobody at home to spend it.
 
-Put him beside James and the result is uncomfortable. The years that vanished did not vanish because they were empty. Many of them were crowded. They vanished because we went through them expecting each thing before it came, and so never quite looked at it. You drove home and can't remember the road. You let [a machine read the report for you](/article/the-machine-can-read-for-you) and can't remember what it said. You read a child a story, and the words came out in the right order while you thought about something else.
+Put him beside James and the result is uncomfortable. The years that vanished did not vanish because they were empty. Many of them were crowded. They vanished because we went through them [expecting each thing before it came](/article/why-does-it-feel-like-my-life-hasnt-started), and so never quite looked at it. You drove home and can't remember the road. You let [a machine read the report for you](/article/the-machine-can-read-for-you) and can't remember what it said. You read a child a story, and the words came out in the right order while you thought about something else.
 
 When someone says the years are flying, they may be telling you about their attention.
 

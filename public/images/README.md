@@ -48,5 +48,7 @@ reserved frame. Fix it before publishing.
 | `art/van-gogh-gauguins-chair-1888.jpg` | Vincent van Gogh, *Gauguin's Chair* (*De stoel van Gauguin*), 1888, s0048V1962, Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation); Wikimedia Commons, public domain. Edges trimmed. |
 | `art/vallotton-woman-searching-cupboard-1901.jpg` | Félix Vallotton, *Woman Searching through a Cupboard* (*Femme fouillant dans un placard*), 1901, private collection; copy from The Eclectic Light Company, public domain (the painter died in 1925). Edges trimmed. |
 | `art/vermeer-woman-reading-letter-1663.jpg` | Johannes Vermeer, *Woman Reading a Letter* (*Brieflezende vrouw*), about 1663, SK-C-251, Rijksmuseum, Amsterdam (on loan from the City of Amsterdam, A. van der Hoop Bequest); Rijksmuseum through Wikimedia Commons, CC0. |
+| `art/friedrich-woman-at-window-1822.jpg` | Caspar David Friedrich, *Woman at a Window* (*Frau am Fenster*), 1822, A I 918, Alte Nationalgalerie, Berlin; Google Art Project through Wikimedia Commons, public domain |
+| `art/ancher-sunlight-blue-room-1891.jpg` | Anna Ancher, *Sunlight in the Blue Room* (*Solskin i den blå stue*), 1891, Skagens Museum; Google Art Project through Wikimedia Commons, public domain (the painter died in 1935) |
 | `author-profile.jpg` | The editor's portrait, used on the About page |
 | `time-memory-density`, `personality-polygenic`, `reading-two-paths` | Drawn for OmniPonder |
