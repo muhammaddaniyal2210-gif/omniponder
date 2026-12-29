@@ -64,7 +64,7 @@ worked out from the text.
 
 ## Keeping the reader
 
-- Short paragraphs, with one idea in each. Vary the length.
+- One idea in each paragraph. Let some run long and let some be a single line.
 - Headings that raise a question or make a claim. Avoid labels such as "Background".
 - Two or three `==highlights==` and one `[pull]` line per essay.
 - One or two images, each earning its place.
@@ -111,10 +111,39 @@ aloud and take out:
 - "quietly", "genuinely", "profound", "delve", "tapestry", "testament", "vibrant",
   "in conclusion", "navigate the complexities", "in today's fast-paced world"
 - endings that repeat the essay back to the reader
+- the same shape as the last essay. Lay the newest three side by side before writing. If
+  they open the same way, turn to the picture at the same place, or leave the reader with
+  the same kind of last line, build this one differently.
 
 What should be there instead: a sentence that surprises, plain objects (a front door
 key, a grocery aisle), uneven rhythm, an opinion that costs something, and an
 objection the writer could not fully answer.
+
+**Let every essay move in its own way** (measured on 29 December 2026). Set beside
+Chesterton's and Virginia Woolf's, our first ten essays were too alike. Nearly every sentence
+was short, nearly every paragraph was the same size, and more and more paragraphs ended on a
+small hard line. A reader feels that by the third essay without knowing why. So:
+
+- Before writing, decide how this one moves: an unbroken memory, a letter, a quarrel between
+  two people, a walk, one long thought. Do not use the way the last one moved.
+- Let the mind run. When somebody is remembering, longing, or making excuses, give them one
+  long sentence that carries it all, thirty or fifty words, and be sure it reads aloud
+  easily. Aim for about one sentence in ten.
+- Give one paragraph the room to go past 130 words, where the thought deserves it. Never the
+  opening, and never past 150: that fills a phone screen.
+- A long sentence turns on "because", "though", "when" or "who". One that is only strung
+  together with "and" is a list, and three of them in an essay is a new bad habit.
+- No more than one paragraph in six ends on a line of nine words or fewer.
+- "You" is a choice and no longer the habit. An essay can belong to "I", to "we", or to one
+  person in a story.
+
+- Leave these alone for a while. A reader who took three essays in one evening heard them in
+  every one: granting an objection in a tail ("and I have", "and I can't"); highlighted lines
+  made of two halves joined by "and"; a study that arrives on cue with "Some years ago"; "I
+  can't prove it" near the end; turning the reader from one person in the story into the
+  other; an unnamed man in the first paragraph who is named in the second.
+
+These serve the reader's ear. Never bend a good sentence to satisfy a number.
 
 **No strange or clumsy line reaches the owner or a reader** (his rule, 28 December 2026).
 He does not proofread; finding the weak sentence is the writer's job. Before any page or
