@@ -3,6 +3,7 @@ title: "The Life You Said No To"
 seoTitle: "What If I Made the Wrong Decision? The Life You Didn't Live"
 excerpt: "A man in Copenhagen had a cupboard made for the life he had turned down. Most of us keep one like it, and wonder at night if we made the wrong decision."
 date: "2026-12-26"
+updated: "2026-12-29"
 image: "/images/art/hammershoi-open-doors-1911.jpg"
 imageAlt: "Tall white doors stand open to a dim farther room with a closed piano, and a dark table stands in the way."
 imageFocus: 60
@@ -37,7 +38,7 @@ sources:
 
 A man in Copenhagen once had a cupboard made for a woman he had refused to marry.
 
-It was rosewood, and built to his own design. He was particular about one thing. It was to have no shelves.
+It was rosewood, and built to his own design, and he was particular that it should have no shelves.
 
 She had fought to keep him. She would thank him all her life, she said, if he would only let her stay, even if she had to live in a little cupboard. He left her all the same. Then, with those words of hers in mind, he had the cupboard built. Nobody can stand in a cupboard that has shelves.
 
@@ -53,7 +54,7 @@ Perhaps you said no to someone, or yes. You got on the plane, or you let the pho
 
 ![A painting of a dim grey room. Tall white doors stand open on both sides, and through them there is a farther room with a small dark picture on the wall and a closed piano beneath it. A large polished table stands in front of the opening](/images/art/hammershoi-open-doors-1911.jpg) *Vilhelm Hammershøi, a living room with its double doors open to a farther room and a closed piano, 1911. SMK, National Gallery of Denmark. Public domain.*
 
-The doors are open as far as they will go. You can see right through to the other room, where there is a piano with its lid down. And somebody has left a table standing just where you would have to walk.
+The doors are open as far as they will go. You can see right through to the other room, where there is a piano with its lid down, and somebody has left a table standing just where you would have to walk.
 
 There was a piano in Kierkegaard's story too. One day he asked Regine to play for him, as she often did. Then he took the music book, shut it, threw it down on the piano and said: what do I care about music? It is you I am looking for. I have been looking for you for two years.
 
@@ -65,7 +66,7 @@ The first thing to notice about the other life is that the weather is always goo
 
 Of course it is beautiful. It has never had to happen.
 
-Ten years after he left her, Kierkegaard and Regine were passing each other on the paths outside the city, morning after morning, and neither of them said a word. He made notes on the hour and the direction of the wind.
+Ten years after he left her, Kierkegaard and Regine were passing each other on the paths outside the city, morning after morning, and neither of them said a word, though he made notes on the hour and the direction of the wind.
 
 ![A painting of a wide shore under a pink summer sky. Tall poplars stand in rough grass on the left, the water holds the colour of the sky, and far off on a low point there are a few pale buildings and a small red sail](/images/art/kobke-limekiln-shore-1837.jpg) *Christen Købke, the shore by the limekiln outside Copenhagen, 1837. SMK, National Gallery of Denmark. Public domain.*
 
@@ -73,7 +74,7 @@ This is that shore, painted in the year they met. In 1851 she used to come walki
 
 The next words are: "But I dare not." In November 1849 he did dare, in a letter to her husband, and the answer was no. So he never heard her say something ordinary about the wind, with a cold in her nose. Some of the weight would have gone. What he carried home every morning was everything that might have been said. ==A life you have lived weighs what it weighs. A life you have only imagined can weigh anything.==
 
-He never put it down. When he died, a letter was found locked in his desk, leaving her whatever he owned. To him, he explained, an engagement had always been as binding as a marriage, so it should all go to her as if she had been his wife. She had been another man's wife for eight years. The offer was declined. She asked for her letters and a few small things.
+He never put it down. When he died, a letter was found locked in his desk, leaving her whatever he owned. To him, he explained, an engagement had always been as binding as a marriage, so it should all go to her as if she had been his wife. She had been another man's wife for eight years, and the offer was declined. She asked for her letters and a few small things.
 
 ## The Stranger in the Other Kitchen
 
@@ -91,27 +92,27 @@ And if you could take the decision back, what would you have to hand in for it? 
 
 Some people have no such door to stop at. And for some the other life is only the one in which somebody is still alive, or was never hurt. I won't tell them that it was for the best.
 
-Nobody should have told Regine that, either. As far as anyone can tell, Kierkegaard had decided that a man as sad as he was, and as sure that God was against it, should not be anybody's husband. To make her let go of him he played the scoundrel. She asked him to kiss her. He did, he says, "but without passion." Then he spent his nights crying in bed, and by day he was wittier than ever. A year and a half later he wrote in his journal: "If I had had faith, I would have stayed with Regine." A few lines further down he says that, humanly speaking, he had been in the right. Before that summer was out she had promised herself to someone else.
+Nobody should have told Regine that, either. As far as anyone can tell, Kierkegaard had decided that a man as sad as he was, and as sure that God was against it, should not be anybody's husband, and to make her let go of him he played the scoundrel. She asked him to kiss her. He did, he says, "but without passion." Then he spent his nights crying in bed, and by day he was wittier than ever. A year and a half later he wrote in his journal: "If I had had faith, I would have stayed with Regine." A few lines further down he says that, humanly speaking, he had been in the right. Before that summer was out she had promised herself to someone else.
 
 What could anyone have said to him?
 
-In the book that had just made his name, one of his invented authors announces: "Marry, and you will regret it; do not marry, and you will also regret it." It is a joke, and I know of no more useful sentence on the matter. Some regret was waiting whichever way you turned. So the ache alone can't tell you that you chose wrongly. Some of it would have found you at the other address.
+In the book that had just made his name, one of his invented authors announces: "Marry, and you will regret it; do not marry, and you will also regret it." It is a joke, and I know of no more useful sentence on the matter. Some regret was waiting whichever way you turned, so the ache alone can't tell you that you chose wrongly. Some of it would have found you at the other address.
 
 There is a cleverer comfort, which says that the decision was never yours. Your [blood and your childhood](/article/no-gene-for-who-you-are) and the weather that week had settled it before you opened your mouth, and you could not have done otherwise. For all I know it is true, and it has never consoled me. ==We would rather have been wrong than have been nobody at all.==
 
-It hurts because you were there. Your life has hung on ten thousand other turnings, a later bus, a wrong number, and you don't lose an hour's sleep over any of them. You lie awake over the one where you remember the door handle in your hand.
+It hurts because you were there. A life hangs on ten thousand other turnings, a later bus, a wrong number, and nobody loses an hour's sleep over any of them. You lie awake over the one where you remember the door handle in your hand.
 
-So be fair to whoever was holding it. Everybody knows Kierkegaard's remark that life has to be understood backwards but lived forwards. The rest is quoted less often. We can never properly understand it while we are in it, he goes on, because we can never come to a complete stop and look back. You are putting a person on trial for what they did in the dark, and you have brought a lamp.
+So be fair to whoever was holding it. Everybody knows Kierkegaard's remark that life has to be understood backwards but lived forwards. The rest is quoted less often, that we can never properly understand it while we are in it, because we can never come to a complete stop and look back. You are putting a person on trial for what they did in the dark, and you have brought a lamp.
 
 [pull] You lie awake over the one where you remember the door handle in your hand.
 
-If somebody else was hurt by it, thinking won't mend that. If they are alive there may still be a door to knock at, and it may not open. If they are dead there is no door, and I have nothing clever to say about that. But nobody in the other life needs an apology from you.
+If somebody else was hurt by it, thinking won't mend that. There may still be a door to knock at, though it may not open. But nobody in the other life needs an apology from you.
 
 ## What She Said
 
 On the 17th of March 1855, Regine hurried out of her flat to look for him. Her husband had been made governor of the Danish West Indies, and they were leaving that day. She and Kierkegaard had not spoken for more than thirteen years. She found him in the street, and as she passed him she said, in a low voice, "God bless you. May all go well with you."
 
-Nobody knows what he thought. I think more about her. The no had never been hers. He had said it for both of them. Here was her whole other life, coming towards her along a Copenhagen street in a broad-brimmed hat. She didn't run from it, and she didn't ask it to explain itself. She wished it well. They did not meet again, and he died that November.
+Nobody knows what he thought. I think more about her. The no had never been hers. He had said it for both of them, and here was her whole other life, coming towards her along a Copenhagen street in a broad-brimmed hat. She didn't run from it, and she didn't ask it to explain itself. She wished it well. They did not meet again, and he died that November.
 
 Yours will come round a corner one of these mornings, as it always does, looking exactly as young as on [the day you left it](/article/does-the-past-still-exist). You might try what she did.
 

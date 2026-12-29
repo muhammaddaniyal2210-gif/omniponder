@@ -19,7 +19,7 @@ faq:
     answer: "Yes, and it often begins in childhood. In studies in Japan, about three university students in ten remembered being struck by a question like it, and in small groups of younger pupils it was nearer six in ten. The psychologist who gathered the studies thinks that many of us have the moment and later forget it."
 sources:
   - text: "Jean Paul, Selberlebensbeschreibung, written in 1818 and 1819, in German; the lines about the doorway are given here in our own translation"
-    url: "https://projekt-gutenberg.org/authors/jean-paul/books/selberlebensbeschreibung/chapter/5"
+    url: "https://projekt-gutenberg.org/authors/jean-paul/books/jean-paul-selberlebensbeschreibung/chapter/5"
   - text: "Tsuneo Watanabe, \"From Spiegelberg's 'I-am-me' Experience to the Solipsistic Experience,\" Encyclopaideia, 2011"
     url: "https://researchmap.jp/read0027589/published_papers/2928283/attachment_file.pdf"
   - text: "Ludwig Wittgenstein, Tractatus Logico-Philosophicus, 5.631, on a book called The World as I Found It"

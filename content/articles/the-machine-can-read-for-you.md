@@ -3,7 +3,7 @@ title: "The Machine Can Read for You. That's the Problem"
 seoTitle: "Is AI Making Us Dumber? Plato's Old Warning"
 excerpt: "An AI can do your reading and hand you the conclusion. Plato feared something similar 2,400 years ago. This time, the part you skip is the thinking itself."
 date: "2026-09-08"
-updated: "2026-12-24"
+updated: "2026-12-29"
 image: "/images/reading-library-of-congress.jpg"
 imageAlt: "The Main Reading Room of the Library of Congress."
 question: "If a machine reads for you, who is doing the thinking?"
@@ -43,17 +43,17 @@ For most of the time since, the trouble has been that so few people could get in
 
 ## You Were Never Meant to Read
 
-Speech comes by itself. Put a small child among people who talk and she will talk. Nobody has ever picked up reading that way. Writing is about five thousand years old, which is nothing in the life of a species, and for most of that time hardly anyone could do it. No part of the brain was made for the job.
+Speech comes by itself. Put a small child among people who talk and she will talk. Nobody has ever picked up reading that way. Writing is about five thousand years old, which is nothing in the life of a species, and for most of that time hardly anyone could do it, so no part of the brain was made for the job.
 
-What happens instead, as the neuroscientist Maryanne Wolf has spent her career describing, is that every reader builds the equipment. Regions that serve sight and speech and memory are wired together over years of practice, until marks on a page turn into a voice in the head. You did this. You have probably forgotten how hard it was.
+What happens instead, as the neuroscientist Maryanne Wolf has spent her career describing, is that every reader builds the equipment. Regions that serve sight and speech and memory are wired together over years of practice, until marks on a page turn into a voice in the head. You did this, and you have probably forgotten how hard it was.
 
-Two things follow. What has to be built again in every child can be lost in a generation without anyone deciding to lose it. And the most delicate part isn't recognising the words. It is what Wolf calls deep reading: drawing the inference, catching the contradiction, holding one thought still while another is brought up beside it. That part is built last, and I suspect it is the first to go.
+What has to be built again in every child can be lost in a generation without anyone deciding to lose it. And the most delicate part of it is what Wolf calls deep reading: drawing the inference, catching the contradiction, holding one thought still while another is brought up beside it. That part is built last, and I suspect it is the first to go.
 
 ## Hasn't Everyone Always Said This?
 
-They have, and an honest person should begin by admitting it. In Plato's *Phaedrus*, Socrates tells a story about the Egyptian god Theuth, who invents writing and brings it proudly to King Thamus. The king is not impressed. Your invention, he says, "will produce forgetfulness in the minds of those who learn to use it." And then the famous line: "You offer your pupils the appearance of wisdom, not true wisdom."
+They have. In Plato's *Phaedrus*, Socrates tells a story about the Egyptian god Theuth, who invents writing and brings it proudly to King Thamus. The king is not impressed. Your invention, he says, "will produce forgetfulness in the minds of those who learn to use it." And then the famous line: "You offer your pupils the appearance of wisdom, not true wisdom."
 
-We know about this warning because Plato wrote it down. The joke is old and still good. Thamus was wrong, or at any rate what we gained was worth far more than what we lost. After him came the alarms over print, novels, newspapers, the telephone and television. We are still here, and a good many more of us can read than could under the pharaohs.
+We know about this warning only because Plato wrote it down. And Thamus was wrong, or at any rate what we gained was worth far more than what we lost. After him came the alarms over print, novels, newspapers, the telephone and television. We are still here, and a good many more of us can read than could under the pharaohs.
 
 So anyone who says that this time is different owes you a reason. Here is mine.
 
@@ -73,19 +73,19 @@ There is a hint of the cost from the laboratory, though it should be handled wit
 
 Go back to the bishop's room. What was Ambrose doing that his visitors were so unwilling to disturb?
 
-He was staying with something difficult. That is most of it. A hard page resists you. You read it again, and for a while you are simply a person who does not understand. Then something gives. It can't be hurried, and nobody can do it on your behalf, any more than they can sleep for you.
+He was staying with something difficult, and that is most of it. A hard page resists you, and you read it again, and for a while you are simply a person who does not understand. Then something gives. It can't be hurried, and nobody can do it on your behalf, any more than they can sleep for you.
 
 ![The Main Reading Room of the Library of Congress in Washington, D.C., a vast domed circular hall lined with tiers of books, with readers seated at wooden desks radiating from the center beneath ornate arches and columns](/images/reading-library-of-congress.jpg) *The Main Reading Room of the Library of Congress, Washington, D.C. Photograph by Carol M. Highsmith; Library of Congress, dedicated to the public domain.*
 
-I would guess that he was also arguing. A good reader talks back. He objects in the margin, loses, and has to think again. It is one of the few ways we have of being changed by [somebody who has been dead for centuries](/article/does-the-past-still-exist).
+I would guess that he was also arguing. A good reader talks back. He objects in the margin, loses, and has to think again, and it is one of the few ways we have of being changed by [somebody who has been dead for centuries](/article/does-the-past-still-exist).
 
-Someone who can't sit with a hard page will find it hard to sit with a hard decision, because it is the same patience. That is where a private habit becomes a public matter. A people fed on good summaries won't sound ignorant. They may sound better informed than any people before them. What they will lack is a way of checking, and ==if you cannot test what you are told, you will end up believing whoever told you last.==
+Someone who can't sit with a hard page will find it hard to sit with a hard decision, because it is the same patience, and that is where a private habit becomes a public matter. A people fed on good summaries may sound better informed than any people before them. What they will lack is a way of checking, and ==if you cannot test what you are told, you may end up believing whoever told you last.==
 
 ## In Fairness to the Machine
 
 A great deal of reading deserves to be skipped. Nobody's soul was ever enlarged by the terms and conditions. A summary can also open a door for someone who reads slowly, or in a third language, or at the end of a twelve-hour shift, and it would be cheap to sneer at that. I am in no position to, in any case. This essay has told you what Plato said, and what Augustine saw, and so far you have taken my word for it. The books are listed at the foot of the page. I hope you will go and quarrel with them.
 
-So the question is only which reading is which. A rule that seems sound to me is this. If you need the fact, let the machine fetch it, and check it if it matters, because a wrong fact arrives in the same even voice as a right one. If you are going to hold the belief, do the reading. A summary can tell you what a book says. It can't tell you whether you agree, because you have not met the argument yet, and until you do there is nobody there to agree.
+So the question is only which reading is which. If you need the fact, let the machine fetch it, and check it if it matters, because a wrong fact arrives in the same even voice as a right one. If you are going to hold the belief, do the reading. A summary can tell you what a book says. It can't tell you whether you agree, because you have not met the argument yet, and until you do there is nobody there to agree.
 
 ## Who Is Doing the Thinking?
 
