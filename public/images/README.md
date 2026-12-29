@@ -50,5 +50,7 @@ reserved frame. Fix it before publishing.
 | `art/vermeer-woman-reading-letter-1663.jpg` | Johannes Vermeer, *Woman Reading a Letter* (*Brieflezende vrouw*), about 1663, SK-C-251, Rijksmuseum, Amsterdam (on loan from the City of Amsterdam, A. van der Hoop Bequest); Rijksmuseum through Wikimedia Commons, CC0. |
 | `art/friedrich-woman-at-window-1822.jpg` | Caspar David Friedrich, *Woman at a Window* (*Frau am Fenster*), 1822, A I 918, Alte Nationalgalerie, Berlin; Google Art Project through Wikimedia Commons, public domain |
 | `art/ancher-sunlight-blue-room-1891.jpg` | Anna Ancher, *Sunlight in the Blue Room* (*Solskin i den blå stue*), 1891, Skagens Museum; Google Art Project through Wikimedia Commons, public domain (the painter died in 1935) |
+| `art/kersting-man-reading-lamplight-1814.jpg` | Georg Friedrich Kersting, *Man Reading by Lamplight* (*Lesender Mann beim Lampenlicht*), 1814, no. 232, Kunst Museum Winterthur, Reinhart am Stadtgarten; Wikimedia Commons, public domain. Edges trimmed. |
+| `art/riviere-sympathy-1878.jpg` | Briton Riviere, *Sympathy*, N01566, Tate, London (presented by Sir Henry Tate); Wikimedia Commons, public domain (the painter died in 1920) |
 | `author-profile.jpg` | The editor's portrait, used on the About page |
 | `time-memory-density`, `personality-polygenic`, `reading-two-paths` | Drawn for OmniPonder |

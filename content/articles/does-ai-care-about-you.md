@@ -98,7 +98,7 @@ But if you do have somebody, think of the morning. Iona has told it all, and the
 
 ![A painting of a dark blue room at night. Moonlight lays the shadow of a tall window on the bare floor, and a man in a top hat sits at the window, hardly more than a shadow himself](/images/art/munch-night-saint-cloud-1890.jpg) *Edvard Munch, Night in Saint-Cloud, 1890. National Museum, Oslo. Public domain.*
 
-It takes a while to find the man in the top hat, at the edge of the window, and then you might take him for the loneliest man in Europe. But the museum thinks he may be a friend, a Danish poet. The room was Munch's, and his father had died about a month before he moved into it. So perhaps we have been sorry for the wrong person. The one in trouble may be the one we can't see, the painter, and the man in the hat has come to sit up with him.
+It takes a while to find the man in the top hat, at the edge of the window, and then you might take him for the loneliest man in Europe. But the museum thinks he may be a friend, a Danish poet. The room was Munch's, and his father had died about a month before he moved into it. So perhaps we have been sorry for the wrong person. The one in trouble may be the one we can't see, the painter, and the man in the hat has come to [sit up with him](/article/why-can-i-comfort-others-but-not-myself).
 
 I don't know that it was so, but I would like it to be.
 

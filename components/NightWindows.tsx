@@ -264,7 +264,28 @@ function PictureOnTheFloor() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, AtTheStove, PictureOnTheFloor, Cat]
+/** Somebody sitting with a bowed head, and a friend standing behind with a hand on their shoulder. */
+function HandOnTheShoulder() {
+  return (
+    <>
+      <path className={PERSON} d="M14.500 0h1v19h-1z" />
+      <path className="fill-moon" d="M8 27q1-8 7-8t7 8z" />
+      <path className={PERSON} d="M30.500 49.500H33V80h-2.500zM15 66h18v3H15zM15.500 69H18v11h-2.500z" opacity=".55" />
+      <circle className={PERSON} cx="17.600" cy="46.200" r="5.300" />
+      <path className={PERSON} d="m20.300 50.600 2-3.200q3.300 1 5.200 3.600l-3.500 3z" />
+      <path className={PERSON} d="M22.500 49.500q5.800-.6 7 5.500L30 63q0 4-4 4H14.500l-.6 13H9.300l.5-14q.2-4 4.200-4h7z" />
+      <path className={PERSON} d="m23.500 53-7.200 6.800-4.300 1 .5 2.400 5.300-.8 8-6.400z" />
+      <circle className={PERSON} cx="42" cy="31" r="5.500" />
+      <path className={PERSON} d="M39.700 35h4.800v5h-4.800z" />
+      <path
+        className={PERSON}
+        d="M40 38.500h5q5.200.6 5.600 6.500L51.500 62l-1.600.4L50.500 80h-4.700l-1.500-16h-1L42.500 80h-4.700l-.8-23 .3-9.500-9 4.300-1.300-2.600 8.600-7.600q2-2.600 4.400-3.100z"
+      />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, AtTheStove, PictureOnTheFloor, HandOnTheShoulder, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]
