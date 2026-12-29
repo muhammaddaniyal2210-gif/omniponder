@@ -51,6 +51,6 @@ reserved frame. Fix it before publishing.
 | `art/friedrich-woman-at-window-1822.jpg` | Caspar David Friedrich, *Woman at a Window* (*Frau am Fenster*), 1822, A I 918, Alte Nationalgalerie, Berlin; Google Art Project through Wikimedia Commons, public domain |
 | `art/ancher-sunlight-blue-room-1891.jpg` | Anna Ancher, *Sunlight in the Blue Room* (*Solskin i den blå stue*), 1891, Skagens Museum; Google Art Project through Wikimedia Commons, public domain (the painter died in 1935) |
 | `art/kersting-man-reading-lamplight-1814.jpg` | Georg Friedrich Kersting, *Man Reading by Lamplight* (*Lesender Mann beim Lampenlicht*), 1814, no. 232, Kunst Museum Winterthur, Reinhart am Stadtgarten; Wikimedia Commons, public domain. Edges trimmed. |
-| `art/rembrandt-prodigal-son-1668.jpg` | Rembrandt, *The Return of the Prodigal Son*, about 1668, detail (father and son), State Hermitage Museum, Saint Petersburg; Google Art Project, Wikimedia Commons, public domain |
+| `art/friedrich-moonrise-over-the-sea-1822.jpg` | Caspar David Friedrich, *Moonrise over the Sea* (*Mondaufgang am Meer*), 1822, Alte Nationalgalerie, Berlin; Google Art Project, Wikimedia Commons, public domain |
 | `author-profile.jpg` | The editor's portrait, used on the About page |
 | `time-memory-density`, `personality-polygenic`, `reading-two-paths` | Drawn for OmniPonder |
