@@ -84,7 +84,9 @@ that "Comment" in the menu still leads to a way of writing to him.
 text column is `42rem`; diagrams and pull-outs may use the space to its right.
 Paintings and photographs all share one frame: the width of the text column (tall ones
 `28rem`), never taller than the screen, with soft corners (`--radius-picture`). The owner
-asked for this. Everything else keeps sharp corners. No shadows.
+asked for this. In the homepage list every question has its painting beside it, cut to 16:10
+where `imageFocus` says, with the poetic title under the question in italics. Everything
+else keeps sharp corners. No shadows.
 
 **The sky.** Every night ground has stars (`components/Stars.tsx`), placed by hand
 so that none sits behind a word; move them if the words move. The moon over the

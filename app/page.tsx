@@ -112,18 +112,34 @@ export default async function HomePage() {
                 <li key={essay.slug} className="border-rule border-b last:border-b-0">
                   <Link
                     href={`/article/${essay.slug}`}
-                    className="group grid gap-x-12 gap-y-2 py-7 md:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] md:items-baseline"
+                    className="group grid gap-x-12 gap-y-5 py-9 md:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] md:items-center lg:gap-x-16"
                   >
-                    <h3 className="text-ink decoration-rust font-serif font-medium tracking-[-0.03em] text-[1.75rem] leading-[1.18] text-balance decoration-2 underline-offset-[0.16em] group-hover:underline sm:text-[2.25rem]">
-                      {essay.question}
-                    </h3>
-                    <p className="text-ink-muted text-[0.9375rem] leading-relaxed">
+                    {essay.image && (
+                      <Image
+                        src={essay.image}
+                        alt=""
+                        width={essay.imageWidth}
+                        height={essay.imageHeight}
+                        sizes="(min-width: 768px) 20rem, 100vw"
+                        // Cut where the essay's share picture is cut, so no face is lost.
+                        style={{ objectPosition: `50% ${essay.imageFocus}%` }}
+                        className={`${imageClass(essay.image)} aspect-[16/10] h-auto w-full object-cover`}
+                      />
+                    )}
+                    <div>
+                      <h3 className="text-ink decoration-rust font-serif font-medium tracking-[-0.03em] text-[1.75rem] leading-[1.18] text-balance decoration-2 underline-offset-[0.16em] group-hover:underline sm:text-[2.25rem]">
+                        {essay.question}
+                      </h3>
                       {essay.question !== essay.title && (
-                        <span className="text-ink-soft block">{essay.title}</span>
+                        <p className="text-ink-soft mt-3 font-serif text-xl leading-snug italic text-pretty">
+                          {essay.title}
+                        </p>
                       )}
-                      {essay.topic},{' '}
-                      <span className="whitespace-nowrap">{essay.readingTime}-minute read</span>
-                    </p>
+                      <p className="text-ink-muted mt-3 text-[0.9375rem]">
+                        {essay.topic},{' '}
+                        <span className="whitespace-nowrap">{essay.readingTime}-minute read</span>
+                      </p>
+                    </div>
                   </Link>
                 </li>
               ))}
