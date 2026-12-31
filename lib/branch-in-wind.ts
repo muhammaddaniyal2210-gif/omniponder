@@ -142,7 +142,8 @@ export function moveInWind(
   let frame = 0
   let stopped = false
   let shown = false
-  let sharper: (() => void) | undefined
+  /** Pictures the graphics chip does not have yet. Until it has both, the still ones stay. */
+  const waiting = new Map<number, HTMLImageElement>()
 
   /** One of the two is seen: the moving branch, or the picture of it. */
   function show(isMoving: boolean) {
@@ -154,14 +155,16 @@ export function moveInWind(
 
   async function start() {
     if (stopped) return
-    if (frame) return sharper?.()
+    waiting.set(0, picture)
+    if (frame) return
     try {
       behind.src ||= BEHIND
-      await behind.decode()
+      await Promise.all([behind.decode(), picture.decode()])
     } catch {
       return
     }
     if (stopped || frame) return
+    waiting.set(1, behind)
     const gl = canvas.getContext('webgl', { antialias: false, depth: false, powerPreference: 'low-power' })
     const program = gl && compile(gl)
     if (!gl || !program) return
@@ -174,22 +177,29 @@ export function moveInWind(
     gl.vertexAttribPointer(corner, 2, gl.FLOAT, false, 0, 0)
 
     gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true)
-    for (const [unit, name, source] of [
-      [0, 'branch', picture],
-      [1, 'behind', behind],
-    ] as const) {
+    for (const [unit, name] of ['branch', 'behind'].entries()) {
       gl.activeTexture(gl.TEXTURE0 + unit)
       gl.bindTexture(gl.TEXTURE_2D, gl.createTexture())
-      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, source)
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE)
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE)
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR)
       gl.uniform1i(gl.getUniformLocation(program, name), unit)
     }
-    sharper = () => {
-      gl.activeTexture(gl.TEXTURE0)
-      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, picture)
+    const given = new Set<number>()
+
+    /** Safari can refuse a picture it has not unpacked, and would then draw a black box. */
+    function handOver(gl: WebGLRenderingContext) {
+      while (gl.getError() !== gl.NO_ERROR && !gl.isContextLost());
+      for (const [unit, source] of waiting) {
+        gl.activeTexture(gl.TEXTURE0 + unit)
+        gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, source)
+        if (gl.getError() !== gl.NO_ERROR) continue
+        waiting.delete(unit)
+        given.add(unit)
+      }
+      return given.size === 2
     }
+
     const time = gl.getUniformLocation(program, 'time')
     const windNow = gl.getUniformLocation(program, 'wind')
 
@@ -205,6 +215,7 @@ export function moveInWind(
       const width = Math.round(canvas.clientWidth * sharpness)
       const height = Math.round(canvas.clientHeight * sharpness)
       if (!width || gl.isContextLost()) return show(false)
+      if (waiting.size && !handOver(gl)) return show(false)
       if (canvas.width !== width || canvas.height !== height) {
         canvas.width = width
         canvas.height = height
