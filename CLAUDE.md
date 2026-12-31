@@ -70,9 +70,10 @@ wide tracking, no labels stacked above headings.
 
 **Links that invite.** The way into an essay is `components/LitLink.tsx`: a piece
 of night wall with one window lit, saying "Come in, the light is on". The list of
-essays is called "Night Thoughts" in the menu and footer: a name, so it keeps both
-capitals. The owner chose it himself, after turning down "Essays", "Night questions"
-and a dozen others. He also found "Read the essay" and "More questions" too casual.
+essays is called "Aporia" in the menu and footer: the Greek word for the moment when a
+question leaves no way through. The owner chose it on 31 December 2026 in place of "Night
+Thoughts", his own earlier choice after turning down "Essays", "Night questions" and a
+dozen others. He also found "Read the essay" and "More questions" too casual.
 Suggest new wording for menus, buttons and headings, and wait for his yes.
 
 **The footer asks for one thing:** "Subscribe on Substack", the only filled lamp button

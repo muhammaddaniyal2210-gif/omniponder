@@ -133,7 +133,7 @@ export default async function HomePage() {
                 href="/archive"
                 className="text-ink decoration-rule-strong hover:decoration-ink mt-8 inline-block text-[0.9375rem] font-medium underline underline-offset-4"
               >
-                All the Night Thoughts
+                All of Aporia
               </Link>
             )}
           </section>

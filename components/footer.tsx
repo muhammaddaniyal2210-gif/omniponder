@@ -5,7 +5,7 @@ import Stars from '@/components/Stars'
 import WhenSeen from '@/components/WhenSeen'
 
 const links = [
-  { label: 'Night Thoughts', href: '/archive' },
+  { label: 'Aporia', href: '/archive' },
   { label: 'About', href: '/about' },
 ]
 
