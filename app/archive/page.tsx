@@ -8,9 +8,10 @@ import { categoryDescription } from '@/lib/categories'
 import { essayIndexSchema } from '@/lib/structured-data'
 import { absoluteUrl, pageAlternates, siteConfig } from '@/lib/site'
 
-const title = 'Philosophy Essays: Every Question So Far'
+// The wording people type. The essays below each answer one such question.
+const title = 'Deep Philosophical Questions That Keep You Up at Night'
 const description =
-  'Every OmniPonder essay, listed by the question it answers: the philosophy of life, free will, right and wrong, being human beside AI, and metaphysics.'
+  'Deep philosophical questions about life, time, free will, right and wrong, and AI. Each has an essay of its own. Begin with one you have already asked yourself.'
 
 export const metadata: Metadata = {
   title,

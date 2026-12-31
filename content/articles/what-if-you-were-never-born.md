@@ -1,6 +1,6 @@
 ---
 title: "The World That Never Learned Your Name"
-seoTitle: "What If You Were Never Born? The World Without You"
+seoTitle: "What If I Was Never Born? The World Without You"
 excerpt: "If you had never been born, the wind would still come and the people you love would still be laughing in the kitchen. What, if anything, would be missing?"
 date: "2026-12-24"
 updated: "2026-12-29"

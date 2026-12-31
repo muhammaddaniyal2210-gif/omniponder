@@ -52,7 +52,7 @@ A psychologist in Japan has spent years gathering such moments. One young woman 
 
 A child who asks it aloud is probably asking somebody busy, and they say what people say. Because you are you. Now eat your supper.
 
-The grown-up answer takes longer. My mother met my father, on a day when either of them might have stayed at home, and of all the children who could have come of it, the one who came had this face and this temper. All of that is true, and it is a wonder, but it only explains why there is such a person. It doesn't tell me why that person is me. Somebody with my face could be sitting here now, laughing my laugh, and not be me. I could have been a fisherman's daughter in some other century, or nobody at all. What settled it?
+The grown-up answer takes longer. My mother met my father, on a day when either of them might have stayed at home, and of all the children who could have come of it, the one who came had [this face and this temper](/article/no-gene-for-who-you-are). All of that is true, and it is a wonder, but it only explains why there is such a person. It doesn't tell me why that person is me. Somebody with my face could be sitting here now, laughing my laugh, and not be me. I could have been a fisherman's daughter in some other century, or nobody at all. What settled it?
 
 Here a philosopher comes in and asks what I think I am picturing. Was I waiting somewhere, before I was born, for a body to be handed out? Nobody was waiting. I am this person all the way through, so who else would I be? I might as well ask why Tuesday is not Friday.
 

@@ -82,7 +82,7 @@ Aristotle came near to this without knowing what a gene was. "Neither by nature,
 
 ## But Who Chose the Chooser?
 
-Very well, says the determinist. The genes only tilted you, and your choices did the rest. But where did the choosing come from? The will that resisted your temper was also made out of genes and childhood, and you picked neither. You can't have chosen the self that does the choosing, because there would have to be an earlier self to choose it, and another one before that. The philosopher Galen Strawson has pressed this argument for decades, and I have not found a clean way out of it. There was never a moment when any of us stood outside every influence and picked, and if that is what freedom means, no one has ever had any.
+Very well, says the determinist. The genes only tilted you, and your choices did the rest. But where did the choosing come from? The will that resisted your temper was also made out of genes and childhood, and you picked neither. You can't have chosen the self that does the choosing, because there would have to be an earlier self to choose it, and another one before that. The philosopher Galen Strawson has pressed this argument for decades, and I have not found a clean way out of it. There was never a moment when any of us [stood outside every influence and picked](/article/why-am-i-me-and-not-someone-else), and if that is what freedom means, no one has ever had any.
 
 But it is an odd thing to want. When we say that a woman has become patient, we mean that she noticed her temper, disliked what it did to people, and worked on it for years, and that there is now a small space between the insult and the answer where there used to be none. She had reasons for doing it, and the reasons had causes. The work was still done, and she was the one who did it.
 
@@ -96,7 +96,7 @@ A genetic score will be offered in the same spirit, with far better science behi
 
 ## So How Much Did You Choose?
 
-Less than you would like, and more than Prospero thought. You did not choose [to be born](/article/what-if-you-were-never-born), or the slope, or the house, or the decade, or the people who first taught you what to be afraid of. What you have had a hand in is what was done with all that, and it was mostly done in moments too small to remember. ==Each time you went against your own grain and it held, the person you are moved a little.==
+Less than you would like, and more than Prospero thought. You did not choose [to be born](/article/what-if-you-were-never-born), or the slope, or the house, or the decade, or the people who first taught you what to be afraid of. What you have had a hand in is what was done with all that, and it was mostly done in [moments too small to remember](/article/doing-the-right-thing-when-no-one-is-watching). ==Each time you went against your own grain and it held, the person you are moved a little.==
 
 Caliban, as it happens, gets the last word on this. Near the end of the play, when Prospero has finished with him and sends him off to tidy the cell, the born devil says something nobody has prepared us for. "I'll be wise hereafter," he says, "and seek for grace."
 

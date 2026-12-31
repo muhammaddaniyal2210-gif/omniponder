@@ -121,6 +121,6 @@ Hardy had come close to this long before he opened Einstein, in a poem about goi
 > Everything glowed with a gleam;  
 > Yet we were looking away!
 
-It is usually read as a regret, and I suppose it was one. I am less sure. The woman in Harriet Backer's picture has the light all over her hands, and she isn't looking at it, because she is looking at her work. It takes somebody out in the road to see how bright that window is.
+It is usually read as [a regret](/article/you-never-know-when-its-the-last-time), and I suppose it was one. I am less sure. The woman in Harriet Backer's picture has the light all over her hands, and she isn't looking at it, because she is looking at her work. It takes somebody out in the road to see how bright that window is.
 
 It is evening where you are, or it soon will be. There is a light on somewhere in the house. Years from now somebody is going to stop in the middle of an errand and wonder where this evening went, with that light on and you in it. They will think of it as gone. If you could reach them, you could tell them. It's here. The food is getting cold, and somebody has called you twice.

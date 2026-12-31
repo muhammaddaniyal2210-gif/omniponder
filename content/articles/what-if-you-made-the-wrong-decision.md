@@ -3,7 +3,7 @@ title: "The Life You Said No To"
 seoTitle: "What If I Made the Wrong Decision? The Life You Didn't Live"
 excerpt: "A man in Copenhagen had a cupboard made for the life he had turned down. Most of us keep one like it, and wonder at night if we made the wrong decision."
 date: "2026-12-26"
-updated: "2026-12-29"
+updated: "2026-12-31"
 image: "/images/art/hammershoi-open-doors-1911.jpg"
 imageAlt: "Tall white doors stand open to a dim farther room with a closed piano, and a dark table stands in the way."
 imageFocus: 60
@@ -13,10 +13,10 @@ tags: ["Regret", "What If I Made the Wrong Decision", "Søren Kierkegaard", "Reg
 faq:
   - question: "What if I made the wrong decision?"
     answer: "You may have, and the ache alone cannot tell you. One of Kierkegaard's characters says that whether you marry or not, you will regret it, and there is truth in the joke. You are also judging with knowledge you did not have at the time. If somebody was hurt by what you decided, there may still be something to put right."
-  - question: "Why do I keep thinking about the life I could have had?"
-    answer: "Because it can never be settled. Nothing that happens now will show you how it would have gone, so the mind keeps going back to look. What it finds there is always lovely, because a life that never had to happen has no bad mornings in it. And you picture yourself living it as you are now, when the person who took the other turning would have become somebody else."
   - question: "How do you live with a decision you regret?"
     answer: "Start by being fair to the person who made it, who could not see what you can see now. If you hurt somebody and they are still within reach, tell them so, and accept that they may not want to hear it. Then let the other life go with a good wish, as Regine Olsen did when she met hers on a Copenhagen street, and go home to this one."
+  - question: "Why did Kierkegaard leave Regine Olsen?"
+    answer: "He never gave one plain reason, though he went on writing about it for years. He felt that he had made a mistake the day after she said yes, in September 1840. He seems to have decided that a man as sad as he was, and as sure that God was against it, should not be anybody's husband, and in 1841 he broke it off. A year and a half later he wrote in his journal, 'If I had had faith, I would have stayed with Regine.'"
 sources:
   - text: "Søren Kierkegaard, Notebook 15, \"My Relationship to 'her',\" August 1849, in Danish, on the piano, the parting, the cupboard and the two copies; the Royal Danish Library's edition. Lines quoted here are translated from the Danish for this essay"
     url: "https://tekster.kb.dk/text/sks-not15-txt-root"
@@ -62,7 +62,7 @@ She was eighteen, and had no answer ready. Two days later she said yes. The next
 
 ## Nobody Is Ever Tired in There
 
-The first thing to notice about the other life is that the weather is always good. The one you didn't marry has never been short with you at breakfast. The work you turned down has no Mondays in it. In the city you never moved to, you have not once sat on the edge of the bed wondering why you ever came.
+The first thing to notice about the other life is that [the weather is always good](/article/why-does-it-feel-like-my-life-hasnt-started). The one you didn't marry has never been short with you at breakfast. The work you turned down has no Mondays in it. In the city you never moved to, you have not once sat on the edge of the bed wondering why you ever came.
 
 Of course it is beautiful. It has never had to happen.
 
@@ -94,7 +94,7 @@ Some people have no such door to stop at. And for some the other life is only th
 
 Nobody should have told Regine that, either. As far as anyone can tell, Kierkegaard had decided that a man as sad as he was, and as sure that God was against it, should not be anybody's husband, and to make her let go of him he played the scoundrel. She asked him to kiss her. He did, he says, "but without passion." Then he spent his nights crying in bed, and by day he was wittier than ever. A year and a half later he wrote in his journal: "If I had had faith, I would have stayed with Regine." A few lines further down he says that, humanly speaking, he had been in the right. Before that summer was out she had promised herself to someone else.
 
-What could anyone have said to him?
+What could [anyone have said to him](/article/why-can-i-comfort-others-but-not-myself)?
 
 In the book that had just made his name, one of his invented authors announces: "Marry, and you will regret it; do not marry, and you will also regret it." It is a joke, and I know of no more useful sentence on the matter. Some regret was waiting whichever way you turned, so the ache alone can't tell you that you chose wrongly. Some of it would have found you at the other address.
 

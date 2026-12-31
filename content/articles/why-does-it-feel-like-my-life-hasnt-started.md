@@ -77,7 +77,7 @@ But think what it is that makes us angry for them. If life began only when the l
 
 ## What the Word Kitchen Means
 
-The man in the flat has a daughter. She was three when they came, and she is nine now. She has heard him say that it is only for now, and takes it for one of the things that he says. To her this is the hall, and that is the picture, and the floor is where it lives. She learned to read sitting beside it. She can open the bad drawer without looking. She isn't holding this life up against another one. And for the rest of her life, whenever somebody says the word kitchen, this is the one that will come to her first, with the light where it is at five o'clock, and her father at the stove with his back to her, thinking about when things will begin.
+The man in the flat has a daughter. She was three when they came, and she is nine now. She has heard him say that it is only for now, and takes it for one of the things that he says. To her this is the hall, and that is the picture, and the floor is where it lives. She learned to read sitting beside it. She can open the bad drawer without looking. She isn't holding this life up against another one. And for the rest of her life, whenever somebody says the word kitchen, this is the one that will come to her first, with [the light where it is at five o'clock](/article/does-the-past-still-exist), and her father at the stove with his back to her, thinking about when things will begin.
 
 He has been sorry about that flat for six years, and all that time it was somebody's childhood.
 

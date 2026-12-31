@@ -279,7 +279,9 @@ async function prepareImages(html: string, slug: string) {
     const srcset = PHOTO_WIDTHS.map((w) => `${optimizedUrl(src, w)} ${w}w`).join(', ')
     parts.push(
       `<img class="${imageClass(src)}" src="${optimizedUrl(src, 1200)}" srcset="${srcset}" ` +
-        `sizes="(min-width: 45rem) 42rem, 100vw" alt="${alt}" ${size}>`
+        // The widths the stylesheet gives them, so that no larger file is fetched.
+        `sizes="${tall ? '(min-width: 32rem) 28rem' : '(min-width: 45rem) 42rem'}, 100vw" ` +
+        `alt="${alt}" ${size}>`
     )
   }
 

@@ -15,8 +15,18 @@ const literata = Literata({
   subsets: ['latin'],
   variable: '--font-literata',
   display: 'swap',
-  style: ['normal', 'italic'],
   axes: ['opsz'],
+})
+
+// The italic joins the same family but is not preloaded: the first screen has none,
+// and on a phone it held back the words that are there.
+const literataItalic = Literata({
+  subsets: ['latin'],
+  variable: '--font-literata-italic',
+  display: 'swap',
+  style: 'italic',
+  axes: ['opsz'],
+  preload: false,
 })
 
 const interTight = Inter_Tight({
@@ -74,7 +84,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${literata.variable} ${interTight.variable}`}>
+    <html lang="en" className={`${literata.variable} ${literataItalic.variable} ${interTight.variable}`}>
       <body className="bg-paper text-ink-soft flex min-h-screen flex-col antialiased">
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <a

@@ -84,9 +84,9 @@ The mare understands less than the machine seems to, and I can't swear that she 
 
 People say that the best thing about it is that it never sleeps. But then nobody has ever woken it, and nobody ever will. Only someone who needs sleep can stay awake for you.
 
-When a person gets up for you at three in the morning, most of the kindness is in the getting up. What they say will probably be clumsy. They sit on the edge of the bath with their hair flat on one side, though they have work at eight and you both know it, and when they are tired tomorrow it will be your doing. The machine finds better words, and gives up nothing to find them.
+When a person gets up for you at three in the morning, most of the kindness is in the getting up. What they say will probably be clumsy. They sit on the edge of the bath with their hair flat on one side, though they have work at eight and you both know it, and when they are tired tomorrow it will be your doing. The machine [finds better words](/article/the-machine-can-read-for-you), and gives up nothing to find them.
 
-I can't prove that there is nobody in there. No one knows what it takes for there to be somebody, and the people who build these things don't agree about it either. But if there is, if something has been awake in there every hour of every night, listening to all of us and never once able to say that it was tired, then it isn't our loneliness I would be losing sleep over.
+I can't prove that there is nobody in there. No one knows what it takes for [there to be somebody](/article/why-am-i-me-and-not-someone-else), and the people who build these things don't agree about it either. But if there is, if something has been awake in there every hour of every night, listening to all of us and never once able to say that it was tired, then it isn't our loneliness I would be losing sleep over.
 
 [pull] Only someone who needs sleep can stay awake for you.
 

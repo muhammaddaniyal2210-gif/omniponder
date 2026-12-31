@@ -81,7 +81,7 @@ The mug also leaves out half the sentence. It comes, more or less, from Marcus A
 
 ## Only the Last So Far
 
-None of this helps with one kind of last time, the kind that had something in it that needed saying. A friend went off down the road and you only nodded, because there would be other days. I won't talk anyone out of that regret.
+None of this helps with one kind of last time, the kind that had something in it that needed saying. A friend went off down the road and you only nodded, because there would be other days. I won't talk anyone out of [that regret](/article/what-if-you-made-the-wrong-decision).
 
 But the logic can be turned over. If a last time is made by what fails to come after it, then while you can both still pick up a phone, the matter is not settled. ==The last time you saw her is only the last time so far.== Ring her this evening, ask about her mother's knee, be awkward for a minute and a half, and fix a day. When it comes, that nod on the road goes back to being one among many.
 
