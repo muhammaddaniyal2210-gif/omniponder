@@ -50,7 +50,7 @@ export default function CommentForm({ accessKey }: { accessKey: string }) {
   if (status === 'sent') {
     return (
       <div role="status">
-        <p className="text-lamp font-serif text-2xl font-medium tracking-[-0.02em]">
+        <p className="text-lamp font-title text-[1.85rem] leading-tight font-semibold">
           Thank you. Your comment has been sent.
         </p>
         <button

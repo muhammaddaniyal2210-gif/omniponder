@@ -20,7 +20,7 @@ export default function Header() {
         <Link
           href="/"
           aria-label="OmniPonder home"
-          className="text-lamp font-serif font-medium tracking-[-0.03em] text-[1.4rem] leading-none sm:text-[1.85rem]"
+          className="text-lamp font-name text-[1.7rem] leading-none sm:text-[2.2rem]"
         >
           OmniPonder
         </Link>

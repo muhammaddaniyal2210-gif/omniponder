@@ -119,19 +119,19 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                 {article.topic}
               </Link>
 
-              <h1 className="mt-5 font-serif font-medium tracking-[-0.03em] text-[2.4rem] leading-[1.08] text-balance sm:text-[3.5rem]">
+              <h1 className="mt-5 font-title text-[2.95rem] leading-none text-balance sm:text-[4.3rem]">
                 {article.title}
               </h1>
 
               {/* A poetic title still has to say which question it answers. */}
               {article.question !== article.title && (
-                <p className="mt-5 font-serif font-medium tracking-[-0.02em] text-[1.45rem] leading-[1.3] text-balance sm:text-[1.8rem]">
+                <p className="mt-5 font-serif font-medium tracking-[-0.01em] text-[1.65rem] leading-[1.25] text-balance sm:text-[2.05rem]">
                   {article.question}
                 </p>
               )}
 
               {article.excerpt && (
-                <p className="text-moon-muted mt-6 max-w-[38rem] font-serif text-[1.2rem] leading-[1.6] text-pretty sm:text-[1.35rem]">
+                <p className="text-moon-muted mt-6 max-w-[38rem] font-serif text-[1.38rem] leading-[1.48] text-pretty sm:text-[1.55rem]">
                   {article.excerpt}
                 </p>
               )}
@@ -183,7 +183,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
               <section aria-labelledby="sources-heading" className="border-rule mt-20 border-t pt-10">
                 <h2
                   id="sources-heading"
-                  className="text-ink font-serif font-medium tracking-[-0.02em] text-2xl leading-tight"
+                  className="text-ink font-title text-[1.85rem] leading-tight font-semibold"
                 >
                   Sources
                 </h2>
@@ -211,7 +211,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
               <section aria-labelledby="faq-heading" className="border-rule mt-14 border-t pt-10">
                 <h2
                   id="faq-heading"
-                  className="text-ink font-serif font-medium tracking-[-0.02em] text-2xl leading-tight"
+                  className="text-ink font-title text-[1.85rem] leading-tight font-semibold"
                 >
                   Common questions
                 </h2>
@@ -224,11 +224,11 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                           aria-hidden="true"
                           className="bg-night group-open:bg-lamp h-3.5 w-2.5 shrink-0 translate-y-px transition-colors duration-500"
                         />
-                        <h3 className="text-ink decoration-rust font-serif font-medium tracking-[-0.02em] text-xl leading-snug underline-offset-4 group-hover:underline">
+                        <h3 className="text-ink decoration-rust font-serif font-medium text-[1.4rem] leading-snug underline-offset-4 group-hover:underline">
                           {entry.question}
                         </h3>
                       </summary>
-                      <p className="text-ink-soft pb-6 pl-6.5 font-serif text-lg leading-[1.6] text-pretty">
+                      <p className="text-ink-soft pb-6 pl-6.5 font-serif text-[1.3rem] leading-[1.5] text-pretty">
                         {entry.answer}
                       </p>
                     </details>
@@ -248,7 +248,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
               >
                 <h2
                   id="related-heading"
-                  className="text-rust font-serif text-2xl font-medium tracking-[-0.02em]"
+                  className="text-rust font-title text-[1.85rem] font-semibold"
                 >
                   If you are still awake
                 </h2>
@@ -256,7 +256,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
                   {related.map((item) => (
                     <li key={item.slug}>
                       <Link href={`/article/${item.slug}`} className="group block">
-                        <h3 className="text-ink decoration-rust font-serif font-medium tracking-[-0.03em] text-[1.65rem] leading-[1.2] text-balance decoration-2 underline-offset-[0.16em] group-hover:underline">
+                        <h3 className="text-ink decoration-rust font-title text-[2rem] leading-[1.12] font-semibold text-balance decoration-2 underline-offset-[0.16em] group-hover:underline">
                           {item.question}
                         </h3>
                         <p className="text-ink-muted mt-1.5 text-[0.9375rem]">

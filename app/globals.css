@@ -36,8 +36,9 @@
   --color-rule: #d8c5a2;
   --color-rule-strong: #b0966c;
 
-  /* Type: Literata for everything that is read, Inter Tight for controls. */
-  --font-serif: var(--font-literata), Georgia, Cambria, serif;
+  /* Type: EB Garamond for everything that is read, Inter Tight for controls.
+     Titles have a face of their own: see `font-title` below. */
+  --font-serif: var(--font-garamond), Georgia, Cambria, serif;
   --font-sans: var(--font-inter-tight), ui-sans-serif, system-ui, sans-serif;
 
   /* Pictures have soft corners; everything else keeps sharp ones. Neutralise
@@ -60,6 +61,24 @@
   --shadow-lg: none;
   --shadow-xl: none;
   --shadow-2xl: none;
+}
+
+/* Titles: a whole line in Cormorant's italic, like one written by hand in an old
+   book. Its small letters are small, so a title is set about a quarter larger than
+   it would be in most faces, and headings under 2.2rem take `font-semibold`. */
+@utility font-title {
+  font-family: var(--font-cormorant), Georgia, Cambria, serif;
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  font-variant-numeric: lining-nums;
+}
+
+/* The site's name, upright in the family of the titles. The file has these eight letters only. */
+@utility font-name {
+  font-family: var(--font-name-face), Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 /*
@@ -617,27 +636,35 @@ time,
   --tw-prose-td-borders: var(--color-rule);
 
   font-family: var(--font-serif);
-  font-size: 1.125rem;
-  line-height: 1.75;
+  font-size: 1.3rem;
+  line-height: 1.58;
 }
 
 @media (min-width: 48rem) {
   .prose-omniponder {
-    font-size: 1.1875rem;
+    font-size: 1.4rem;
   }
 }
 
 .prose-omniponder :where(p) {
-  margin-block: 1.4em;
+  margin-block: 1.15em;
   text-wrap: pretty;
+}
+
+/* Words leaned on inside a sentence take the italic of the titles: Garamond's own
+   has an h that reads as a b, and one file fewer has to load. */
+.prose-omniponder :where(em, i) {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: 1.05em;
+  font-weight: 600;
+  line-height: 1;
 }
 
 /* The first paragraph is the handshake: larger, darker, and on its own. */
 .opens-large > :where(p:first-child) {
   margin-top: 0;
-  font-size: 1.28em;
-  line-height: 1.55;
-  letter-spacing: -0.006em;
+  font-size: 1.24em;
+  line-height: 1.42;
   color: var(--color-ink);
 }
 
@@ -667,11 +694,11 @@ time,
 /* One large line per essay. In the text on a phone, in the margin beside it
    where there is room, ending level with the wide diagrams. */
 .pull-out {
+  @apply font-title;
   margin-block: 2.4rem;
-  font-size: 1.7rem;
-  font-weight: 500;
-  line-height: 1.28;
-  letter-spacing: -0.02em;
+  font-size: 2.1rem;
+  font-weight: 600;
+  line-height: 1.14;
   text-wrap: balance;
   color: var(--color-rust);
 }
@@ -685,32 +712,31 @@ time,
 }
 
 .prose-omniponder :where(h2) {
-  font-weight: 500;
-  font-size: 1.75em;
-  line-height: 1.2;
-  letter-spacing: -0.022em;
+  @apply font-title;
+  font-size: 1.85em;
+  line-height: 1.08;
   text-wrap: balance;
-  margin-top: 2.6em;
-  margin-bottom: 0.7em;
+  margin-top: 2.05em;
+  margin-bottom: 0.5em;
 }
 
 .prose-omniponder :where(h3) {
+  @apply font-title;
   font-weight: 600;
-  font-size: 1.25em;
-  line-height: 1.3;
-  letter-spacing: -0.012em;
+  font-size: 1.35em;
+  line-height: 1.15;
   text-wrap: balance;
-  margin-top: 2.1em;
-  margin-bottom: 0.55em;
+  margin-top: 1.7em;
+  margin-bottom: 0.45em;
 }
 
 .prose-omniponder :where(ul, ol) {
-  margin-block: 1.6em;
-  padding-inline-start: 1.4em;
+  margin-block: 1.3em;
+  padding-inline-start: 1.2em;
 }
 
 .prose-omniponder :where(li) {
-  margin-block: 0.65em;
+  margin-block: 0.5em;
   padding-inline-start: 0.35em;
 }
 
@@ -718,17 +744,17 @@ time,
 .prose-omniponder :where(blockquote) {
   font-style: normal;
   font-weight: 400;
-  font-size: 1.24em;
-  line-height: 1.5;
+  font-size: 1.18em;
+  line-height: 1.4;
   color: var(--color-ink);
   border-inline-start: 2px solid var(--color-rust);
   padding-inline-start: 1.6rem;
-  margin-block: 2.4em;
+  margin-block: 2.05em;
 }
 
 .prose-omniponder :where(blockquote p) {
   margin-block: 0;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
 .prose-omniponder :where(blockquote p):first-of-type::before,
@@ -797,7 +823,7 @@ time,
 }
 
 .prose-omniponder :where(p:has(img)) {
-  margin-block: 2.8em;
+  margin-block: 2.4em;
 }
 
 /* Diagrams have words in them, so they use the full width beside the text column. */
@@ -816,6 +842,7 @@ time,
   margin-top: 0.9rem;
   font-family: var(--font-sans);
   font-style: normal;
+  font-weight: 400;
   font-size: 0.875rem;
   line-height: 1.5;
   color: var(--color-ink-faint);
@@ -823,7 +850,7 @@ time,
 }
 
 .prose-omniponder :where(hr) {
-  margin-block: 3.5em;
+  margin-block: 3em;
 }
 
 @media (prefers-reduced-motion: reduce) {

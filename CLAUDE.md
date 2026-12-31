@@ -39,8 +39,8 @@ the site. Everything around it stays quiet.
 
 - **Night** frames every page: masthead, titles, footer.
 - **Paper** carries the reading: a plain warm tan. It takes its colour from old
-  books and stops there. Do not add textures, page edges, drop capitals, ornaments
-  or antique typefaces; the owner saw that version and rejected it.
+  books and stops there. Do not add textures, page edges, drop capitals or ornaments;
+  the owner saw that version and rejected it.
 - **Lamp** yellow means a light that is on. On night it marks lit windows, links, the
   OmniPonder name and the five subject names; the owner asked for the last two. It cannot
   be read on paper, so there it appears only as the marker-pen highlight, or as a subject's
@@ -63,10 +63,19 @@ Use the tokens in `app/globals.css`, never raw Tailwind colours.
 Every text colour clears WCAG AA (4.5:1) on its ground. Check the ratio before
 adding one.
 
-**Type.** Literata (`font-serif`) for everything that is read; its optical-size
-axis must stay in `app/layout.tsx`. Inter Tight (`font-sans`) for navigation,
-dates, captions and form buttons. Sentence case everywhere: no all-caps labels, no
-wide tracking, no labels stacked above headings.
+**Type.** The owner chose it on 31 December 2026, asking for something beautiful, old,
+italic, deep and good to read; he found plain title faces "weird".
+- `font-title`: every title, whole, in Cormorant italic. Headings under 2.2rem add
+  `font-semibold`. Never put one word of a title in another style.
+- `font-serif`: EB Garamond, upright, for everything that is read and for a question under
+  a title. Long text is never italic. Its own italic is not loaded, because its h reads
+  as a b; words in italics inside an essay take Cormorant.
+- `font-name`: "OmniPonder" only, in Cormorant upright. The file holds those letters alone.
+- `font-sans`: Inter Tight for navigation, dates and captions.
+
+Both book faces have small letters, so sizes are about a fifth larger than usual.
+Sentence case everywhere: no all-caps labels, no wide tracking, no labels stacked above
+headings.
 
 **Links that invite.** The way into an essay is `components/LitLink.tsx`: a piece
 of night wall with one window lit, saying "Come in, the light is on". The list of
@@ -85,7 +94,7 @@ text column is `42rem`; diagrams and pull-outs may use the space to its right.
 Paintings and photographs all share one frame: the width of the text column (tall ones
 `28rem`), never taller than the screen, with soft corners (`--radius-picture`). The owner
 asked for this. In the homepage list every question has its painting beside it, cut to 16:10
-where `imageFocus` says, with the poetic title under the question in italics. Everything
+where `imageFocus` says, with the poetic title upright under the italic question. Everything
 else keeps sharp corners. No shadows.
 
 **The sky.** Every night ground has stars (`components/Stars.tsx`), placed by hand

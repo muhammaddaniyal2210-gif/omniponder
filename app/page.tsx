@@ -49,7 +49,7 @@ function LeadEssay({ essay }: { essay: ArticleMeta }) {
         </p>
         <h2
           id="latest-heading"
-          className="text-ink mt-4 font-serif font-medium tracking-[-0.03em] text-[2.4rem] leading-[1.06] text-balance sm:text-[3.1rem]"
+          className="text-ink mt-4 font-title text-[2.95rem] leading-none text-balance sm:text-[3.8rem]"
         >
           <Link
             href={href}
@@ -58,7 +58,7 @@ function LeadEssay({ essay }: { essay: ArticleMeta }) {
             {essay.title}
           </Link>
         </h2>
-        <p className="text-ink-soft mt-6 max-w-xl font-serif text-xl leading-[1.55] text-pretty">
+        <p className="text-ink-soft mt-6 max-w-xl font-serif text-[1.45rem] leading-[1.45] text-pretty">
           {essay.excerpt}
         </p>
         <LitLink href={href} destination={essay.title} className="mt-8">
@@ -87,10 +87,10 @@ export default async function HomePage() {
           scene: windowScene(slug, essays),
         }))}
       >
-        <h1 className="max-w-xl font-serif font-medium tracking-[-0.03em] text-[2.75rem] leading-[1.02] text-balance sm:text-[3.75rem] lg:text-[4.25rem]">
+        <h1 className="max-w-xl font-title text-[3.3rem] leading-[0.98] text-balance sm:text-[4.5rem] lg:text-[5.1rem]">
           Essays for the questions that keep you awake
         </h1>
-        <p className="text-moon-muted mt-6 max-w-lg font-serif text-lg leading-[1.6] text-pretty">
+        <p className="text-moon-muted mt-7 max-w-lg font-serif lg:mt-8 text-[1.3rem] leading-[1.5] text-pretty">
           OmniPonder is a philosophy journal about being alive: why you exist at all, whether you
           choose who you become, and what makes an act wrong.
         </p>
@@ -103,7 +103,7 @@ export default async function HomePage() {
           <section aria-labelledby="more-heading" className="border-rule border-t py-16 sm:py-20">
             <h2
               id="more-heading"
-              className="text-rust font-serif text-2xl font-medium tracking-[-0.02em]"
+              className="text-rust font-title text-[1.85rem] font-semibold"
             >
               If you are still awake
             </h2>
@@ -127,11 +127,11 @@ export default async function HomePage() {
                       />
                     )}
                     <div>
-                      <h3 className="text-ink decoration-rust font-serif font-medium tracking-[-0.03em] text-[1.75rem] leading-[1.18] text-balance decoration-2 underline-offset-[0.16em] group-hover:underline sm:text-[2.25rem]">
+                      <h3 className="text-ink decoration-rust font-title text-[2.1rem] leading-[1.08] font-semibold text-balance decoration-2 underline-offset-[0.14em] group-hover:underline sm:text-[2.75rem] sm:font-medium">
                         {essay.question}
                       </h3>
                       {essay.question !== essay.title && (
-                        <p className="text-ink-soft mt-3 font-serif text-xl leading-snug italic text-pretty">
+                        <p className="text-ink-soft mt-3 font-serif text-[1.4rem] leading-snug text-pretty">
                           {essay.title}
                         </p>
                       )}
@@ -166,14 +166,14 @@ export default async function HomePage() {
           <div className="border-night-line border-b py-16 sm:py-24">
             <h2
               id="subjects-heading"
-              className="font-serif font-medium tracking-[-0.03em] text-[2rem] leading-tight text-balance sm:text-[2.5rem]"
+              className="font-title text-[2.45rem] leading-[1.08] text-balance sm:text-[3.05rem]"
             >
               Five things we keep coming back to
             </h2>
             <dl className="mt-10 grid gap-x-16 gap-y-10 sm:grid-cols-2">
               {CATEGORIES.map((category) => (
                 <div key={category.slug}>
-                  <dt className="text-lamp font-serif text-[1.6rem] font-medium tracking-[-0.02em]">
+                  <dt className="text-lamp font-title text-[1.95rem] leading-tight font-semibold">
                     {subjectsWithEssays.has(category.name) ? (
                       <Link
                         href={`/archive#${category.slug}`}
@@ -185,7 +185,7 @@ export default async function HomePage() {
                       category.name
                     )}
                   </dt>
-                  <dd className="text-moon-muted mt-2 max-w-md font-serif text-lg leading-[1.5] text-pretty">
+                  <dd className="text-moon-muted mt-2 max-w-md font-serif text-[1.3rem] leading-[1.42] text-pretty">
                     {category.description}
                   </dd>
                 </div>

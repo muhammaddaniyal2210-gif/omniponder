@@ -89,7 +89,7 @@ export default function NightHero({ essays, children }: NightHeroProps) {
                 Every lit window is an essay. This one asks:
               </p>
               {/* Two lines are reserved so the page holds still as questions change. */}
-              <p className="mt-3 min-h-[2lh] max-w-lg font-serif font-medium tracking-[-0.03em] text-[1.65rem] leading-[1.25] text-pretty sm:text-[1.95rem]">
+              <p className="mt-3 min-h-[2lh] max-w-lg font-serif font-medium tracking-[-0.01em] text-[1.85rem] leading-[1.2] text-pretty sm:text-[2.2rem]">
                 <Link
                   href={`/article/${active.slug}`}
                   className="text-lamp decoration-lamp-low hover:decoration-lamp underline decoration-1 underline-offset-[0.22em]"

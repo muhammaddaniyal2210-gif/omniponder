@@ -44,10 +44,10 @@ export default async function EssaysPage() {
       <header className="on-night bg-night text-moon relative">
         <Stars sky="list" />
         <div className="relative mx-auto max-w-6xl px-6 pt-12 pb-16 sm:px-10 sm:pt-20 sm:pb-24">
-          <h1 className="max-w-3xl font-serif font-medium tracking-[-0.03em] text-[2.75rem] leading-[1.03] text-balance sm:text-[4.25rem]">
+          <h1 className="max-w-3xl font-title text-[3.3rem] leading-[0.98] text-balance sm:text-[5.1rem]">
             Every question so far
           </h1>
-          <p className="text-moon-muted mt-6 max-w-xl font-serif text-xl leading-[1.55] text-pretty">
+          <p className="text-moon-muted mt-7 max-w-xl sm:mt-8 font-serif text-[1.45rem] leading-[1.45] text-pretty">
             Each essay takes one question and works toward an answer. Start with whichever one you
             have already asked yourself.
           </p>
@@ -66,11 +66,11 @@ export default async function EssaysPage() {
             <div className="on-night bg-night self-start px-6 py-6 sm:px-7 sm:py-7">
               <h2
                 id={`${group.slug}-heading`}
-                className="text-lamp font-serif text-2xl font-medium tracking-[-0.02em]"
+                className="text-lamp font-title text-[1.85rem] leading-tight font-semibold"
               >
                 {group.topic}
               </h2>
-              <p className="text-moon-muted mt-2 max-w-md font-serif text-lg leading-[1.5] text-pretty">
+              <p className="text-moon-muted mt-2 max-w-md font-serif text-[1.3rem] leading-[1.42] text-pretty">
                 {categoryDescription(group.topic)}
               </p>
             </div>
@@ -79,10 +79,10 @@ export default async function EssaysPage() {
               {group.articles.map((essay) => (
                 <li key={essay.slug}>
                   <Link href={`/article/${essay.slug}`} className="group block">
-                    <h3 className="text-ink decoration-rust max-w-2xl font-serif font-medium tracking-[-0.03em] text-[2rem] leading-[1.12] text-balance decoration-2 underline-offset-[0.14em] group-hover:underline sm:text-[2.6rem]">
+                    <h3 className="text-ink decoration-rust max-w-2xl font-title text-[2.4rem] leading-[1.04] text-balance decoration-2 underline-offset-[0.12em] group-hover:underline sm:text-[3.15rem]">
                       {essay.question}
                     </h3>
-                    <p className="text-ink-soft mt-4 max-w-2xl font-serif text-lg leading-[1.55] text-pretty">
+                    <p className="text-ink-soft mt-4 max-w-2xl font-serif text-[1.3rem] leading-[1.48] text-pretty">
                       {essay.excerpt}
                     </p>
                     <p className="text-ink-muted mt-3 text-[0.9375rem]">

@@ -12,8 +12,9 @@ export const ogSize = { width: 1200, height: 630 }
 export const ogContentType = 'image/png'
 
 // Satori cannot read woff2, so the cards use static font files committed to the repo.
-const [display, sans] = await Promise.all([
-  readFile(join(process.cwd(), 'assets/Literata-Medium.woff')),
+const [title, name, sans] = await Promise.all([
+  readFile(join(process.cwd(), 'assets/Cormorant-MediumItalic.woff')),
+  readFile(join(process.cwd(), 'assets/OmniPonder-name.woff')),
   readFile(join(process.cwd(), 'assets/InterTight-Medium.ttf')),
 ])
 
@@ -37,9 +38,9 @@ type Card = {
 }
 
 function textSize(length: number) {
-  if (length <= 40) return 78
-  if (length <= 62) return 66
-  return 56
+  if (length <= 40) return 96
+  if (length <= 62) return 82
+  return 70
 }
 
 export function renderCard({ text, detail }: Card) {
@@ -54,17 +55,19 @@ export function renderCard({ text, detail }: Card) {
           padding: '64px 40px 60px 72px',
         }}
       >
-        <div style={{ display: 'flex', fontFamily: 'Literata', fontSize: 38, color: MOON }}>
+        <div style={{ display: 'flex', fontFamily: 'Name', fontSize: 46, color: MOON }}>
           {siteConfig.name}
         </div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>
           <div
             style={{
               display: 'flex',
-              fontFamily: 'Literata',
+              fontFamily: 'Cormorant',
+              fontStyle: 'italic',
               fontSize: textSize(text.length),
-              lineHeight: 1.06,
-              letterSpacing: -2.5,
+              lineHeight: 0.98,
+              letterSpacing: -0.5,
+              textWrap: 'balance',
               color: MOON,
             }}
           >
@@ -119,7 +122,8 @@ export function renderCard({ text, detail }: Card) {
     {
       ...ogSize,
       fonts: [
-        { name: 'Literata', data: display, style: 'normal', weight: 500 },
+        { name: 'Cormorant', data: title, style: 'italic', weight: 500 },
+        { name: 'Name', data: name, style: 'normal', weight: 600 },
         { name: 'InterTight', data: sans, style: 'normal', weight: 500 },
       ],
     }

@@ -14,7 +14,7 @@ export default function LitLink({ href, children, destination, className = '' }:
   return (
     <Link
       href={href}
-      className={`lit-link bg-night text-moon hover:bg-ink inline-flex items-center gap-4 px-6 py-3.5 font-serif text-lg font-medium tracking-[-0.01em] transition-colors ${className}`}
+      className={`lit-link bg-night text-moon hover:bg-ink inline-flex items-center gap-4 px-6 py-3.5 font-serif text-[1.3rem] leading-7 font-medium transition-colors ${className}`}
     >
       <span aria-hidden="true" className="lit-link-window bg-lamp h-[1.05rem] w-3 shrink-0" />
       <span>

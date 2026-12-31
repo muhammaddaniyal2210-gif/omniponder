@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { Analytics } from '@vercel/analytics/next'
-import { Inter_Tight, Literata } from 'next/font/google'
+import { Cormorant, EB_Garamond, Inter_Tight } from 'next/font/google'
+import localFont from 'next/font/local'
 import Header from '@/components/header'
 import Footer from '@/components/footer'
 import JsonLd from '@/components/JsonLd'
@@ -8,25 +9,29 @@ import { organizationSchema, websiteSchema } from '@/lib/structured-data'
 import { pageAlternates, siteConfig, siteUrl } from '@/lib/site'
 import './globals.css'
 
-// One serif for everything that is read. Literata was drawn for Google's book
-// reader, so it stays comfortable over long essays. Its optical-size axis has to
-// be requested by name; with it, large titles get finer, sharper letterforms.
-const literata = Literata({
+// The letter essays are read in: a Garamond, cut for long pages of text. Upright only;
+// words in italics take the face of the titles.
+const garamond = EB_Garamond({
   subsets: ['latin'],
-  variable: '--font-literata',
+  variable: '--font-garamond',
   display: 'swap',
-  axes: ['opsz'],
 })
 
-// The italic joins the same family but is not preloaded: the first screen has none,
-// and on a phone it held back the words that are there.
-const literataItalic = Literata({
+// Every title, in italics from end to end.
+const cormorant = Cormorant({
   subsets: ['latin'],
-  variable: '--font-literata-italic',
+  variable: '--font-cormorant',
   display: 'swap',
   style: 'italic',
-  axes: ['opsz'],
-  preload: false,
+})
+
+// The upright of the same family, for the site's name and nothing else, so the file
+// holds the letters of "OmniPonder" and weighs about two kilobytes.
+const nameFace = localFont({
+  src: '../assets/OmniPonder-name.woff2',
+  variable: '--font-name-face',
+  weight: '600',
+  display: 'swap',
 })
 
 const interTight = Inter_Tight({
@@ -84,7 +89,10 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${literata.variable} ${literataItalic.variable} ${interTight.variable}`}>
+    <html
+      lang="en"
+      className={`${garamond.variable} ${cormorant.variable} ${nameFace.variable} ${interTight.variable}`}
+    >
       <body className="bg-paper text-ink-soft flex min-h-screen flex-col antialiased">
         <JsonLd data={[organizationSchema(), websiteSchema()]} />
         <a

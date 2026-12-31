@@ -56,7 +56,7 @@ export default function ShareButtons({ url }: ShareButtonsProps) {
 
   return (
     <div className="flex flex-wrap items-center justify-between gap-5">
-      <p className="text-ink font-serif text-xl">
+      <p className="text-ink font-serif text-[1.45rem] leading-snug">
         Know someone who asks this too? Send it to them.
       </p>
 

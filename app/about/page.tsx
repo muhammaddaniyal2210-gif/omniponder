@@ -40,10 +40,10 @@ export default function AboutPage() {
 
       <header className="on-night bg-night text-moon">
         <div className="mx-auto max-w-6xl px-6 pt-12 pb-16 sm:px-10 sm:pt-20 sm:pb-24">
-          <h1 className="max-w-4xl font-serif font-medium tracking-[-0.03em] text-[2.75rem] leading-[1.03] text-balance sm:text-[4.25rem]">
+          <h1 className="max-w-4xl font-title text-[3.3rem] leading-[0.98] text-balance sm:text-[5.1rem]">
             Philosophy for people who are already lying awake
           </h1>
-          <p className="text-moon-muted mt-6 max-w-xl font-serif text-xl leading-[1.55] text-pretty">
+          <p className="text-moon-muted mt-7 max-w-xl sm:mt-8 font-serif text-[1.45rem] leading-[1.45] text-pretty">
             OmniPonder is an independent journal. Each essay takes one hard question about being
             alive and works toward an answer you can use or argue with.
           </p>
@@ -104,11 +104,11 @@ export default function AboutPage() {
           <div className="max-w-xl">
             <h2
               id="author-heading"
-              className="text-ink font-serif font-medium tracking-[-0.03em] text-[2rem] leading-tight"
+              className="text-ink font-title text-[2.4rem] leading-tight"
             >
               Muhammad Daniyal
             </h2>
-            <p className="text-ink-soft mt-4 font-serif text-lg leading-[1.65] text-pretty">
+            <p className="text-ink-soft mt-4 font-serif text-[1.3rem] leading-[1.52] text-pretty">
               Muhammad Daniyal is a thinker, researcher and writer, and the founder and editor of
               OmniPonder. An International Relations graduate, he is drawn above all to deep
               philosophy: why we exist, what makes a self, and how to tell right from wrong. He
