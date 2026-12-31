@@ -52,5 +52,6 @@ reserved frame. Fix it before publishing.
 | `art/ancher-sunlight-blue-room-1891.jpg` | Anna Ancher, *Sunlight in the Blue Room* (*Solskin i den blå stue*), 1891, Skagens Museum; Google Art Project through Wikimedia Commons, public domain (the painter died in 1935) |
 | `art/kersting-man-reading-lamplight-1814.jpg` | Georg Friedrich Kersting, *Man Reading by Lamplight* (*Lesender Mann beim Lampenlicht*), 1814, no. 232, Kunst Museum Winterthur, Reinhart am Stadtgarten; Wikimedia Commons, public domain. Edges trimmed. |
 | `art/friedrich-moonrise-over-the-sea-1822.jpg` | Caspar David Friedrich, *Moonrise over the Sea* (*Mondaufgang am Meer*), 1822, Alte Nationalgalerie, Berlin; Google Art Project, Wikimedia Commons, public domain |
+| `art/church-twilight-in-the-wilderness-1860.jpg` | Frederic Edwin Church, *Twilight in the Wilderness*, 1860, 1965.233, The Cleveland Museum of Art; Cleveland Museum of Art Open Access, CC0. Frame trimmed. |
 | `author-profile.jpg` | The editor's portrait, used on the About page |
 | `time-memory-density`, `personality-polygenic`, `reading-two-paths` | Drawn for OmniPonder |

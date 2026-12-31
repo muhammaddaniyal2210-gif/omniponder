@@ -285,7 +285,22 @@ function HandOnTheShoulder() {
   )
 }
 
-const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, AtTheStove, PictureOnTheFloor, HandOnTheShoulder, Cat]
+/** A doorframe with a child's heights marked on it in pencil, and a ball nobody takes out any more. */
+function BallByTheDoor() {
+  return (
+    <>
+      <path className={PERSON} d="M39 0h21v80H39z" opacity=".55" />
+      <path className={PERSON} d="M34.500 0H39v80h-4.500z" />
+      <circle className="fill-moon" cx="44.500" cy="44" r="1.700" />
+      <path className={PERSON} d="M24.500 24h10v1.100h-10zM27 29.500h7.500v1.100H27zM24.500 35.500h10v1.100h-10zM27 42h7.500v1.100H27zM24.500 49.500h10v1.100h-10z" />
+      <path className={PERSON} d="M0 77h34.500v3H0z" />
+      <circle className={PERSON} cx="14.500" cy="68" r="9" />
+      <path className="fill-moon" d="M7.200 63.200q7.300 5.300 14.600 0l.8 1.500q-8.100 5.700-16.200 0zM7 72.600q7.500-4.700 15 0l-1 1.300q-6.500-3.900-13 0z" />
+    </>
+  )
+}
+
+const SCENES = [Reader, Standing, AtTable, EmptyRoom, Supper, HomeFromTheRoad, EmptyCupboard, AwakeAtThree, InTheDoorway, AtTheStove, PictureOnTheFloor, HandOnTheShoulder, BallByTheDoor, Cat]
 
 export function LitWindow({ scene, active }: { scene: number; active: boolean }) {
   const Scene = SCENES[scene % SCENES.length]
