@@ -447,92 +447,75 @@ body {
   }
 }
 
-/* ── A branch outside the window ─────────────────────────────────────────
-   Wide screens only. Its shadow lies on the page beside the essay: one bough close
-   to the glass, one farther off and softer. `--wind` runs from -1 to 1 while the
-   page is moving. */
-.branch-in-wind {
+/* ── The branch beside an essay ──────────────────────────────────────────
+   Wide screens only. It reaches in from the top corner of the window, and its shade
+   lies on the paper behind it. The picture is there first; the canvas over it shows
+   the same branch moving in the air and the light (`lib/branch-in-wind.ts`). */
+.autumn-branch {
   position: absolute;
   top: 0;
   /* A little past the edge of the window, so that its swaying never shows an end. */
   right: -6.5%;
-  width: 106.5%;
-  aspect-ratio: 660 / 900;
-  transform-origin: 100% 0;
-  transform: rotate(calc(var(--wind, 0) * -1.6deg));
+  width: 98.4%;
+  aspect-ratio: 1220 / 1500;
 }
 
-.branch-shadow {
+.autumn-branch > * {
   position: absolute;
   inset: 0;
-  transform-origin: 100% 0;
-  background: url("/images/shadow/branch-near.svg") 100% 0 / 100% no-repeat;
-  opacity: 0.2;
+  width: 100%;
+  height: 100%;
 }
 
-[data-depth="far"] > .branch-shadow {
-  background-image: url("/images/shadow/branch-far.svg");
-  opacity: 0.11;
-}
-
-.shadow-leaf {
-  position: absolute;
-  top: 38%;
-  left: 52%;
-  width: 2.4rem;
-  fill: var(--color-ink-soft);
-  filter: blur(1.6px);
+.autumn-branch > canvas {
   opacity: 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  @keyframes branch-sways {
-    from {
-      transform: rotate(-0.7deg);
-    }
-    to {
-      transform: rotate(0.9deg) translateX(-0.25rem);
-    }
-  }
+.branch-behind {
+  /* One file: its shade on the paper on the left, a far branch, out of focus, on the right. */
+  background: url("/images/branch/bough-behind.webp") 0 0 / 200% 100% no-repeat;
+}
 
-  /* One leaf lets go, and then nothing for a long while. */
-  @keyframes shadow-leaf-falls {
-    0% {
-      opacity: 0;
-      transform: translate(0, 0) rotate(70deg);
-    }
-    2% {
-      opacity: 0.2;
-    }
-    10% {
-      transform: translate(-3.5rem, 11svh) rotate(18deg);
-    }
-    19% {
-      transform: translate(1.5rem, 24svh) rotate(84deg);
-    }
-    28% {
-      opacity: 0.2;
-      transform: translate(-4rem, 41svh) rotate(24deg);
-    }
-    36%,
-    100% {
-      opacity: 0;
-      transform: translate(-1rem, 58svh) rotate(66deg);
-    }
-  }
+.branch-behind::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: inherit;
+  background-position-x: 100%;
+}
 
-  .branch-shadow {
-    animation: branch-sways 7.5s ease-in-out infinite alternate;
-  }
+/* Two halves, folded a little along the middle, so that it has depth when it turns. */
+.loose-leaf {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 2.1rem;
+  height: 3.5rem;
+  margin: -1.75rem 0 0 -1.05rem;
+  perspective: 22rem;
+  filter: drop-shadow(-1rem 1.35rem 0.4rem color-mix(in srgb, var(--color-ink-soft) 22%, transparent));
+}
 
-  [data-depth="far"] > .branch-shadow {
-    animation-duration: 9.5s;
-    animation-delay: -4s;
-  }
+.loose-leaf > span {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
 
-  .shadow-leaf {
-    animation: shadow-leaf-falls 32s linear 4s infinite;
-  }
+.loose-leaf i {
+  position: absolute;
+  inset: 0 50% 0 0;
+  background: url("/images/branch/leaves.webp") calc(var(--leaf) * 22.2222%) 0 / 1000% 100% no-repeat;
+  transform-origin: 100% 50%;
+  transform: rotateY(26deg);
+}
+
+.loose-leaf i + i {
+  inset: 0 0 0 50%;
+  background-position-x: calc(var(--leaf) * 22.2222% + 11.1111%);
+  transform-origin: 0 50%;
+  transform: rotateY(-26deg);
+  filter: brightness(0.86);
 }
 
 /* ── Rooms and doors ─────────────────────────────────────────────────────
