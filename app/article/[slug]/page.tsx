@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import FallingLeaves from '@/components/FallingLeaves'
+import BranchShadow from '@/components/BranchShadow'
 import LightsComeOn from '@/components/LightsComeOn'
 import ReadingCandle from '@/components/ReadingCandle'
 import ReadingProgress from '@/components/ReadingProgress'
@@ -169,7 +169,7 @@ export default async function ArticlePage(props: PageProps<'/article/[slug]'>) {
           >
             <div className="candle-light absolute -top-44 right-[-8.6rem] h-88 w-[28rem] sm:right-[-8.25rem] lg:right-[13.625rem]" />
           </div>
-          <FallingLeaves besideId={ARTICLE_BODY_ID} />
+          <BranchShadow besideId={ARTICLE_BODY_ID} />
           <div>
             <div
               id={ARTICLE_BODY_ID}

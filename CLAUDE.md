@@ -97,10 +97,12 @@ candle (`components/ReadingCandle.tsx`) stands on the edge of the page, out unti
 the reader first scrolls to it. The LinkedIn and Substack icons light when the
 reader reaches the foot of a page. One star falls, once, a few seconds after the
 homepage opens. A few stars waver, slowly and faintly.
-On wide screens a few leaves fall beside every essay without end
-(`components/FallingLeaves.tsx`): the owner found that space empty, and chose leaves
-over a tall candle. They keep out of the text column and fade before a diagram or a
-pull-out. Nothing else may loop. `components/LightsComeOn.tsx` lights each picture
+On wide screens the shadow of a branch lies on the page beside every essay
+(`components/BranchShadow.tsx`), as if a tree stood outside the window. It sways slowly
+without end, scrolling stirs it, and about twice a minute one leaf lets go. The owner found
+that space empty; he had falling leaves there first and replaced them with this on
+31 December 2026. It keeps out of the text column and fades before a diagram or a pull-out.
+Nothing else may loop. `components/LightsComeOn.tsx` lights each picture
 slowly when the reader comes to it and raises the button and the pull-out from below,
 once each; the reading text itself never moves.
 Draw things lit and let the animation hold them back, so `prefers-reduced-motion`
